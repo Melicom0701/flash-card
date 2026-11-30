@@ -71,23 +71,31 @@ textarea, input[type=search] { width: 100%; margin: 12px 0; resize: vertical; }
 .progress { font-size: 13px; color: var(--muted); min-height: 20px; }
 
 /* ---------- flashcard ---------- */
-#card-area { perspective: 1400px; margin: 8px 0 16px; }
+#card-area { margin: 8px 0 16px; }
 .empty {
   border: 2px dashed var(--border); border-radius: 18px; padding: 60px 20px;
   text-align: center; color: var(--muted);
 }
-.card { width: 100%; min-height: 360px; cursor: pointer; outline: none; }
+.card { width: 100%; cursor: pointer; outline: none; perspective: 1400px; }
+/* Both faces sit in the same grid cell, so the card grows to fit the taller face
+   (no scroll box inside a 3D-rotated element — that is what broke on mobile Safari). */
 .card-inner {
-  position: relative; width: 100%; min-height: 360px;
+  display: grid; width: 100%; min-height: 360px;
   transition: transform .5s cubic-bezier(.4,.2,.2,1); transform-style: preserve-3d;
 }
 .card.flipped .card-inner { transform: rotateY(180deg); }
 .face {
-  position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden;
+  grid-area: 1 / 1; position: relative; min-height: 360px;
+  backface-visibility: hidden; -webkit-backface-visibility: hidden;
   background: var(--surface); border: 1px solid var(--border); border-radius: 18px; box-shadow: var(--shadow);
   display: flex; flex-direction: column; align-items: center; justify-content: center;
-  padding: 28px 24px; text-align: center; overflow-y: auto;
+  padding: 28px 24px; text-align: center;
+  /* backface-visibility alone leaks on some browsers (buttons/badges of the hidden face show through),
+     so also hide the hidden face — switched at the flip's midpoint (90°), when it is edge-on */
+  transition: visibility 0s linear .25s;
 }
+.card:not(.flipped) .back,
+.card.flipped .front { visibility: hidden; }
 .back { transform: rotateY(180deg); justify-content: flex-start; }
 .face .label { position: absolute; top: 14px; left: 18px; font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; }
 .front .word { font-size: clamp(48px, 12vw, 88px); font-weight: 500; }
@@ -104,9 +112,6 @@ ruby rt { color: var(--ruby); font-size: 0.42em; font-weight: 400; }
 .example-jp { font-size: 20px; line-height: 2.1; }
 .example-vn { color: var(--muted); }
 
-/* The hidden face must not catch clicks (some browsers hit-test it despite backface-visibility) */
-.card:not(.flipped) .back,
-.card.flipped .front { pointer-events: none; }
 .card { -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
 .example-jp, .example-vn { -webkit-user-select: text; user-select: text; }
 
@@ -187,7 +192,7 @@ kbd { font-family: ui-monospace, monospace; font-size: 11px; padding: 1px 5px; b
 .icon-btn { border: 0; background: none; cursor: pointer; font-size: 16px; padding: 4px; border-radius: 6px; color: var(--muted); }
 .icon-btn:hover { background: var(--bg); color: var(--text); }
 
-.card.no-anim, .card.no-anim .card-inner { transition: none !important; }
+.card.no-anim, .card.no-anim .card-inner, .card.no-anim .face { transition: none !important; }
 
 /* list toolbar: search + backup buttons */
 .list-toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0 4px; }

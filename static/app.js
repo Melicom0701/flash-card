@@ -458,22 +458,30 @@ $("#btn-good").addEventListener("click", () => rate(true));
 $("#btn-hard").addEventListener("click", () => rate(false));
 
 // ---- swipe on touch screens ----
+// Only horizontal swipes are gestures (← / →). Vertical movement is always left to page scrolling,
+// so reading a long back side can never be mistaken for "đã nhớ" / "khó" (use the buttons for that).
 let touchStart = null;
 $("#card").addEventListener("touchstart", (e) => {
+  if (e.touches.length > 1) return (touchStart = null);
   const t = e.touches[0];
-  touchStart = { x: t.clientX, y: t.clientY };
+  touchStart = { x: t.clientX, y: t.clientY, scrollY: window.scrollY, time: Date.now() };
 }, { passive: true });
+$("#card").addEventListener("touchcancel", () => (touchStart = null), { passive: true });
 $("#card").addEventListener("touchend", (e) => {
   if (!touchStart) return;
   const t = e.changedTouches[0];
   const dx = t.clientX - touchStart.x;
   const dy = t.clientY - touchStart.y;
+  const scrolled = Math.abs(window.scrollY - touchStart.scrollY) > 2;
+  const slow = Date.now() - touchStart.time > 800;
   touchStart = null;
-  if (Math.max(Math.abs(dx), Math.abs(dy)) < 60) return; // a tap, not a swipe
+  if (Math.max(Math.abs(dx), Math.abs(dy)) < 10) return; // a tap: let the click flip the card
+  // Any real movement is not a tap: don't flip on the click that follows
   suppressClick = true;
   setTimeout(() => (suppressClick = false), 400);
-  if (Math.abs(dx) > Math.abs(dy)) dx < 0 ? goNext() : goPrev();
-  else dy < 0 ? rate(true) : rate(false);
+  if (scrolled || slow) return;
+  if (Math.abs(dx) < 60 || Math.abs(dx) < 2 * Math.abs(dy)) return; // not a clear horizontal swipe
+  dx < 0 ? goNext() : goPrev();
 });
 
 document.addEventListener("keydown", (e) => {
