@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Flashcard tiếng Nhật</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>単語カード</h1>
+    <nav>
+      <button class="tab active" data-tab="study">Học</button>
+      <button class="tab" data-tab="list">Danh sách <span id="count"></span></button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== STUDY ===== -->
+    <section id="tab-study" class="panel active">
+      <div class="controls">
+        <label>Chiều học
+          <select id="direction">
+            <option value="jp">Nhật → Việt</option>
+            <option value="vn">Việt → Nhật</option>
+            <option value="mix">Trộn cả 2 mặt</option>
+          </select>
+        </label>
+        <label>Phạm vi
+          <select id="scope">
+            <option value="due">Thẻ đến hạn ôn</option>
+            <option value="all">Tất cả thẻ</option>
+            <option value="hard">Thẻ khó (hay quên)</option>
+          </select>
+        </label>
+        <label>Giọng đọc
+          <select id="voice"><option value="">Đang tải giọng...</option></select>
+        </label>
+        <button id="start" class="primary">Bắt đầu</button>
+      </div>
+
+      <div id="progress" class="progress"></div>
+
+      <div id="card-area">
+        <div id="empty" class="empty">Nhấn <b>Bắt đầu</b> để học. Chưa có từ? Vào tab <b>Thêm từ</b>.</div>
+        <div id="card" class="card hidden" tabindex="0">
+          <div class="card-inner">
+            <div class="face front" id="front"></div>
+            <div class="face back" id="back"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="nav" class="nav hidden">
+        <button id="btn-prev" class="nav-btn" title="Thẻ trước (←)"><span class="arrow">←</span><span class="lbl">Trước</span></button>
+        <button id="btn-hard" class="rate hard" title="Khó / hay quên (↓)"><span class="arrow">↓</span><span class="lbl">Khó / Hay quên</span></button>
+        <button id="btn-good" class="rate good" title="Đã nhớ (↑)"><span class="arrow">↑</span><span class="lbl">Đã nhớ</span></button>
+        <button id="btn-next" class="nav-btn" title="Thẻ sau (→)"><span class="arrow">→</span><span class="lbl">Sau</span></button>
+      </div>
+      <p class="hint">
+        <kbd>Space</kbd> lật thẻ · <kbd>←</kbd>/<kbd>→</kbd> qua lại · <kbd>↑</kbd> đã nhớ · <kbd>↓</kbd> khó · <kbd>P</kbd> phát âm
+        <br />Điện thoại: vuốt trái/phải để qua lại, vuốt lên = nhớ, vuốt xuống = khó
+      </p>
+    </section>
+
+    <!-- ===== LIST ===== -->
+    <section id="tab-list" class="panel">
+      <div class="list-toolbar">
+        <input id="search" type="search" placeholder="Tìm từ, cách đọc, nghĩa..." />
+        <button id="export" class="ghost" title="Tải file sao lưu tiến độ ôn tập">⬇ Xuất tiến độ</button>
+        <button id="import" class="ghost" title="Nhập file sao lưu tiến độ">⬆ Nhập tiến độ</button>
+        <input id="import-file" type="file" accept="application/json,.json" hidden />
+      </div>
+      <p class="muted small-note">Tiến độ ôn tập được lưu trong trình duyệt này. Hãy xuất file sao lưu định kỳ, hoặc dùng file đó để chuyển tiến độ sang thiết bị khác.</p>
+      <div id="list" class="grid"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
