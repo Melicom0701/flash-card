@@ -10,7 +10,10 @@
 </head>
 <body>
   <header>
-    <h1>単語カード</h1>
+    <div class="brand">
+      <h1>単語カード</h1>
+      <span class="brand-sub">Flashcard tiếng Nhật</span>
+    </div>
     <nav>
       <button class="tab active" data-tab="study">Học</button>
       <button class="tab" data-tab="list">Danh sách <span id="count"></span></button>
@@ -18,6 +21,14 @@
   </header>
 
   <main>
+    <!-- ===== DECKS (shared by both tabs) ===== -->
+    <section class="decks" aria-label="Bộ từ vựng">
+      <div class="section-head">
+        <h2>Bộ từ vựng</h2>
+        <span class="muted small" id="deck-current"></span>
+      </div>
+      <div id="decks" class="deck-grid" role="radiogroup"></div>
+    </section>
     <!-- ===== STUDY ===== -->
     <section id="tab-study" class="panel active">
       <div class="controls">
@@ -44,7 +55,7 @@
       <div id="progress" class="progress"></div>
 
       <div id="card-area">
-        <div id="empty" class="empty">Nhấn <b>Bắt đầu</b> để học. Chưa có từ? Vào tab <b>Thêm từ</b>.</div>
+        <div id="empty" class="empty">Chọn bộ từ vựng rồi nhấn <b>Bắt đầu</b> để học.</div>
         <div id="card" class="card hidden" tabindex="0">
           <div class="card-inner">
             <div class="face front" id="front"></div>
@@ -68,7 +79,7 @@
     <!-- ===== LIST ===== -->
     <section id="tab-list" class="panel">
       <div class="list-toolbar">
-        <input id="search" type="search" placeholder="Tìm từ, cách đọc, nghĩa..." />
+        <input id="search" type="search" placeholder="Tìm trong bộ đang chọn: từ, cách đọc, nghĩa..." />
         <button id="export" class="ghost" title="Tải file sao lưu tiến độ ôn tập">⬇ Xuất tiến độ</button>
         <button id="import" class="ghost" title="Nhập file sao lưu tiến độ">⬆ Nhập tiến độ</button>
         <input id="import-file" type="file" accept="application/json,.json" hidden />

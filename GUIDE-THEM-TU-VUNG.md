@@ -2,6 +2,8 @@
 
 Cách này **không gọi Gemini**. Nội dung thẻ do bạn (hoặc Claude Code) tự soạn thành JSON, sau đó script `add_cards.py` kiểm tra, tạo furigana và ghi vào `static/cards.json`, file mà trang web đọc trực tiếp.
 
+Mỗi thẻ thuộc **một bộ từ vựng** (`deck`). Bộ hiện có: **EMS**, **PPS**. Một từ có thể nằm trong nhiều bộ, mỗi bộ là một thẻ riêng với tiến độ ôn riêng. Trên web, chọn bộ ở đầu trang. Từ 2 bộ trở lên sẽ có thêm ô "Tất cả bộ".
+
 ---
 
 ## 1. Quy trình nhanh
@@ -9,12 +11,13 @@ Cách này **không gọi Gemini**. Nội dung thẻ do bạn (hoặc Claude Cod
 1. Soạn một file JSON chứa các thẻ mới, ví dụ `new_cards.json` (định dạng ở mục 2).
 2. Kiểm tra trước, chưa ghi gì:
    ```bash
-   python3 add_cards.py new_cards.json --dry-run
+   python3 add_cards.py new_cards.json --deck EMS --dry-run
    ```
 3. Ghi thật:
    ```bash
-   python3 add_cards.py new_cards.json
+   python3 add_cards.py new_cards.json --deck EMS
    ```
+   Muốn tạo bộ mới thì chỉ cần dùng tên bộ mới, ví dụ `--deck "Điện mặt trời"`.
 4. Xem thử trên máy: tải lại trang http://localhost:8000 (xem cách chạy trong `README.md`).
 5. Đăng lên Cloudflare Pages: commit rồi push, Cloudflare sẽ tự đăng bản mới.
    ```bash
@@ -24,7 +27,7 @@ Cách này **không gọi Gemini**. Nội dung thẻ do bạn (hoặc Claude Cod
 Có thể bỏ qua file trung gian và truyền thẳng JSON qua stdin:
 
 ```bash
-cat <<'EOF' | python3 add_cards.py -
+cat <<'EOF' | python3 add_cards.py - --deck EMS
 [{"word": "充電[じゅうでん]", "meaning": "sạc điện"}]
 EOF
 ```
@@ -38,6 +41,7 @@ Input có thể là **mảng các thẻ** hoặc **một thẻ đơn lẻ** (obj
 ```json
 [
   {
+    "deck": "EMS",
     "word": "蓄電池[ちくでんち]",
     "romaji": "chikudenchi",
     "meaning": "pin lưu trữ, ắc quy",
@@ -53,6 +57,7 @@ Input có thể là **mảng các thẻ** hoặc **một thẻ đơn lẻ** (obj
 
 | Trường            | Bắt buộc | Mô tả                                                                 |
 |-------------------|----------|-----------------------------------------------------------------------|
+| `deck`            | ✅*      | Tên bộ, ví dụ `EMS`. *Có thể bỏ, nếu chạy với `--deck EMS` (áp dụng cho các thẻ không ghi `deck`) |
 | `word`            | ✅       | Từ tiếng Nhật, **có furigana dạng ngoặc vuông** (xem mục 3)           |
 | `meaning`         | ✅       | Nghĩa tiếng Việt                                                      |
 | `reading`         |          | Cách đọc hiragana. Bỏ trống thì script tự tạo từ furigana trong `word` |
@@ -120,18 +125,18 @@ Quy tắc:
 
 | Lệnh                                           | Tác dụng                                                    |
 |------------------------------------------------|-------------------------------------------------------------|
-| `python3 add_cards.py file.json`               | Thêm thẻ mới, **bỏ qua** từ đã có (so khớp theo `word`)      |
+| `python3 add_cards.py file.json --deck EMS`    | Thêm thẻ mới vào bộ EMS, **bỏ qua** từ đã có trong bộ đó (so khớp theo bộ + `word`) |
 | `python3 add_cards.py file.json --dry-run`     | Chỉ kiểm tra và báo kết quả, không ghi file                  |
-| `python3 add_cards.py file.json --replace`     | Ghi đè nội dung thẻ trùng `word`, **giữ nguyên tiến độ ôn**  |
-| `python3 add_cards.py --remove 図面 敷地`       | Xoá thẻ theo `word` (dùng được cùng `--dry-run`)             |
+| `python3 add_cards.py file.json --replace`     | Ghi đè nội dung thẻ trùng bộ + `word`, **giữ nguyên tiến độ ôn**. Không ghi `deck` thì dùng bộ đang chứa từ đó (báo lỗi nếu từ có trong nhiều bộ) |
+| `python3 add_cards.py --remove 図面 敷地`       | Xoá thẻ theo `word` ở **mọi bộ**. Thêm `--deck PPS` để chỉ xoá trong bộ PPS (dùng được cùng `--dry-run`) |
 | `python3 add_cards.py -`                       | Đọc JSON từ stdin                                            |
 
 Ví dụ kết quả:
 
 ```
-✅ Thêm 2: 蓄電池、充電
+✅ Thêm 2: 蓄電池 [EMS]、充電 [EMS]
 ⏭  Bỏ qua 1 (đã có, dùng --replace để ghi đè): 放電
-Tổng số thẻ: 32
+Tổng số thẻ: 106 (EMS: 106)
 ```
 
 Các lỗi thường gặp:
@@ -139,6 +144,7 @@ Các lỗi thường gặp:
 | Thông báo                                        | Cách sửa                                       |
 |--------------------------------------------------|------------------------------------------------|
 | `thiếu trường bắt buộc 'word'` / `'meaning'`      | Bổ sung trường còn thiếu                       |
+| `chưa có bộ`                                      | Thêm `"deck"` vào thẻ hoặc chạy với `--deck EMS` |
 | `có kanji nhưng thiếu furigana [..]`              | Thêm `[cách đọc]` sau kanji, hoặc thêm `reading` |
 | `Ngoặc furigana không hợp lệ`                     | Đặt `[..]` ngay sau kanji, không đặt sau kana   |
 | `JSONDecodeError`                                 | JSON sai cú pháp (thiếu dấu phẩy, ngoặc kép...) |
@@ -153,11 +159,11 @@ Mở Claude Code trong thư mục project rồi gõ một trong các yêu cầu 
 
 **Thêm từ danh sách có sẵn:**
 
-> Đọc GUIDE-THEM-TU-VUNG.md rồi thêm các từ sau vào flashcard: 変電所、送電線、周波数、電圧. Viết đủ nghĩa tiếng Việt, Hán Việt, loại từ và câu ví dụ có furigana. Chạy dry-run trước rồi mới ghi.
+> Đọc GUIDE-THEM-TU-VUNG.md rồi thêm các từ sau vào bộ EMS: 変電所、送電線、周波数、電圧. Viết đủ nghĩa tiếng Việt, Hán Việt, loại từ và câu ví dụ có furigana. Chạy dry-run trước rồi mới ghi.
 
 **Thêm theo chủ đề:**
 
-> Theo GUIDE-THEM-TU-VUNG.md, thêm 15 từ vựng chuyên ngành điện mặt trời chưa có trong static/cards.json. Thêm xong thì commit và push.
+> Theo GUIDE-THEM-TU-VUNG.md, tạo bộ mới "Điện mặt trời" và thêm 15 từ vựng chuyên ngành chưa có trong static/cards.json. Thêm xong thì commit và push.
 
 **Thêm từ tài liệu:**
 

@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
-"""Thêm thẻ thủ công vào data/cards.json (không dùng Gemini).
+"""Thêm thẻ thủ công vào static/cards.json (không dùng Gemini).
+
+Mỗi thẻ thuộc một bộ (`deck`), ví dụ "EMS". Bộ lấy từ trường `deck` của thẻ, hoặc từ --deck.
 
 Cách dùng:
-    python3 add_cards.py new_cards.json          # đọc từ file
+    python3 add_cards.py new_cards.json --deck EMS   # thêm vào bộ EMS
+    python3 add_cards.py new_cards.json          # mỗi thẻ tự ghi "deck"
     cat new_cards.json | python3 add_cards.py -  # đọc từ stdin
     python3 add_cards.py new_cards.json --dry-run   # chỉ kiểm tra, không ghi
     python3 add_cards.py new_cards.json --replace   # ghi đè thẻ trùng `word` (giữ nguyên id)
@@ -115,6 +118,7 @@ def build_card(item, idx):
     pitch = parse_pitch(item.get("pitch"), reading, f"Thẻ #{idx} ({word_plain})")
 
     card = {
+        "deck": str(item.get("deck") or "").strip(),
         "word": word_plain,
         "reading": reading,
         "word_segments": word_segments,
@@ -145,11 +149,23 @@ def save(cards):
     tmp.replace(DATA_FILE)
 
 
-def remove_cards(words, dry_run):
+def deck_summary(cards):
+    counts = {}
+    for c in cards:
+        counts[c.get("deck") or "(chưa có bộ)"] = counts.get(c.get("deck") or "(chưa có bộ)", 0) + 1
+    detail = ", ".join(f"{d}: {n}" for d, n in counts.items())
+    return f"Tổng số thẻ: {len(cards)}" + (f" ({detail})" if detail else "")
+
+
+def remove_cards(words, dry_run, deck=None):
+    """Remove cards by word — in every deck, or only in `deck` when given."""
     cards = load()
     targets = set(words)
-    kept = [c for c in cards if c["word"] not in targets]
-    removed = [c["word"] for c in cards if c["word"] in targets]
+    hit = lambda c: c["word"] in targets and (not deck or c.get("deck") == deck)  # noqa: E731
+    kept = [c for c in cards if not hit(c)]
+    removed_cards = [c for c in cards if hit(c)]
+    removed = [f"{c['word']} [{c.get('deck', '')}]" for c in removed_cards]
+    missing = targets - {c["word"] for c in removed_cards}
     missing = targets - set(removed)
     if not dry_run:
         save(kept)
@@ -157,7 +173,7 @@ def remove_cards(words, dry_run):
     print(f"{prefix}🗑  Xoá {len(removed)}: {'、'.join(removed) or '-'}")
     if missing:
         print(f"{prefix}⚠️  Không tìm thấy: {'、'.join(sorted(missing))}")
-    print(f"Tổng số thẻ: {len(kept)}")
+    print(deck_summary(kept))
 
 
 def main():
@@ -165,11 +181,12 @@ def main():
     ap.add_argument("input", nargs="?", help="File JSON (mảng thẻ hoặc 1 thẻ), hoặc '-' để đọc stdin")
     ap.add_argument("--dry-run", action="store_true", help="Chỉ kiểm tra, không ghi file")
     ap.add_argument("--replace", action="store_true", help="Ghi đè nội dung thẻ trùng word")
-    ap.add_argument("--remove", nargs="+", metavar="WORD", help="Xoá các thẻ có word này")
+    ap.add_argument("--deck", help="Tên bộ cho các thẻ không ghi trường 'deck', ví dụ EMS")
+    ap.add_argument("--remove", nargs="+", metavar="WORD", help="Xoá các thẻ có word này (mọi bộ, hoặc chỉ bộ --deck)")
     args = ap.parse_args()
 
     if args.remove:
-        return remove_cards(args.remove, args.dry_run)
+        return remove_cards(args.remove, args.dry_run, (args.deck or "").strip() or None)
     if not args.input:
         ap.error("cần file JSON đầu vào (hoặc '-'), hoặc dùng --remove")
 
@@ -184,7 +201,26 @@ def main():
         sys.exit(f"❌ {e}")
 
     cards = load()
-    by_word = {c["word"]: c for c in cards}
+    # A word is unique within a deck; the same word may appear in several decks (separate progress)
+    by_key = {(c.get("deck", ""), c["word"]): c for c in cards}
+    existing = sorted({c.get("deck") for c in cards if c.get("deck")})
+
+    # Resolve each card's deck: its own "deck" > --deck > (on --replace) the only deck holding that word
+    default_deck = (args.deck or "").strip()
+    for i, nc in enumerate(new_cards):
+        nc["deck"] = nc["deck"] or default_deck
+        if not nc["deck"] and args.replace:
+            decks = [c.get("deck", "") for c in cards if c["word"] == nc["word"]]
+            if len(decks) == 1:
+                nc["deck"] = decks[0]
+            elif len(decks) > 1:
+                sys.exit(f"❌ Thẻ #{i + 1} ({nc['word']}): có trong nhiều bộ ({', '.join(decks)}), hãy chỉ rõ \"deck\" hoặc --deck")
+        if not nc["deck"]:
+            sys.exit(
+                f"❌ Thẻ #{i + 1} ({nc['word']}): chưa có bộ. Thêm \"deck\" vào thẻ hoặc dùng --deck"
+                + (f" (bộ hiện có: {', '.join(existing)})" if existing else "")
+            )
+
     added, replaced, skipped = [], [], []
     now = int(time.time() * 1000)
 
@@ -202,7 +238,8 @@ def main():
                 unknown.append(nc["word"])
 
     for nc in new_cards:
-        old = by_word.get(nc["word"])
+        key = (nc["deck"], nc["word"])
+        old = by_key.get(key)
         if old:
             if args.replace:
                 old.pop("pitch_estimated", None)
@@ -213,8 +250,8 @@ def main():
             continue
         card = {"id": uuid.uuid4().hex[:12], **nc, "created": now}
         cards.append(card)
-        by_word[nc["word"]] = card
-        added.append(nc["word"])
+        by_key[key] = card
+        added.append(f"{nc['word']} [{nc['deck']}]")
 
     if not args.dry_run:
         save(cards)
@@ -229,7 +266,7 @@ def main():
         print(f"{prefix}🎵 Pitch tự điền từ từ điển: {'、'.join(auto_filled)}")
     if unknown:
         print(f"{prefix}❓ Không có pitch trong từ điển (thêm 'pitch' + 'pitch_estimated': true rồi chạy --replace): {'、'.join(unknown)}")
-    print(f"Tổng số thẻ: {len(cards)}")
+    print(deck_summary(cards))
 
 
 if __name__ == "__main__":

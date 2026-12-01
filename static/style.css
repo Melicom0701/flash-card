@@ -42,6 +42,8 @@ header {
   max-width: 900px; margin: 0 auto; padding: 20px 16px 8px;
 }
 header h1 { margin: 0; font-family: "Noto Sans JP", sans-serif; font-size: 24px; letter-spacing: 2px; }
+.brand { display: flex; align-items: baseline; gap: 10px; }
+.brand-sub { font-size: 13px; color: var(--muted); }
 nav { display: flex; gap: 4px; background: var(--surface); padding: 4px; border-radius: 12px; border: 1px solid var(--border); }
 .tab { border: 0; background: none; color: var(--muted); padding: 8px 14px; border-radius: 8px; cursor: pointer; font: inherit; }
 .tab.active { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
@@ -69,6 +71,33 @@ textarea, input[type=search] { width: 100%; margin: 12px 0; resize: vertical; }
 .controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin: 16px 0; }
 .controls label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--muted); }
 .progress { font-size: 13px; color: var(--muted); min-height: 20px; }
+.progress-text { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; margin-bottom: 6px; }
+.progress-text b { color: var(--text); font-weight: 600; }
+.progress-bar, .deck-bar { display: block; height: 6px; border-radius: 999px; background: var(--border); overflow: hidden; }
+.progress-bar > span, .deck-bar > span { display: block; height: 100%; background: var(--accent); border-radius: inherit; transition: width .3s ease; }
+
+/* ---------- deck picker ---------- */
+.decks { margin: 8px 0 4px; }
+.section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.section-head h2 { margin: 8px 0; font-size: 15px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); font-weight: 600; }
+.small { font-size: 12px; }
+.deck-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+.deck-tile {
+  display: grid; grid-template-columns: 1fr auto; gap: 6px 8px; text-align: left;
+  background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 14px;
+  padding: 14px 16px; cursor: pointer; transition: border-color .15s, box-shadow .15s, transform .08s;
+}
+.deck-tile:hover { border-color: var(--accent); }
+.deck-tile:active { transform: scale(0.98); }
+.deck-tile.active { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft), var(--shadow); }
+.deck-name { font-size: 18px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.deck-tile.active .deck-name { color: var(--accent); }
+.deck-total { font-size: 12px; color: var(--muted); align-self: center; }
+.deck-stats { grid-column: 1 / -1; display: flex; gap: 10px; font-size: 12px; color: var(--muted); }
+.deck-stats .due { color: var(--accent); font-weight: 600; }
+.deck-bar { grid-column: 1 / -1; height: 5px; }
+.deck-bar > span { background: var(--good); }
+.deck-pct { grid-column: 1 / -1; font-size: 11px; color: var(--muted); }
 
 /* ---------- flashcard ---------- */
 #card-area { margin: 8px 0 16px; }

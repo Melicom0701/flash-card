@@ -107,6 +107,7 @@ function review(c, remembered) {
   c.due = Math.round(Date.now() + days * 86400000);
   progress[c.id] = Object.fromEntries(PROGRESS_FIELDS.map((k) => [k, c[k] || 0]));
   saveProgress();
+  renderDecks();
 }
 
 // ===================== pronunciation (Web Speech API) =====================
@@ -233,14 +234,84 @@ async function loadCards() {
   try {
     const res = await fetch("cards.json", { cache: "no-cache" });
     if (!res.ok) throw new Error(res.status + " " + res.statusText);
-    cards = (await res.json()).map((c) => ({ ...c, ...(progress[c.id] || {}) }));
+    cards = (await res.json()).map((c) => ({ ...c, deck: c.deck || NO_DECK, ...(progress[c.id] || {}) }));
   } catch (e) {
     cards = [];
     showEmpty("❌ Không tải được <b>cards.json</b>: " + esc(e.message));
   }
-  $("#count").textContent = cards.length ? `(${cards.length})` : "";
+  const names = deckNames();
+  // "Tất cả bộ" is only offered when there are 2+ decks; otherwise fall back to the first deck
+  const valid = names.includes(currentDeck) || (currentDeck === ALL_DECKS && names.length > 1);
+  if (!valid) currentDeck = names[0] || ALL_DECKS;
+  renderDecks();
   renderList();
 }
+
+// ===================== decks =====================
+// Each card has a `deck` (e.g. "EMS"). The selected deck filters both the study session and the list.
+const DECK_KEY = "flashcard.deck";
+const ALL_DECKS = "*";
+const NO_DECK = "Chưa phân bộ";
+const MASTERED_BOX = 3; // remembered at least 3 times in a row → counted as "đã thuộc"
+let currentDeck = ALL_DECKS;
+try { currentDeck = localStorage.getItem(DECK_KEY) || ALL_DECKS; } catch (e) {}
+
+/** Deck names in the order they first appear in cards.json. */
+function deckNames() {
+  return [...new Set(cards.map((c) => c.deck))];
+}
+function deckCards(deck = currentDeck) {
+  return deck === ALL_DECKS ? cards : cards.filter((c) => c.deck === deck);
+}
+function deckLabel(deck = currentDeck) {
+  return deck === ALL_DECKS ? "Tất cả bộ" : deck;
+}
+function deckStats(list) {
+  const now = Date.now();
+  return {
+    total: list.length,
+    due: list.filter((c) => (c.due || 0) <= now).length,
+    hard: list.filter((c) => (c.hard || 0) > 0).length,
+    mastered: list.filter((c) => (c.box || 0) >= MASTERED_BOX).length,
+  };
+}
+
+function deckTileHtml(deck) {
+  const st = deckStats(deckCards(deck));
+  const pct = st.total ? Math.round((st.mastered / st.total) * 100) : 0;
+  const active = deck === currentDeck;
+  return `
+    <button class="deck-tile${active ? " active" : ""}" data-deck="${esc(deck)}" role="radio" aria-checked="${active}">
+      <span class="deck-name">${esc(deckLabel(deck))}</span>
+      <span class="deck-total">${st.total} thẻ</span>
+      <span class="deck-stats">
+        <span class="${st.due ? "due" : ""}">${st.due} đến hạn</span>
+        ${st.hard ? `<span class="ko">🔥 ${st.hard} khó</span>` : ""}
+      </span>
+      <span class="deck-bar" title="Đã thuộc ${st.mastered}/${st.total} (nhớ liên tiếp từ ${MASTERED_BOX} lần)"><span style="width:${pct}%"></span></span>
+      <span class="deck-pct">Đã thuộc ${pct}%</span>
+    </button>`;
+}
+
+function renderDecks() {
+  const names = deckNames();
+  const tiles = names.length > 1 ? [...names, ALL_DECKS] : names;
+  $("#decks").innerHTML = tiles.length ? tiles.map(deckTileHtml).join("") : `<p class="muted">Chưa có bộ nào.</p>`;
+  const n = deckCards().length;
+  $("#count").textContent = n ? `(${n})` : "";
+  $("#deck-current").textContent = names.length ? `Đang chọn: ${deckLabel()}` : "";
+}
+
+$("#decks").addEventListener("click", (e) => {
+  const tile = e.target.closest("[data-deck]");
+  if (!tile || tile.dataset.deck === currentDeck) return;
+  currentDeck = tile.dataset.deck;
+  try { localStorage.setItem(DECK_KEY, currentDeck); } catch (err) {}
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+  renderDecks();
+  renderList();
+  showEmpty(`Bộ <b>${esc(deckLabel())}</b>: ${deckCards().length} thẻ. Nhấn <b>Bắt đầu</b> để học.`);
+});
 
 // ===================== tabs =====================
 document.querySelectorAll(".tab").forEach((t) =>
@@ -274,16 +345,18 @@ $("#start").addEventListener("click", () => startSession());
 function startSession(scope = $("#scope").value) {
   $("#scope").value = scope;
   const now = Date.now();
+  const source = deckCards();
   const pool =
-    scope === "due" ? cards.filter((c) => (c.due || 0) <= now)
-    : scope === "hard" ? cards.filter((c) => (c.hard || 0) > 0)
-    : cards.slice();
+    scope === "due" ? source.filter((c) => (c.due || 0) <= now)
+    : scope === "hard" ? source.filter((c) => (c.hard || 0) > 0)
+    : source.slice();
   if (!pool.length) {
-    const msg = !cards.length
-      ? "Chưa có thẻ nào. Thêm từ vào <b>static/cards.json</b> bằng <code>add_cards.py</code>."
+    const where = `trong bộ <b>${esc(deckLabel())}</b>`;
+    const msg = !source.length
+      ? `Chưa có thẻ nào ${where}. Thêm từ vào <b>static/cards.json</b> bằng <code>add_cards.py --deck</code>.`
       : scope === "hard"
-      ? "👍 Không có thẻ khó nào."
-      : "🎉 Không còn thẻ nào đến hạn. Chọn phạm vi <b>Tất cả thẻ</b> để ôn thêm.";
+      ? `👍 Không có thẻ khó nào ${where}.`
+      : `🎉 Không còn thẻ nào đến hạn ${where}. Chọn phạm vi <b>Tất cả thẻ</b> để ôn thêm.`;
     return showEmpty(msg);
   }
   const list = weightedOrder(pool).map((card) => ({ card, side: pickSide() }));
@@ -338,8 +411,11 @@ function show(i) {
 
 function updateProgress() {
   const { idx, list, remembered, hardSet } = session;
+  const pct = Math.round(((idx + 1) / list.length) * 100);
   $("#progress").innerHTML =
-    `Thẻ ${idx + 1}/${list.length} · <span class="ok">↑ nhớ ${remembered.size}</span> · <span class="ko">↓ khó ${hardSet.size}</span>`;
+    `<div class="progress-text"><span><b>${esc(deckLabel())}</b> · Thẻ ${idx + 1}/${list.length}</span>` +
+    `<span><span class="ok">↑ nhớ ${remembered.size}</span> · <span class="ko">↓ khó ${hardSet.size}</span></span></div>` +
+    `<div class="progress-bar"><span style="width:${pct}%"></span></div>`;
   $("#btn-prev").disabled = idx <= 0;
 }
 
@@ -358,7 +434,7 @@ function renderCard(c, side) {
   // ---- FRONT: no furigana ----
   if (side === "jp") {
     $("#front").innerHTML = `
-      <span class="label">Tiếng Nhật</span>${hardBadge}
+      <span class="label">Tiếng Nhật · ${esc(c.deck)}</span>${hardBadge}
       <div class="word">${esc(c.word)}</div>
       <div>
         <button class="speak" data-speak="${esc(c.reading || c.word)}">🔊 Phát âm</button>
@@ -367,7 +443,7 @@ function renderCard(c, side) {
       <div class="tap">Nhấn để lật thẻ</div>`;
   } else {
     $("#front").innerHTML = `
-      <span class="label">Tiếng Việt</span>${hardBadge}
+      <span class="label">Tiếng Việt · ${esc(c.deck)}</span>${hardBadge}
       <div class="meaning-big">${esc(c.meaning)}</div>
       ${c.word_type ? `<div class="tags"><span class="tag">${esc(c.word_type)}</span></div>` : ""}
       <div class="tap">Từ tiếng Nhật là gì? Nhấn để lật thẻ</div>`;
@@ -519,14 +595,14 @@ function itemHtml(c) {
       <div class="word">${renderSegments(c.word_segments, true)}</div>
       ${c.pitch != null ? `<div class="small jp list-pitch">${pitchHtml(c, true)}</div>` : ""}
       <div class="meaning">${esc(c.meaning)}</div>
-      <div class="small">${[c.word_type, c.jlpt, c.han_viet && c.han_viet.toUpperCase()].filter(Boolean).map(esc).join(" · ")}${c.hard ? ` · <span class="ko">🔥 khó ${c.hard}</span>` : ""}</div>
+      <div class="small">${[currentDeck === ALL_DECKS && c.deck, c.word_type, c.jlpt, c.han_viet && c.han_viet.toUpperCase()].filter(Boolean).map(esc).join(" · ")}${c.hard ? ` · <span class="ko">🔥 khó ${c.hard}</span>` : ""}</div>
       ${c.example ? `<div class="small jp" style="margin-top:6px">${esc(c.example)}</div>` : ""}
     </div>`;
 }
 
 function renderList() {
   const q = $("#search").value.trim().toLowerCase();
-  const filtered = cards
+  const filtered = deckCards()
     .filter((c) => !q || [c.word, c.reading, c.romaji, c.meaning, c.han_viet].some((f) => (f || "").toLowerCase().includes(q)))
     .sort((a, b) => b.created - a.created);
   $("#list").innerHTML = filtered.length

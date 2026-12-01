@@ -1,6 +1,7 @@
 [
   {
     "id": "b92b352c2618",
+    "deck": "EMS",
     "word": "系統用蓄電池",
     "reading": "けいとうようちくでんち",
     "word_segments": [
@@ -87,6 +88,7 @@
   },
   {
     "id": "dd41950900b1",
+    "deck": "EMS",
     "word": "系統",
     "reading": "けいとう",
     "word_segments": [
@@ -156,6 +158,7 @@
   },
   {
     "id": "ec7d91a24cc8",
+    "deck": "EMS",
     "word": "蓄電所",
     "reading": "ちくでんしょ",
     "word_segments": [
@@ -238,6 +241,7 @@
   },
   {
     "id": "19dc8f70ba2c",
+    "deck": "EMS",
     "word": "発電所",
     "reading": "はつでんしょ",
     "word_segments": [
@@ -316,6 +320,7 @@
   },
   {
     "id": "b31729049793",
+    "deck": "EMS",
     "word": "制御",
     "reading": "せいぎょ",
     "word_segments": [
@@ -377,6 +382,7 @@
   },
   {
     "id": "9f177c9eb501",
+    "deck": "EMS",
     "word": "指令",
     "reading": "しれい",
     "word_segments": [
@@ -466,6 +472,7 @@
   },
   {
     "id": "913712df38aa",
+    "deck": "EMS",
     "word": "充電",
     "reading": "じゅうでん",
     "word_segments": [
@@ -539,6 +546,7 @@
   },
   {
     "id": "99c0c9dd6306",
+    "deck": "EMS",
     "word": "放電",
     "reading": "ほうでん",
     "word_segments": [
@@ -612,6 +620,7 @@
   },
   {
     "id": "56ff769507e5",
+    "deck": "EMS",
     "word": "残量",
     "reading": "ざんりょう",
     "word_segments": [
@@ -673,6 +682,7 @@
   },
   {
     "id": "d83a1cf27794",
+    "deck": "EMS",
     "word": "出力",
     "reading": "しゅつりょく",
     "word_segments": [
@@ -726,6 +736,7 @@
   },
   {
     "id": "69f761c5bac3",
+    "deck": "EMS",
     "word": "計画",
     "reading": "けいかく",
     "word_segments": [
@@ -791,6 +802,7 @@
   },
   {
     "id": "73e25c4600d0",
+    "deck": "EMS",
     "word": "優先順位",
     "reading": "ゆうせんじゅんい",
     "word_segments": [
@@ -869,6 +881,7 @@
   },
   {
     "id": "4a6484586727",
+    "deck": "EMS",
     "word": "最適化",
     "reading": "さいてきか",
     "word_segments": [
@@ -946,6 +959,7 @@
   },
   {
     "id": "bede27e516e3",
+    "deck": "EMS",
     "word": "キュービクル",
     "reading": "キュービクル",
     "word_segments": [
@@ -984,6 +998,7 @@
   },
   {
     "id": "1897415e5f35",
+    "deck": "EMS",
     "word": "パワーコンディショナー",
     "reading": "パワーコンディショナー",
     "word_segments": [
@@ -1046,6 +1061,7 @@
   },
   {
     "id": "04b0a358c8ab",
+    "deck": "EMS",
     "word": "パワコン",
     "reading": "パワコン",
     "word_segments": [
@@ -1084,6 +1100,7 @@
   },
   {
     "id": "4f133b0bc3d4",
+    "deck": "EMS",
     "word": "PLC",
     "reading": "ピーエルシー",
     "word_segments": [
@@ -1122,6 +1139,7 @@
   },
   {
     "id": "28e7b923ef8a",
+    "deck": "EMS",
     "word": "制御器",
     "reading": "せいぎょき",
     "word_segments": [
@@ -1191,6 +1209,7 @@
   },
   {
     "id": "cc6022104ed1",
+    "deck": "EMS",
     "word": "コンテナ",
     "reading": "コンテナ",
     "word_segments": [
@@ -1245,6 +1264,7 @@
   },
   {
     "id": "7a4cd9354fbf",
+    "deck": "EMS",
     "word": "セル",
     "reading": "セル",
     "word_segments": [
@@ -1298,6 +1318,7 @@
   },
   {
     "id": "d5d9817656b1",
+    "deck": "EMS",
     "word": "モジュール",
     "reading": "モジュール",
     "word_segments": [
@@ -1327,6 +1348,7 @@
   },
   {
     "id": "64919406375a",
+    "deck": "EMS",
     "word": "ラック",
     "reading": "ラック",
     "word_segments": [
@@ -1377,6 +1399,7 @@
   },
   {
     "id": "6db9e5a09b89",
+    "deck": "EMS",
     "word": "トランス",
     "reading": "トランス",
     "word_segments": [
@@ -1427,6 +1450,7 @@
   },
   {
     "id": "4b9d61a1aa53",
+    "deck": "EMS",
     "word": "保安機器",
     "reading": "ほあんきき",
     "word_segments": [
@@ -1517,6 +1541,7 @@
   },
   {
     "id": "3a434333330f",
+    "deck": "EMS",
     "word": "リレー",
     "reading": "リレー",
     "word_segments": [
@@ -1578,6 +1603,7 @@
   },
   {
     "id": "26f31619548c",
+    "deck": "EMS",
     "word": "メーター",
     "reading": "メーター",
     "word_segments": [
@@ -1631,6 +1657,7 @@
   },
   {
     "id": "dc55efcdab1b",
+    "deck": "EMS",
     "word": "LANケーブル",
     "reading": "ランケーブル",
     "word_segments": [
@@ -1661,6 +1688,7 @@
   },
   {
     "id": "5d29ae164e26",
+    "deck": "EMS",
     "word": "基礎",
     "reading": "きそ",
     "word_segments": [
@@ -1731,6 +1759,7 @@
   },
   {
     "id": "b8def8ba81ce",
+    "deck": "EMS",
     "word": "図面",
     "reading": "ずめん",
     "word_segments": [
@@ -1804,6 +1833,7 @@
   },
   {
     "id": "847342d8c7be",
+    "deck": "EMS",
     "word": "敷地",
     "reading": "しきち",
     "word_segments": [
@@ -1861,6 +1891,7 @@
   },
   {
     "id": "b9a70260625a",
+    "deck": "EMS",
     "word": "電圧",
     "reading": "でんあつ",
     "word_segments": [
@@ -1918,6 +1949,7 @@
   },
   {
     "id": "fea1e90e4aa7",
+    "deck": "EMS",
     "word": "電流",
     "reading": "でんりゅう",
     "word_segments": [
@@ -1975,6 +2007,7 @@
   },
   {
     "id": "1a8d52a0e2a3",
+    "deck": "EMS",
     "word": "低圧",
     "reading": "ていあつ",
     "word_segments": [
@@ -2040,6 +2073,7 @@
   },
   {
     "id": "c576cdd01ea8",
+    "deck": "EMS",
     "word": "高圧",
     "reading": "こうあつ",
     "word_segments": [
@@ -2113,6 +2147,7 @@
   },
   {
     "id": "f4ac3d7d9da8",
+    "deck": "EMS",
     "word": "特別高圧",
     "reading": "とくべつこうあつ",
     "word_segments": [
@@ -2195,6 +2230,7 @@
   },
   {
     "id": "59a22652aeef",
+    "deck": "EMS",
     "word": "三相",
     "reading": "さんそう",
     "word_segments": [
@@ -2257,6 +2293,7 @@
   },
   {
     "id": "030c71498292",
+    "deck": "EMS",
     "word": "電力線",
     "reading": "でんりょくせん",
     "word_segments": [
@@ -2343,6 +2380,7 @@
   },
   {
     "id": "c2e762c953ea",
+    "deck": "EMS",
     "word": "動力線",
     "reading": "どうりょくせん",
     "word_segments": [
@@ -2409,6 +2447,7 @@
   },
   {
     "id": "5aa12a31eb0d",
+    "deck": "EMS",
     "word": "通信線",
     "reading": "つうしんせん",
     "word_segments": [
@@ -2475,6 +2514,7 @@
   },
   {
     "id": "0bebd47b41f0",
+    "deck": "EMS",
     "word": "弱電",
     "reading": "じゃくでん",
     "word_segments": [
@@ -2544,6 +2584,7 @@
   },
   {
     "id": "76962e302a7c",
+    "deck": "EMS",
     "word": "強電",
     "reading": "きょうでん",
     "word_segments": [
@@ -2621,6 +2662,7 @@
   },
   {
     "id": "3d95126a9501",
+    "deck": "EMS",
     "word": "電柱",
     "reading": "でんちゅう",
     "word_segments": [
@@ -2682,6 +2724,7 @@
   },
   {
     "id": "d063a31f740c",
+    "deck": "EMS",
     "word": "送配電事業者",
     "reading": "そうはいでんじぎょうしゃ",
     "word_segments": [
@@ -2780,6 +2823,7 @@
   },
   {
     "id": "c83c6c428dbe",
+    "deck": "EMS",
     "word": "接続",
     "reading": "せつぞく",
     "word_segments": [
@@ -2845,6 +2889,7 @@
   },
   {
     "id": "94766efcfc2e",
+    "deck": "EMS",
     "word": "停電",
     "reading": "ていでん",
     "word_segments": [
@@ -2898,6 +2943,7 @@
   },
   {
     "id": "24d6b7c5910b",
+    "deck": "EMS",
     "word": "大規模停電",
     "reading": "だいきぼていでん",
     "word_segments": [
@@ -3000,6 +3046,7 @@
   },
   {
     "id": "f583359125fd",
+    "deck": "EMS",
     "word": "非常停止",
     "reading": "ひじょうていし",
     "word_segments": [
@@ -3078,6 +3125,7 @@
   },
   {
     "id": "9dfe513860bf",
+    "deck": "EMS",
     "word": "短絡",
     "reading": "たんらく",
     "word_segments": [
@@ -3155,6 +3203,7 @@
   },
   {
     "id": "2ffa8c4bd847",
+    "deck": "EMS",
     "word": "ショート",
     "reading": "ショート",
     "word_segments": [
@@ -3196,6 +3245,7 @@
   },
   {
     "id": "d1f40a58bd9d",
+    "deck": "EMS",
     "word": "電解液",
     "reading": "でんかいえき",
     "word_segments": [
@@ -3265,6 +3315,7 @@
   },
   {
     "id": "473fc5c28d64",
+    "deck": "EMS",
     "word": "冷却",
     "reading": "れいきゃく",
     "word_segments": [
@@ -3338,6 +3389,7 @@
   },
   {
     "id": "6574aeb7bc52",
+    "deck": "EMS",
     "word": "外気",
     "reading": "がいき",
     "word_segments": [
@@ -3407,6 +3459,7 @@
   },
   {
     "id": "b566332e1b2e",
+    "deck": "EMS",
     "word": "直射日光",
     "reading": "ちょくしゃにっこう",
     "word_segments": [
@@ -3477,6 +3530,7 @@
   },
   {
     "id": "4f2dee2b83a8",
+    "deck": "EMS",
     "word": "太陽光",
     "reading": "たいようこう",
     "word_segments": [
@@ -3555,6 +3609,7 @@
   },
   {
     "id": "e6eecef31bdb",
+    "deck": "EMS",
     "word": "認証試験",
     "reading": "にんしょうしけん",
     "word_segments": [
@@ -3633,6 +3688,7 @@
   },
   {
     "id": "6a9e1d960947",
+    "deck": "EMS",
     "word": "電力市場",
     "reading": "でんりょくしじょう",
     "word_segments": [
@@ -3723,6 +3779,7 @@
   },
   {
     "id": "b3a0bd700d86",
+    "deck": "EMS",
     "word": "取引",
     "reading": "とりひき",
     "word_segments": [
@@ -3788,6 +3845,7 @@
   },
   {
     "id": "667da0512dc5",
+    "deck": "EMS",
     "word": "儲ける",
     "reading": "もうける",
     "word_segments": [
@@ -3857,6 +3915,7 @@
   },
   {
     "id": "ecfd47bf01e4",
+    "deck": "EMS",
     "word": "収益",
     "reading": "しゅうえき",
     "word_segments": [
@@ -3927,6 +3986,7 @@
   },
   {
     "id": "dda4caf90d9c",
+    "deck": "EMS",
     "word": "利益",
     "reading": "りえき",
     "word_segments": [
@@ -3984,6 +4044,7 @@
   },
   {
     "id": "cb4fc6c8e86d",
+    "deck": "EMS",
     "word": "助成金",
     "reading": "じょせいきん",
     "word_segments": [
@@ -4053,6 +4114,7 @@
   },
   {
     "id": "38420dc6f7bd",
+    "deck": "EMS",
     "word": "商品化",
     "reading": "しょうひんか",
     "word_segments": [
@@ -4114,6 +4176,7 @@
   },
   {
     "id": "0cebd1b99bed",
+    "deck": "EMS",
     "word": "負担",
     "reading": "ふたん",
     "word_segments": [
@@ -4183,6 +4246,7 @@
   },
   {
     "id": "a1e3176f09f5",
+    "deck": "EMS",
     "word": "要件",
     "reading": "ようけん",
     "word_segments": [
@@ -4237,6 +4301,7 @@
   },
   {
     "id": "a0cc4fb2014c",
+    "deck": "EMS",
     "word": "申請",
     "reading": "しんせい",
     "word_segments": [
@@ -4298,6 +4363,7 @@
   },
   {
     "id": "98e4581da9ac",
+    "deck": "EMS",
     "word": "答弁",
     "reading": "とうべん",
     "word_segments": [
@@ -4363,6 +4429,7 @@
   },
   {
     "id": "d348f76fe0b9",
+    "deck": "EMS",
     "word": "押し返す",
     "reading": "おしかえす",
     "word_segments": [
@@ -4440,6 +4507,7 @@
   },
   {
     "id": "cbe49fafbeec",
+    "deck": "EMS",
     "word": "開発",
     "reading": "かいはつ",
     "word_segments": [
@@ -4485,6 +4553,7 @@
   },
   {
     "id": "32ef7cb2a3b1",
+    "deck": "EMS",
     "word": "設計",
     "reading": "せっけい",
     "word_segments": [
@@ -4542,6 +4611,7 @@
   },
   {
     "id": "78778bfd7624",
+    "deck": "EMS",
     "word": "スペック",
     "reading": "スペック",
     "word_segments": [
@@ -4583,6 +4653,7 @@
   },
   {
     "id": "4e1307503c5a",
+    "deck": "EMS",
     "word": "仕様",
     "reading": "しよう",
     "word_segments": [
@@ -4636,6 +4707,7 @@
   },
   {
     "id": "70e5eedd89fa",
+    "deck": "EMS",
     "word": "検証",
     "reading": "けんしょう",
     "word_segments": [
@@ -4709,6 +4781,7 @@
   },
   {
     "id": "33116571e70b",
+    "deck": "EMS",
     "word": "リリース",
     "reading": "リリース",
     "word_segments": [
@@ -4750,6 +4823,7 @@
   },
   {
     "id": "348e1afde4a6",
+    "deck": "EMS",
     "word": "自動化",
     "reading": "じどうか",
     "word_segments": [
@@ -4815,6 +4889,7 @@
   },
   {
     "id": "3b2ec4e446ba",
+    "deck": "EMS",
     "word": "遠隔",
     "reading": "えんかく",
     "word_segments": [
@@ -4884,6 +4959,7 @@
   },
   {
     "id": "982e674a61b2",
+    "deck": "EMS",
     "word": "現地",
     "reading": "げんち",
     "word_segments": [
@@ -4941,6 +5017,7 @@
   },
   {
     "id": "96606bbfbdc5",
+    "deck": "EMS",
     "word": "工事",
     "reading": "こうじ",
     "word_segments": [
@@ -4998,6 +5075,7 @@
   },
   {
     "id": "1012abcc938a",
+    "deck": "EMS",
     "word": "運用",
     "reading": "うんよう",
     "word_segments": [
@@ -5063,6 +5141,7 @@
   },
   {
     "id": "08de85c857c4",
+    "deck": "EMS",
     "word": "構想段階",
     "reading": "こうそうだんかい",
     "word_segments": [
@@ -5137,6 +5216,7 @@
   },
   {
     "id": "68995c42dc8c",
+    "deck": "EMS",
     "word": "手作業",
     "reading": "てさぎょう",
     "word_segments": [
@@ -5202,6 +5282,7 @@
   },
   {
     "id": "24a04e1f3686",
+    "deck": "EMS",
     "word": "コンパイル",
     "reading": "コンパイル",
     "word_segments": [
@@ -5239,6 +5320,7 @@
   },
   {
     "id": "bd05f1820c58",
+    "deck": "EMS",
     "word": "実行速度",
     "reading": "じっこうそくど",
     "word_segments": [
@@ -5313,6 +5395,7 @@
   },
   {
     "id": "0cc7165f8ff0",
+    "deck": "EMS",
     "word": "消費電力",
     "reading": "しょうひでんりょく",
     "word_segments": [
@@ -5391,6 +5474,7 @@
   },
   {
     "id": "75442a4aa76a",
+    "deck": "EMS",
     "word": "肝臓",
     "reading": "かんぞう",
     "word_segments": [
@@ -5444,6 +5528,7 @@
   },
   {
     "id": "6fca3542d9cb",
+    "deck": "EMS",
     "word": "心臓",
     "reading": "しんぞう",
     "word_segments": [
@@ -5489,6 +5574,7 @@
   },
   {
     "id": "8157ee38b0b9",
+    "deck": "EMS",
     "word": "血管",
     "reading": "けっかん",
     "word_segments": [
@@ -5554,6 +5640,7 @@
   },
   {
     "id": "1b0edeaf66b3",
+    "deck": "EMS",
     "word": "神経",
     "reading": "しんけい",
     "word_segments": [
@@ -5623,6 +5710,7 @@
   },
   {
     "id": "134c9471b89d",
+    "deck": "EMS",
     "word": "脳みそ",
     "reading": "のうみそ",
     "word_segments": [
@@ -5680,6 +5768,7 @@
   },
   {
     "id": "4679c94a0e95",
+    "deck": "EMS",
     "word": "ブレイン",
     "reading": "ブレイン",
     "word_segments": [
@@ -5721,6 +5810,7 @@
   },
   {
     "id": "022931aba513",
+    "deck": "EMS",
     "word": "内臓",
     "reading": "ないぞう",
     "word_segments": [
@@ -5786,6 +5876,7 @@
   },
   {
     "id": "c96ace9b9207",
+    "deck": "EMS",
     "word": "ピンとこない",
     "reading": "ピンとこない",
     "word_segments": [
@@ -5832,6 +5923,7 @@
   },
   {
     "id": "0f6122d1db35",
+    "deck": "EMS",
     "word": "イメージがつく",
     "reading": "イメージがつく",
     "word_segments": [
@@ -5878,6 +5970,7 @@
   },
   {
     "id": "7351d8c612f7",
+    "deck": "EMS",
     "word": "ぐっとくる",
     "reading": "ぐっとくる",
     "word_segments": [
@@ -5916,6 +6009,7 @@
   },
   {
     "id": "0d64bc58b1f8",
+    "deck": "EMS",
     "word": "親方",
     "reading": "おやかた",
     "word_segments": [
@@ -5982,6 +6076,7 @@
   },
   {
     "id": "dd43c07c28b0",
+    "deck": "EMS",
     "word": "しょうがない",
     "reading": "しょうがない",
     "word_segments": [
@@ -6016,6 +6111,7 @@
   },
   {
     "id": "3c13e9b7fd2e",
+    "deck": "EMS",
     "word": "どうしようもない",
     "reading": "どうしようもない",
     "word_segments": [
@@ -6062,6 +6158,7 @@
   },
   {
     "id": "86b99e6e038c",
+    "deck": "EMS",
     "word": "悩ましい",
     "reading": "なやましい",
     "word_segments": [
@@ -6111,6 +6208,7 @@
   },
   {
     "id": "ccd27b13d94e",
+    "deck": "EMS",
     "word": "気を使う",
     "reading": "きをつかう",
     "word_segments": [
@@ -6189,6 +6287,7 @@
   },
   {
     "id": "16b5349e5bad",
+    "deck": "EMS",
     "word": "手が足りない",
     "reading": "てがたりない",
     "word_segments": [
@@ -6255,6 +6354,7 @@
   },
   {
     "id": "4dd458fc9181",
+    "deck": "EMS",
     "word": "頼りになる",
     "reading": "たよりになる",
     "word_segments": [
@@ -6305,6 +6405,7 @@
   },
   {
     "id": "19a89888eae5",
+    "deck": "EMS",
     "word": "喧嘩する",
     "reading": "けんかする",
     "word_segments": [
@@ -6383,6 +6484,7 @@
   },
   {
     "id": "bb193642ba1f",
+    "deck": "EMS",
     "word": "尖っている",
     "reading": "とがっている",
     "word_segments": [
@@ -6445,6 +6547,7 @@
   },
   {
     "id": "c1df6b677774",
+    "deck": "EMS",
     "word": "破綻する",
     "reading": "はたんする",
     "word_segments": [
@@ -6527,6 +6630,7 @@
   },
   {
     "id": "c8044f8e261b",
+    "deck": "EMS",
     "word": "張り巡らせる",
     "reading": "はりめぐらせる",
     "word_segments": [
@@ -6591,5 +6695,6916 @@
       0
     ],
     "pitch_estimated": true
+  },
+  {
+    "id": "f1ea8f4cfb0d",
+    "deck": "PPS",
+    "word": "改めまして",
+    "reading": "あらためまして",
+    "word_segments": [
+      {
+        "text": "改",
+        "reading": "あらた"
+      },
+      {
+        "text": "めまして",
+        "reading": ""
+      }
+    ],
+    "romaji": "aratamemashite",
+    "meaning": "Một lần nữa; dùng khi bắt đầu lại phần chào hỏi, giới thiệu một cách trang trọng",
+    "han_viet": "Cải",
+    "word_type": "cụm từ chào hỏi",
+    "jlpt": "",
+    "example": "改めまして、PPS事業部の田中です。",
+    "example_segments": [
+      {
+        "text": "改",
+        "reading": "あらた"
+      },
+      {
+        "text": "めまして、PPS",
+        "reading": ""
+      },
+      {
+        "text": "事業部",
+        "reading": "じぎょうぶ"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "田中",
+        "reading": "たなか"
+      },
+      {
+        "text": "です。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "あらためまして、PPSじぎょうぶのたなかです。",
+    "example_meaning": "Xin giới thiệu lại, tôi là Tanaka thuộc bộ phận kinh doanh PPS.",
+    "pitch": [
+      5
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "d580d10b3ea1",
+    "deck": "PPS",
+    "word": "そもそも",
+    "reading": "そもそも",
+    "word_segments": [
+      {
+        "text": "そもそも",
+        "reading": ""
+      }
+    ],
+    "romaji": "somosomo",
+    "meaning": "Trước hết, xét từ căn bản; \"vốn dĩ… là gì?\"",
+    "han_viet": "",
+    "word_type": "phó từ",
+    "jlpt": "",
+    "example": "そもそも新電力とは何でしょうか。",
+    "example_segments": [
+      {
+        "text": "そもそも",
+        "reading": ""
+      },
+      {
+        "text": "新電力",
+        "reading": "しんでんりょく"
+      },
+      {
+        "text": "とは",
+        "reading": ""
+      },
+      {
+        "text": "何",
+        "reading": "なん"
+      },
+      {
+        "text": "でしょうか。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "そもそもしんでんりょくとはなんでしょうか。",
+    "example_meaning": "Trước hết, \"nhà cung cấp điện mới\" vốn dĩ là gì?",
+    "pitch": [
+      1
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "16c5ec583232",
+    "deck": "PPS",
+    "word": "いわゆる",
+    "reading": "いわゆる",
+    "word_segments": [
+      {
+        "text": "いわゆる",
+        "reading": ""
+      }
+    ],
+    "romaji": "iwayuru",
+    "meaning": "Cái thường được gọi là…",
+    "han_viet": "",
+    "word_type": "liên thể từ",
+    "jlpt": "",
+    "example": "これがいわゆる「電力自由化」です。",
+    "example_segments": [
+      {
+        "text": "これがいわゆる「",
+        "reading": ""
+      },
+      {
+        "text": "電力自由化",
+        "reading": "でんりょくじゆうか"
+      },
+      {
+        "text": "」です。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "これがいわゆる「でんりょくじゆうか」です。",
+    "example_meaning": "Đây chính là cái thường được gọi là \"tự do hóa điện lực\".",
+    "pitch": [
+      3,
+      2
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "a679974a70dd",
+    "deck": "PPS",
+    "word": "具体的な",
+    "reading": "ぐたいてきな",
+    "word_segments": [
+      {
+        "text": "具体的",
+        "reading": "ぐたいてき"
+      },
+      {
+        "text": "な",
+        "reading": ""
+      }
+    ],
+    "romaji": "gutaiteki na",
+    "meaning": "Cụ thể",
+    "han_viet": "Cụ thể đích",
+    "word_type": "tính từ đuôi な",
+    "jlpt": "",
+    "example": "具体的な事例を紹介します。",
+    "example_segments": [
+      {
+        "text": "具体的",
+        "reading": "ぐたいてき"
+      },
+      {
+        "text": "な",
+        "reading": ""
+      },
+      {
+        "text": "事例",
+        "reading": "じれい"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "紹介",
+        "reading": "しょうかい"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ぐたいてきなじれいをしょうかいします。",
+    "example_meaning": "Tôi xin giới thiệu một ví dụ cụ thể.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "902e66a62d37",
+    "deck": "PPS",
+    "word": "現状",
+    "reading": "げんじょう",
+    "word_segments": [
+      {
+        "text": "現状",
+        "reading": "げんじょう"
+      }
+    ],
+    "romaji": "genjou",
+    "meaning": "Tình hình hiện tại, thực trạng",
+    "han_viet": "Hiện trạng",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "まず現状を説明します。",
+    "example_segments": [
+      {
+        "text": "まず",
+        "reading": ""
+      },
+      {
+        "text": "現状",
+        "reading": "げんじょう"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "説明",
+        "reading": "せつめい"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "まずげんじょうをせつめいします。",
+    "example_meaning": "Trước tiên tôi xin giải thích tình hình hiện tại.",
+    "pitch": [
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "7b96418d7ff1",
+    "deck": "PPS",
+    "word": "一方で",
+    "reading": "いっぽうで",
+    "word_segments": [
+      {
+        "text": "一方",
+        "reading": "いっぽう"
+      },
+      {
+        "text": "で",
+        "reading": ""
+      }
+    ],
+    "romaji": "ippou de",
+    "meaning": "Mặt khác; trong khi đó",
+    "han_viet": "Nhất phương",
+    "word_type": "liên từ",
+    "jlpt": "",
+    "example": "売上は増えました。一方で、費用も増えています。",
+    "example_segments": [
+      {
+        "text": "売上",
+        "reading": "うりあげ"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      },
+      {
+        "text": "増",
+        "reading": "ふ"
+      },
+      {
+        "text": "えました。",
+        "reading": ""
+      },
+      {
+        "text": "一方",
+        "reading": "いっぽう"
+      },
+      {
+        "text": "で、",
+        "reading": ""
+      },
+      {
+        "text": "費用",
+        "reading": "ひよう"
+      },
+      {
+        "text": "も",
+        "reading": ""
+      },
+      {
+        "text": "増",
+        "reading": "ふ"
+      },
+      {
+        "text": "えています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "うりあげはふえました。いっぽうで、ひようもふえています。",
+    "example_meaning": "Doanh thu đã tăng. Mặt khác, chi phí cũng đang tăng.",
+    "pitch": [
+      3
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "33d874d734c8",
+    "deck": "PPS",
+    "word": "課題",
+    "reading": "かだい",
+    "word_segments": [
+      {
+        "text": "課題",
+        "reading": "かだい"
+      }
+    ],
+    "romaji": "kadai",
+    "meaning": "Vấn đề, thách thức cần giải quyết",
+    "han_viet": "Khóa đề",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "運用の課題を整理しましょう。",
+    "example_segments": [
+      {
+        "text": "運用",
+        "reading": "うんよう"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "課題",
+        "reading": "かだい"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "整理",
+        "reading": "せいり"
+      },
+      {
+        "text": "しましょう。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "うんようのかだいをせいりしましょう。",
+    "example_meaning": "Hãy cùng sắp xếp lại các vấn đề trong vận hành.",
+    "pitch": [
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "4f4e65d141ac",
+    "deck": "PPS",
+    "word": "取り組む",
+    "reading": "とりくむ",
+    "word_segments": [
+      {
+        "text": "取",
+        "reading": "と"
+      },
+      {
+        "text": "り",
+        "reading": ""
+      },
+      {
+        "text": "組",
+        "reading": "く"
+      },
+      {
+        "text": "む",
+        "reading": ""
+      }
+    ],
+    "romaji": "torikumu",
+    "meaning": "Tập trung thực hiện, bắt tay giải quyết một việc",
+    "han_viet": "Thủ tổ",
+    "word_type": "động từ nhóm 1",
+    "jlpt": "",
+    "example": "業務効率化に取り組んでいます。",
+    "example_segments": [
+      {
+        "text": "業務効率化",
+        "reading": "ぎょうむこうりつか"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "取",
+        "reading": "と"
+      },
+      {
+        "text": "り",
+        "reading": ""
+      },
+      {
+        "text": "組",
+        "reading": "く"
+      },
+      {
+        "text": "んでいます。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ぎょうむこうりつかにとりくんでいます。",
+    "example_meaning": "Chúng tôi đang tập trung nâng cao hiệu quả công việc.",
+    "pitch": [
+      3,
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "589d3a7b602d",
+    "deck": "PPS",
+    "word": "概要",
+    "reading": "がいよう",
+    "word_segments": [
+      {
+        "text": "概要",
+        "reading": "がいよう"
+      }
+    ],
+    "romaji": "gaiyou",
+    "meaning": "Tổng quan, nội dung khái quát",
+    "han_viet": "Khái yếu",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "プロジェクトの概要を説明します。",
+    "example_segments": [
+      {
+        "text": "プロジェクトの",
+        "reading": ""
+      },
+      {
+        "text": "概要",
+        "reading": "がいよう"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "説明",
+        "reading": "せつめい"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "プロジェクトのがいようをせつめいします。",
+    "example_meaning": "Tôi xin trình bày tổng quan dự án.",
+    "pitch": [
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "9cfa35dc978d",
+    "deck": "PPS",
+    "word": "把握する",
+    "reading": "はあくする",
+    "word_segments": [
+      {
+        "text": "把握",
+        "reading": "はあく"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "haaku suru",
+    "meaning": "Nắm rõ, hiểu được tình hình thực tế",
+    "han_viet": "Bả ác",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "蓄電池の状態を常に把握する必要があります。",
+    "example_segments": [
+      {
+        "text": "蓄電池",
+        "reading": "ちくでんち"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "状態",
+        "reading": "じょうたい"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "常",
+        "reading": "つね"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "把握",
+        "reading": "はあく"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      },
+      {
+        "text": "必要",
+        "reading": "ひつよう"
+      },
+      {
+        "text": "があります。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ちくでんちのじょうたいをつねにはあくするひつようがあります。",
+    "example_meaning": "Cần luôn nắm rõ tình trạng của pin lưu trữ.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "01122dedb5b0",
+    "deck": "PPS",
+    "word": "頻繁に",
+    "reading": "ひんぱんに",
+    "word_segments": [
+      {
+        "text": "頻繁",
+        "reading": "ひんぱん"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      }
+    ],
+    "romaji": "hinpan ni",
+    "meaning": "Thường xuyên, với tần suất cao",
+    "han_viet": "Tần phồn",
+    "word_type": "phó từ",
+    "jlpt": "",
+    "example": "市場価格は頻繁に変わります。",
+    "example_segments": [
+      {
+        "text": "市場価格",
+        "reading": "しじょうかかく"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      },
+      {
+        "text": "頻繁",
+        "reading": "ひんぱん"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "変",
+        "reading": "か"
+      },
+      {
+        "text": "わります。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "しじょうかかくはひんぱんにかわります。",
+    "example_meaning": "Giá thị trường thay đổi thường xuyên.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "cb8c511006e6",
+    "deck": "PPS",
+    "word": "検討する",
+    "reading": "けんとうする",
+    "word_segments": [
+      {
+        "text": "検討",
+        "reading": "けんとう"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "kentou suru",
+    "meaning": "Xem xét, cân nhắc phương án",
+    "han_viet": "Kiểm thảo",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "新しいプランの導入を検討しています。",
+    "example_segments": [
+      {
+        "text": "新",
+        "reading": "あたら"
+      },
+      {
+        "text": "しいプランの",
+        "reading": ""
+      },
+      {
+        "text": "導入",
+        "reading": "どうにゅう"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "検討",
+        "reading": "けんとう"
+      },
+      {
+        "text": "しています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "あたらしいプランのどうにゅうをけんとうしています。",
+    "example_meaning": "Chúng tôi đang cân nhắc việc áp dụng gói mới.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "fcf74e566134",
+    "deck": "PPS",
+    "word": "質疑応答",
+    "reading": "しつぎおうとう",
+    "word_segments": [
+      {
+        "text": "質疑応答",
+        "reading": "しつぎおうとう"
+      }
+    ],
+    "romaji": "shitsugi outou",
+    "meaning": "Phần hỏi đáp",
+    "han_viet": "Chất nghi ứng đáp",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "最後に質疑応答の時間を設けます。",
+    "example_segments": [
+      {
+        "text": "最後",
+        "reading": "さいご"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "質疑応答",
+        "reading": "しつぎおうとう"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "時間",
+        "reading": "じかん"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "設",
+        "reading": "もう"
+      },
+      {
+        "text": "けます。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "さいごにしつぎおうとうのじかんをもうけます。",
+    "example_meaning": "Cuối buổi sẽ có thời gian hỏi đáp.",
+    "pitch": [
+      2,
+      1
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "67d1f65688a0",
+    "deck": "PPS",
+    "word": "側面",
+    "reading": "そくめん",
+    "word_segments": [
+      {
+        "text": "側面",
+        "reading": "そくめん"
+      }
+    ],
+    "romaji": "sokumen",
+    "meaning": "Khía cạnh, mặt của một vấn đề",
+    "han_viet": "Trắc diện",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "コストの側面から考えると、この案が良いです。",
+    "example_segments": [
+      {
+        "text": "コストの",
+        "reading": ""
+      },
+      {
+        "text": "側面",
+        "reading": "そくめん"
+      },
+      {
+        "text": "から",
+        "reading": ""
+      },
+      {
+        "text": "考",
+        "reading": "かんが"
+      },
+      {
+        "text": "えると、この",
+        "reading": ""
+      },
+      {
+        "text": "案",
+        "reading": "あん"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "良",
+        "reading": "よ"
+      },
+      {
+        "text": "いです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "コストのそくめんからかんがえると、このあんがよいです。",
+    "example_meaning": "Xét từ khía cạnh chi phí thì phương án này tốt.",
+    "pitch": [
+      0,
+      3
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "b3d66ec1ca8d",
+    "deck": "PPS",
+    "word": "見通し",
+    "reading": "みとおし",
+    "word_segments": [
+      {
+        "text": "見通",
+        "reading": "みとお"
+      },
+      {
+        "text": "し",
+        "reading": ""
+      }
+    ],
+    "romaji": "mitooshi",
+    "meaning": "Dự báo, nhận định về diễn biến sắp tới",
+    "han_viet": "Kiến thông",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "来年の電力価格の見通しは不透明です。",
+    "example_segments": [
+      {
+        "text": "来年",
+        "reading": "らいねん"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "電力価格",
+        "reading": "でんりょくかかく"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "見通",
+        "reading": "みとお"
+      },
+      {
+        "text": "しは",
+        "reading": ""
+      },
+      {
+        "text": "不透明",
+        "reading": "ふとうめい"
+      },
+      {
+        "text": "です。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "らいねんのでんりょくかかくのみとおしはふとうめいです。",
+    "example_meaning": "Dự báo giá điện năm sau vẫn chưa rõ ràng.",
+    "pitch": [
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "a11d0c8126cf",
+    "deck": "PPS",
+    "word": "割愛する",
+    "reading": "かつあいする",
+    "word_segments": [
+      {
+        "text": "割愛",
+        "reading": "かつあい"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "katsuai suru",
+    "meaning": "Lược bớt, bỏ qua một phần nội dung khi trình bày",
+    "han_viet": "Cát ái",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "時間の都合上、詳細は割愛します。",
+    "example_segments": [
+      {
+        "text": "時間",
+        "reading": "じかん"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "都合上",
+        "reading": "つごうじょう"
+      },
+      {
+        "text": "、",
+        "reading": ""
+      },
+      {
+        "text": "詳細",
+        "reading": "しょうさい"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      },
+      {
+        "text": "割愛",
+        "reading": "かつあい"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "じかんのつごうじょう、しょうさいはかつあいします。",
+    "example_meaning": "Vì thời gian có hạn, tôi xin lược bỏ phần chi tiết.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "e6c39d818f77",
+    "deck": "PPS",
+    "word": "事業",
+    "reading": "じぎょう",
+    "word_segments": [
+      {
+        "text": "事業",
+        "reading": "じぎょう"
+      }
+    ],
+    "romaji": "jigyou",
+    "meaning": "Hoạt động, mảng kinh doanh",
+    "han_viet": "Sự nghiệp",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "当社は電力小売事業を行っています。",
+    "example_segments": [
+      {
+        "text": "当社",
+        "reading": "とうしゃ"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      },
+      {
+        "text": "電力小売",
+        "reading": "でんりょくこうり"
+      },
+      {
+        "text": "事業",
+        "reading": "じぎょう"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "行",
+        "reading": "おこな"
+      },
+      {
+        "text": "っています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "とうしゃはでんりょくこうりじぎょうをおこなっています。",
+    "example_meaning": "Công ty chúng tôi đang làm mảng kinh doanh bán lẻ điện.",
+    "pitch": [
+      1
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "6ca959f8079b",
+    "deck": "PPS",
+    "word": "契約",
+    "reading": "けいやく",
+    "word_segments": [
+      {
+        "text": "契約",
+        "reading": "けいやく"
+      }
+    ],
+    "romaji": "keiyaku",
+    "meaning": "Hợp đồng; việc ký hợp đồng",
+    "han_viet": "Khế ước",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "来月から新しい契約が始まります。",
+    "example_segments": [
+      {
+        "text": "来月",
+        "reading": "らいげつ"
+      },
+      {
+        "text": "から",
+        "reading": ""
+      },
+      {
+        "text": "新",
+        "reading": "あたら"
+      },
+      {
+        "text": "しい",
+        "reading": ""
+      },
+      {
+        "text": "契約",
+        "reading": "けいやく"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "始",
+        "reading": "はじ"
+      },
+      {
+        "text": "まります。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "らいげつからあたらしいけいやくがはじまります。",
+    "example_meaning": "Hợp đồng mới bắt đầu từ tháng sau.",
+    "pitch": [
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "cbd38c71fb29",
+    "deck": "PPS",
+    "word": "大手",
+    "reading": "おおて",
+    "word_segments": [
+      {
+        "text": "大手",
+        "reading": "おおて"
+      }
+    ],
+    "romaji": "oote",
+    "meaning": "Doanh nghiệp lớn, có vị thế trong ngành",
+    "han_viet": "Đại thủ",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "大手電力会社と競争しています。",
+    "example_segments": [
+      {
+        "text": "大手",
+        "reading": "おおて"
+      },
+      {
+        "text": "電力会社",
+        "reading": "でんりょくがいしゃ"
+      },
+      {
+        "text": "と",
+        "reading": ""
+      },
+      {
+        "text": "競争",
+        "reading": "きょうそう"
+      },
+      {
+        "text": "しています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "おおてでんりょくがいしゃときょうそうしています。",
+    "example_meaning": "Chúng tôi đang cạnh tranh với các công ty điện lớn.",
+    "pitch": [
+      1
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "15b0b3bf3b40",
+    "deck": "PPS",
+    "word": "競争",
+    "reading": "きょうそう",
+    "word_segments": [
+      {
+        "text": "競争",
+        "reading": "きょうそう"
+      }
+    ],
+    "romaji": "kyousou",
+    "meaning": "Sự cạnh tranh",
+    "han_viet": "Cạnh tranh",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "電力小売の競争は激しいです。",
+    "example_segments": [
+      {
+        "text": "電力小売",
+        "reading": "でんりょくこうり"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "競争",
+        "reading": "きょうそう"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      },
+      {
+        "text": "激",
+        "reading": "はげ"
+      },
+      {
+        "text": "しいです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "でんりょくこうりのきょうそうははげしいです。",
+    "example_meaning": "Cạnh tranh trong bán lẻ điện rất khốc liệt.",
+    "pitch": [
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "9850bd6d573c",
+    "deck": "PPS",
+    "word": "規模",
+    "reading": "きぼ",
+    "word_segments": [
+      {
+        "text": "規模",
+        "reading": "きぼ"
+      }
+    ],
+    "romaji": "kibo",
+    "meaning": "Quy mô",
+    "han_viet": "Quy mô",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "事業の規模を広げたいです。",
+    "example_segments": [
+      {
+        "text": "事業",
+        "reading": "じぎょう"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "規模",
+        "reading": "きぼ"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "広",
+        "reading": "ひろ"
+      },
+      {
+        "text": "げたいです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "じぎょうのきぼをひろげたいです。",
+    "example_meaning": "Chúng tôi muốn mở rộng quy mô kinh doanh.",
+    "pitch": [
+      1
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "bf6f09b863ae",
+    "deck": "PPS",
+    "word": "拡大する",
+    "reading": "かくだいする",
+    "word_segments": [
+      {
+        "text": "拡大",
+        "reading": "かくだい"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "kakudai suru",
+    "meaning": "Mở rộng, tăng quy mô",
+    "han_viet": "Khuếch đại",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "販売エリアを全国に拡大しました。",
+    "example_segments": [
+      {
+        "text": "販売",
+        "reading": "はんばい"
+      },
+      {
+        "text": "エリアを",
+        "reading": ""
+      },
+      {
+        "text": "全国",
+        "reading": "ぜんこく"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "拡大",
+        "reading": "かくだい"
+      },
+      {
+        "text": "しました。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "はんばいエリアをぜんこくにかくだいしました。",
+    "example_meaning": "Đã mở rộng khu vực bán hàng ra toàn quốc.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "fd78792f894f",
+    "deck": "PPS",
+    "word": "導入事例",
+    "reading": "どうにゅうじれい",
+    "word_segments": [
+      {
+        "text": "導入事例",
+        "reading": "どうにゅうじれい"
+      }
+    ],
+    "romaji": "dounyuu jirei",
+    "meaning": "Ví dụ thực tế về khách hàng đã áp dụng sản phẩm/dịch vụ",
+    "han_viet": "Đạo nhập sự lệ",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "ホームページで導入事例を紹介しています。",
+    "example_segments": [
+      {
+        "text": "ホームページで",
+        "reading": ""
+      },
+      {
+        "text": "導入事例",
+        "reading": "どうにゅうじれい"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "紹介",
+        "reading": "しょうかい"
+      },
+      {
+        "text": "しています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ホームページでどうにゅうじれいをしょうかいしています。",
+    "example_meaning": "Chúng tôi giới thiệu các ví dụ khách hàng đã áp dụng trên trang web.",
+    "pitch": [
+      5
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "f73c298e69a4",
+    "deck": "PPS",
+    "word": "法人",
+    "reading": "ほうじん",
+    "word_segments": [
+      {
+        "text": "法人",
+        "reading": "ほうじん"
+      }
+    ],
+    "romaji": "houjin",
+    "meaning": "Pháp nhân; thường chỉ khách hàng doanh nghiệp, tổ chức",
+    "han_viet": "Pháp nhân",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "法人のお客様向けのプランです。",
+    "example_segments": [
+      {
+        "text": "法人",
+        "reading": "ほうじん"
+      },
+      {
+        "text": "のお",
+        "reading": ""
+      },
+      {
+        "text": "客様",
+        "reading": "きゃくさま"
+      },
+      {
+        "text": "向",
+        "reading": "む"
+      },
+      {
+        "text": "けのプランです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ほうじんのおきゃくさまむけのプランです。",
+    "example_meaning": "Đây là gói dành cho khách hàng doanh nghiệp.",
+    "pitch": [
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "143075e6f47c",
+    "deck": "PPS",
+    "word": "提案する",
+    "reading": "ていあんする",
+    "word_segments": [
+      {
+        "text": "提案",
+        "reading": "ていあん"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "teian suru",
+    "meaning": "Đề xuất phương án, giới thiệu giải pháp cho khách hàng",
+    "han_viet": "Đề án",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "お客様に最適なプランを提案します。",
+    "example_segments": [
+      {
+        "text": "お",
+        "reading": ""
+      },
+      {
+        "text": "客様",
+        "reading": "きゃくさま"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "最適",
+        "reading": "さいてき"
+      },
+      {
+        "text": "なプランを",
+        "reading": ""
+      },
+      {
+        "text": "提案",
+        "reading": "ていあん"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "おきゃくさまにさいてきなプランをていあんします。",
+    "example_meaning": "Chúng tôi đề xuất gói phù hợp nhất cho khách hàng.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "b00ef687d2dd",
+    "deck": "PPS",
+    "word": "切り替える",
+    "reading": "きりかえる",
+    "word_segments": [
+      {
+        "text": "切",
+        "reading": "き"
+      },
+      {
+        "text": "り",
+        "reading": ""
+      },
+      {
+        "text": "替",
+        "reading": "か"
+      },
+      {
+        "text": "える",
+        "reading": ""
+      }
+    ],
+    "romaji": "kirikaeru",
+    "meaning": "Chuyển đổi; ví dụ đổi công ty điện hoặc gói dịch vụ",
+    "han_viet": "Thiết thế",
+    "word_type": "động từ nhóm 2",
+    "jlpt": "",
+    "example": "電力会社を切り替えると、電気代が安くなります。",
+    "example_segments": [
+      {
+        "text": "電力会社",
+        "reading": "でんりょくがいしゃ"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "切",
+        "reading": "き"
+      },
+      {
+        "text": "り",
+        "reading": ""
+      },
+      {
+        "text": "替",
+        "reading": "か"
+      },
+      {
+        "text": "えると、",
+        "reading": ""
+      },
+      {
+        "text": "電気代",
+        "reading": "でんきだい"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "安",
+        "reading": "やす"
+      },
+      {
+        "text": "くなります。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "でんりょくがいしゃをきりかえると、でんきだいがやすくなります。",
+    "example_meaning": "Đổi công ty điện thì tiền điện sẽ rẻ hơn.",
+    "pitch": [
+      4,
+      3,
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "1368dc2bc91f",
+    "deck": "PPS",
+    "word": "手続き",
+    "reading": "てつづき",
+    "word_segments": [
+      {
+        "text": "手続",
+        "reading": "てつづ"
+      },
+      {
+        "text": "き",
+        "reading": ""
+      }
+    ],
+    "romaji": "tetsuzuki",
+    "meaning": "Thủ tục",
+    "han_viet": "Thủ tục",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "切り替えの手続きは簡単です。",
+    "example_segments": [
+      {
+        "text": "切",
+        "reading": "き"
+      },
+      {
+        "text": "り",
+        "reading": ""
+      },
+      {
+        "text": "替",
+        "reading": "か"
+      },
+      {
+        "text": "えの",
+        "reading": ""
+      },
+      {
+        "text": "手続",
+        "reading": "てつづ"
+      },
+      {
+        "text": "きは",
+        "reading": ""
+      },
+      {
+        "text": "簡単",
+        "reading": "かんたん"
+      },
+      {
+        "text": "です。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "きりかえのてつづきはかんたんです。",
+    "example_meaning": "Thủ tục chuyển đổi rất đơn giản.",
+    "pitch": [
+      2
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "7e8fc5636196",
+    "deck": "PPS",
+    "word": "請求書",
+    "reading": "せいきゅうしょ",
+    "word_segments": [
+      {
+        "text": "請求書",
+        "reading": "せいきゅうしょ"
+      }
+    ],
+    "romaji": "seikyuusho",
+    "meaning": "Hóa đơn, giấy yêu cầu thanh toán",
+    "han_viet": "Thỉnh cầu thư",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "毎月、請求書をお送りします。",
+    "example_segments": [
+      {
+        "text": "毎月",
+        "reading": "まいつき"
+      },
+      {
+        "text": "、",
+        "reading": ""
+      },
+      {
+        "text": "請求書",
+        "reading": "せいきゅうしょ"
+      },
+      {
+        "text": "をお",
+        "reading": ""
+      },
+      {
+        "text": "送",
+        "reading": "おく"
+      },
+      {
+        "text": "りします。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "まいつき、せいきゅうしょをおおくりします。",
+    "example_meaning": "Hằng tháng chúng tôi sẽ gửi hóa đơn.",
+    "pitch": [
+      5,
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "4a67cd9a04fc",
+    "deck": "PPS",
+    "word": "発行する",
+    "reading": "はっこうする",
+    "word_segments": [
+      {
+        "text": "発行",
+        "reading": "はっこう"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "hakkou suru",
+    "meaning": "Phát hành, xuất giấy tờ; ví dụ xuất hóa đơn",
+    "han_viet": "Phát hành",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "月末に請求書を発行します。",
+    "example_segments": [
+      {
+        "text": "月末",
+        "reading": "げつまつ"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "請求書",
+        "reading": "せいきゅうしょ"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "発行",
+        "reading": "はっこう"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "げつまつにせいきゅうしょをはっこうします。",
+    "example_meaning": "Hóa đơn được xuất vào cuối tháng.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "00528b438b52",
+    "deck": "PPS",
+    "word": "回収する",
+    "reading": "かいしゅうする",
+    "word_segments": [
+      {
+        "text": "回収",
+        "reading": "かいしゅう"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "kaishuu suru",
+    "meaning": "Thu về; ví dụ thu tiền điện từ khách hàng",
+    "han_viet": "Hồi thu",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "電気料金を確実に回収することが大切です。",
+    "example_segments": [
+      {
+        "text": "電気料金",
+        "reading": "でんきりょうきん"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "確実",
+        "reading": "かくじつ"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "回収",
+        "reading": "かいしゅう"
+      },
+      {
+        "text": "することが",
+        "reading": ""
+      },
+      {
+        "text": "大切",
+        "reading": "たいせつ"
+      },
+      {
+        "text": "です。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "でんきりょうきんをかくじつにかいしゅうすることがたいせつです。",
+    "example_meaning": "Thu tiền điện đầy đủ là việc rất quan trọng.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "e63de7e9f8f0",
+    "deck": "PPS",
+    "word": "要望",
+    "reading": "ようぼう",
+    "word_segments": [
+      {
+        "text": "要望",
+        "reading": "ようぼう"
+      }
+    ],
+    "romaji": "youbou",
+    "meaning": "Mong muốn, yêu cầu của khách hàng",
+    "han_viet": "Yếu vọng",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "お客様の要望に合わせてプランを作ります。",
+    "example_segments": [
+      {
+        "text": "お",
+        "reading": ""
+      },
+      {
+        "text": "客様",
+        "reading": "きゃくさま"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "要望",
+        "reading": "ようぼう"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "合",
+        "reading": "あ"
+      },
+      {
+        "text": "わせてプランを",
+        "reading": ""
+      },
+      {
+        "text": "作",
+        "reading": "つく"
+      },
+      {
+        "text": "ります。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "おきゃくさまのようぼうにあわせてプランをつくります。",
+    "example_meaning": "Chúng tôi làm gói dịch vụ theo mong muốn của khách hàng.",
+    "pitch": [
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "1a572aa109d4",
+    "deck": "PPS",
+    "word": "競合",
+    "reading": "きょうごう",
+    "word_segments": [
+      {
+        "text": "競合",
+        "reading": "きょうごう"
+      }
+    ],
+    "romaji": "kyougou",
+    "meaning": "Sự cạnh tranh giữa các bên; cũng chỉ đối thủ cạnh tranh",
+    "han_viet": "Cạnh hợp",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "競合より安い価格を提示しました。",
+    "example_segments": [
+      {
+        "text": "競合",
+        "reading": "きょうごう"
+      },
+      {
+        "text": "より",
+        "reading": ""
+      },
+      {
+        "text": "安",
+        "reading": "やす"
+      },
+      {
+        "text": "い",
+        "reading": ""
+      },
+      {
+        "text": "価格",
+        "reading": "かかく"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "提示",
+        "reading": "ていじ"
+      },
+      {
+        "text": "しました。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "きょうごうよりやすいかかくをていじしました。",
+    "example_meaning": "Chúng tôi đưa ra giá rẻ hơn đối thủ.",
+    "pitch": [
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "db19a4c36c6d",
+    "deck": "PPS",
+    "word": "代理店",
+    "reading": "だいりてん",
+    "word_segments": [
+      {
+        "text": "代理店",
+        "reading": "だいりてん"
+      }
+    ],
+    "romaji": "dairiten",
+    "meaning": "Đại lý, đơn vị bán hàng thay cho doanh nghiệp",
+    "han_viet": "Đại lý điếm",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "代理店を通じて販売しています。",
+    "example_segments": [
+      {
+        "text": "代理店",
+        "reading": "だいりてん"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "通",
+        "reading": "つう"
+      },
+      {
+        "text": "じて",
+        "reading": ""
+      },
+      {
+        "text": "販売",
+        "reading": "はんばい"
+      },
+      {
+        "text": "しています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "だいりてんをつうじてはんばいしています。",
+    "example_meaning": "Chúng tôi bán hàng thông qua đại lý.",
+    "pitch": [
+      3,
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "eb7db0fc983a",
+    "deck": "PPS",
+    "word": "見積もり",
+    "reading": "みつもり",
+    "word_segments": [
+      {
+        "text": "見積",
+        "reading": "みつ"
+      },
+      {
+        "text": "もり",
+        "reading": ""
+      }
+    ],
+    "romaji": "mitsumori",
+    "meaning": "Báo giá, ước tính chi phí",
+    "han_viet": "Kiến tích",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "見積もりを作成してお客様に送りました。",
+    "example_segments": [
+      {
+        "text": "見積",
+        "reading": "みつ"
+      },
+      {
+        "text": "もりを",
+        "reading": ""
+      },
+      {
+        "text": "作成",
+        "reading": "さくせい"
+      },
+      {
+        "text": "してお",
+        "reading": ""
+      },
+      {
+        "text": "客様",
+        "reading": "きゃくさま"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "送",
+        "reading": "おく"
+      },
+      {
+        "text": "りました。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "みつもりをさくせいしておきゃくさまにおくりました。",
+    "example_meaning": "Đã lập báo giá và gửi cho khách hàng.",
+    "pitch": [
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "0fdb453087d3",
+    "deck": "PPS",
+    "word": "知名度",
+    "reading": "ちめいど",
+    "word_segments": [
+      {
+        "text": "知名度",
+        "reading": "ちめいど"
+      }
+    ],
+    "romaji": "chimeido",
+    "meaning": "Mức độ được biết đến, độ nhận diện thương hiệu",
+    "han_viet": "Tri danh độ",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "新電力はまだ知名度が低いです。",
+    "example_segments": [
+      {
+        "text": "新電力",
+        "reading": "しんでんりょく"
+      },
+      {
+        "text": "はまだ",
+        "reading": ""
+      },
+      {
+        "text": "知名度",
+        "reading": "ちめいど"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "低",
+        "reading": "ひく"
+      },
+      {
+        "text": "いです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "しんでんりょくはまだちめいどがひくいです。",
+    "example_meaning": "Các nhà cung cấp điện mới vẫn còn ít được biết đến.",
+    "pitch": [
+      2
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "fc5476d340e6",
+    "deck": "PPS",
+    "word": "浸透する",
+    "reading": "しんとうする",
+    "word_segments": [
+      {
+        "text": "浸透",
+        "reading": "しんとう"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "shintou suru",
+    "meaning": "Dần phổ biến, được thị trường biết đến và chấp nhận",
+    "han_viet": "Tẩm thấu",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "サービスが市場に浸透するまで時間がかかります。",
+    "example_segments": [
+      {
+        "text": "サービスが",
+        "reading": ""
+      },
+      {
+        "text": "市場",
+        "reading": "しじょう"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "浸透",
+        "reading": "しんとう"
+      },
+      {
+        "text": "するまで",
+        "reading": ""
+      },
+      {
+        "text": "時間",
+        "reading": "じかん"
+      },
+      {
+        "text": "がかかります。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "サービスがしじょうにしんとうするまでじかんがかかります。",
+    "example_meaning": "Cần thời gian để dịch vụ phổ biến trên thị trường.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "df08ec03199d",
+    "deck": "PPS",
+    "word": "踏み倒す",
+    "reading": "ふみたおす",
+    "word_segments": [
+      {
+        "text": "踏",
+        "reading": "ふ"
+      },
+      {
+        "text": "み",
+        "reading": ""
+      },
+      {
+        "text": "倒",
+        "reading": "たお"
+      },
+      {
+        "text": "す",
+        "reading": ""
+      }
+    ],
+    "romaji": "fumitaosu",
+    "meaning": "Quỵt tiền, cố tình không trả khoản phải thanh toán (nghĩa khá mạnh)",
+    "han_viet": "Đạp đảo",
+    "word_type": "động từ nhóm 1",
+    "jlpt": "",
+    "example": "電気代を踏み倒す顧客への対応が課題です。",
+    "example_segments": [
+      {
+        "text": "電気代",
+        "reading": "でんきだい"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "踏",
+        "reading": "ふ"
+      },
+      {
+        "text": "み",
+        "reading": ""
+      },
+      {
+        "text": "倒",
+        "reading": "たお"
+      },
+      {
+        "text": "す",
+        "reading": ""
+      },
+      {
+        "text": "顧客",
+        "reading": "こきゃく"
+      },
+      {
+        "text": "への",
+        "reading": ""
+      },
+      {
+        "text": "対応",
+        "reading": "たいおう"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "課題",
+        "reading": "かだい"
+      },
+      {
+        "text": "です。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "でんきだいをふみたおすこきゃくへのたいおうがかだいです。",
+    "example_meaning": "Xử lý khách hàng quỵt tiền điện là một vấn đề.",
+    "pitch": [
+      4
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "8b61ae431b8c",
+    "deck": "PPS",
+    "word": "収益",
+    "reading": "しゅうえき",
+    "word_segments": [
+      {
+        "text": "収益",
+        "reading": "しゅうえき"
+      }
+    ],
+    "romaji": "shuueki",
+    "meaning": "Khoản thu, thu nhập tạo ra từ kinh doanh/vận hành",
+    "han_viet": "Thu ích",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "蓄電池の運用で収益を上げます。",
+    "example_segments": [
+      {
+        "text": "蓄電池",
+        "reading": "ちくでんち"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "運用",
+        "reading": "うんよう"
+      },
+      {
+        "text": "で",
+        "reading": ""
+      },
+      {
+        "text": "収益",
+        "reading": "しゅうえき"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "上",
+        "reading": "あ"
+      },
+      {
+        "text": "げます。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ちくでんちのうんようでしゅうえきをあげます。",
+    "example_meaning": "Tạo ra thu nhập từ việc vận hành pin lưu trữ.",
+    "pitch": [
+      0,
+      1
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "263d934a7c32",
+    "deck": "PPS",
+    "word": "売上",
+    "reading": "うりあげ",
+    "word_segments": [
+      {
+        "text": "売上",
+        "reading": "うりあげ"
+      }
+    ],
+    "romaji": "uriage",
+    "meaning": "Doanh thu bán hàng, dịch vụ",
+    "han_viet": "Mại thượng",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "今年の売上は前年より増えました。",
+    "example_segments": [
+      {
+        "text": "今年",
+        "reading": "ことし"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "売上",
+        "reading": "うりあげ"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      },
+      {
+        "text": "前年",
+        "reading": "ぜんねん"
+      },
+      {
+        "text": "より",
+        "reading": ""
+      },
+      {
+        "text": "増",
+        "reading": "ふ"
+      },
+      {
+        "text": "えました。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ことしのうりあげはぜんねんよりふえました。",
+    "example_meaning": "Doanh thu năm nay tăng so với năm trước.",
+    "pitch": [
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "7c20cc25e160",
+    "deck": "PPS",
+    "word": "費用",
+    "reading": "ひよう",
+    "word_segments": [
+      {
+        "text": "費用",
+        "reading": "ひよう"
+      }
+    ],
+    "romaji": "hiyou",
+    "meaning": "Chi phí",
+    "han_viet": "Phí dụng",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "設置にかかる費用を計算します。",
+    "example_segments": [
+      {
+        "text": "設置",
+        "reading": "せっち"
+      },
+      {
+        "text": "にかかる",
+        "reading": ""
+      },
+      {
+        "text": "費用",
+        "reading": "ひよう"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "計算",
+        "reading": "けいさん"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "せっちにかかるひようをけいさんします。",
+    "example_meaning": "Tính toán chi phí lắp đặt.",
+    "pitch": [
+      1
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "46abf2412729",
+    "deck": "PPS",
+    "word": "利益",
+    "reading": "りえき",
+    "word_segments": [
+      {
+        "text": "利益",
+        "reading": "りえき"
+      }
+    ],
+    "romaji": "rieki",
+    "meaning": "Lợi nhuận, phần còn lại sau khi trừ chi phí",
+    "han_viet": "Lợi ích",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "費用を抑えて利益を確保します。",
+    "example_segments": [
+      {
+        "text": "費用",
+        "reading": "ひよう"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "抑",
+        "reading": "おさ"
+      },
+      {
+        "text": "えて",
+        "reading": ""
+      },
+      {
+        "text": "利益",
+        "reading": "りえき"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "確保",
+        "reading": "かくほ"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ひようをおさえてりえきをかくほします。",
+    "example_meaning": "Kiềm chế chi phí để đảm bảo lợi nhuận.",
+    "pitch": [
+      1
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "64811f9453d5",
+    "deck": "PPS",
+    "word": "占める",
+    "reading": "しめる",
+    "word_segments": [
+      {
+        "text": "占",
+        "reading": "し"
+      },
+      {
+        "text": "める",
+        "reading": ""
+      }
+    ],
+    "romaji": "shimeru",
+    "meaning": "Chiếm một tỷ lệ trong tổng thể",
+    "han_viet": "Chiếm",
+    "word_type": "động từ nhóm 2",
+    "jlpt": "",
+    "example": "電力の調達費が費用の大半を占めています。",
+    "example_segments": [
+      {
+        "text": "電力",
+        "reading": "でんりょく"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "調達費",
+        "reading": "ちょうたつひ"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "費用",
+        "reading": "ひよう"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "大半",
+        "reading": "たいはん"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "占",
+        "reading": "し"
+      },
+      {
+        "text": "めています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "でんりょくのちょうたつひがひようのたいはんをしめています。",
+    "example_meaning": "Chi phí mua điện chiếm phần lớn tổng chi phí.",
+    "pitch": [
+      2
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "cc32363145d1",
+    "deck": "PPS",
+    "word": "営業利益",
+    "reading": "えいぎょうりえき",
+    "word_segments": [
+      {
+        "text": "営業利益",
+        "reading": "えいぎょうりえき"
+      }
+    ],
+    "romaji": "eigyou rieki",
+    "meaning": "Lợi nhuận từ hoạt động kinh doanh",
+    "han_viet": "Doanh nghiệp lợi ích",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "今期は営業利益が黒字になりました。",
+    "example_segments": [
+      {
+        "text": "今期",
+        "reading": "こんき"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      },
+      {
+        "text": "営業利益",
+        "reading": "えいぎょうりえき"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "黒字",
+        "reading": "くろじ"
+      },
+      {
+        "text": "になりました。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "こんきはえいぎょうりえきがくろじになりました。",
+    "example_meaning": "Kỳ này lợi nhuận kinh doanh đã có lãi.",
+    "pitch": [
+      5
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "53728c5d373c",
+    "deck": "PPS",
+    "word": "売上総利益",
+    "reading": "うりあげそうりえき",
+    "word_segments": [
+      {
+        "text": "売上総利益",
+        "reading": "うりあげそうりえき"
+      }
+    ],
+    "romaji": "uriage sourieki",
+    "meaning": "Lợi nhuận gộp",
+    "han_viet": "Mại thượng tổng lợi ích",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "売上総利益は売上から原価を引いたものです。",
+    "example_segments": [
+      {
+        "text": "売上総利益",
+        "reading": "うりあげそうりえき"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      },
+      {
+        "text": "売上",
+        "reading": "うりあげ"
+      },
+      {
+        "text": "から",
+        "reading": ""
+      },
+      {
+        "text": "原価",
+        "reading": "げんか"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "引",
+        "reading": "ひ"
+      },
+      {
+        "text": "いたものです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "うりあげそうりえきはうりあげからげんかをひいたものです。",
+    "example_meaning": "Lợi nhuận gộp là doanh thu trừ đi giá vốn.",
+    "pitch": [
+      7
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "3ca4b7a7b772",
+    "deck": "PPS",
+    "word": "変動する",
+    "reading": "へんどうする",
+    "word_segments": [
+      {
+        "text": "変動",
+        "reading": "へんどう"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "hendou suru",
+    "meaning": "Biến động, thay đổi lên xuống",
+    "han_viet": "Biến động",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "市場価格は30分ごとに変動します。",
+    "example_segments": [
+      {
+        "text": "市場価格",
+        "reading": "しじょうかかく"
+      },
+      {
+        "text": "は30",
+        "reading": ""
+      },
+      {
+        "text": "分",
+        "reading": "さんじっぷん"
+      },
+      {
+        "text": "ごとに",
+        "reading": ""
+      },
+      {
+        "text": "変動",
+        "reading": "へんどう"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "しじょうかかくは30さんじっぷんごとにへんどうします。",
+    "example_meaning": "Giá thị trường biến động mỗi 30 phút.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "38da671ac789",
+    "deck": "PPS",
+    "word": "固定する",
+    "reading": "こていする",
+    "word_segments": [
+      {
+        "text": "固定",
+        "reading": "こてい"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "kotei suru",
+    "meaning": "Cố định, giữ ở một mức",
+    "han_viet": "Cố định",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "料金を固定するプランもあります。",
+    "example_segments": [
+      {
+        "text": "料金",
+        "reading": "りょうきん"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "固定",
+        "reading": "こてい"
+      },
+      {
+        "text": "するプランもあります。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "りょうきんをこていするプランもあります。",
+    "example_meaning": "Cũng có gói cố định giá điện.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "c999b1e43098",
+    "deck": "PPS",
+    "word": "保有する",
+    "reading": "ほゆうする",
+    "word_segments": [
+      {
+        "text": "保有",
+        "reading": "ほゆう"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "hoyuu suru",
+    "meaning": "Sở hữu, nắm giữ tài sản hoặc thiết bị",
+    "han_viet": "Bảo hữu",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "当社は複数の蓄電池を保有しています。",
+    "example_segments": [
+      {
+        "text": "当社",
+        "reading": "とうしゃ"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      },
+      {
+        "text": "複数",
+        "reading": "ふくすう"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "蓄電池",
+        "reading": "ちくでんち"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "保有",
+        "reading": "ほゆう"
+      },
+      {
+        "text": "しています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "とうしゃはふくすうのちくでんちをほゆうしています。",
+    "example_meaning": "Công ty chúng tôi sở hữu nhiều pin lưu trữ.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "e85ee725d684",
+    "deck": "PPS",
+    "word": "売却する",
+    "reading": "ばいきゃくする",
+    "word_segments": [
+      {
+        "text": "売却",
+        "reading": "ばいきゃく"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "baikyaku suru",
+    "meaning": "Bán đi, bán ra; ví dụ bán điện ra thị trường",
+    "han_viet": "Mại khước",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "余った電力を市場に売却します。",
+    "example_segments": [
+      {
+        "text": "余",
+        "reading": "あま"
+      },
+      {
+        "text": "った",
+        "reading": ""
+      },
+      {
+        "text": "電力",
+        "reading": "でんりょく"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "市場",
+        "reading": "しじょう"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "売却",
+        "reading": "ばいきゃく"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "あまったでんりょくをしじょうにばいきゃくします。",
+    "example_meaning": "Bán phần điện dư ra thị trường.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "8bc675cb72bb",
+    "deck": "PPS",
+    "word": "価格差",
+    "reading": "かかくさ",
+    "word_segments": [
+      {
+        "text": "価格差",
+        "reading": "かかくさ"
+      }
+    ],
+    "romaji": "kakakusa",
+    "meaning": "Chênh lệch giá",
+    "han_viet": "Giá cách sai",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "昼と夜の価格差を利用します。",
+    "example_segments": [
+      {
+        "text": "昼",
+        "reading": "ひる"
+      },
+      {
+        "text": "と",
+        "reading": ""
+      },
+      {
+        "text": "夜",
+        "reading": "よる"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "価格差",
+        "reading": "かかくさ"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "利用",
+        "reading": "りよう"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ひるとよるのかかくさをりようします。",
+    "example_meaning": "Tận dụng chênh lệch giá giữa ngày và đêm.",
+    "pitch": [
+      3
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "055ede73edd1",
+    "deck": "PPS",
+    "word": "見極める",
+    "reading": "みきわめる",
+    "word_segments": [
+      {
+        "text": "見極",
+        "reading": "みきわ"
+      },
+      {
+        "text": "める",
+        "reading": ""
+      }
+    ],
+    "romaji": "mikiwameru",
+    "meaning": "Xem xét kỹ để đánh giá, xác định chính xác",
+    "han_viet": "Kiến cực",
+    "word_type": "động từ nhóm 2",
+    "jlpt": "",
+    "example": "市場の動きを見極めてから入札します。",
+    "example_segments": [
+      {
+        "text": "市場",
+        "reading": "しじょう"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "動",
+        "reading": "うご"
+      },
+      {
+        "text": "きを",
+        "reading": ""
+      },
+      {
+        "text": "見極",
+        "reading": "みきわ"
+      },
+      {
+        "text": "めてから",
+        "reading": ""
+      },
+      {
+        "text": "入札",
+        "reading": "にゅうさつ"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "しじょうのうごきをみきわめてからにゅうさつします。",
+    "example_meaning": "Xem xét kỹ diễn biến thị trường rồi mới đặt giá.",
+    "pitch": [
+      4,
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "725ff8ec0a51",
+    "deck": "PPS",
+    "word": "資金",
+    "reading": "しきん",
+    "word_segments": [
+      {
+        "text": "資金",
+        "reading": "しきん"
+      }
+    ],
+    "romaji": "shikin",
+    "meaning": "Nguồn vốn, tiền dùng cho hoạt động kinh doanh",
+    "han_viet": "Tư kim",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "蓄電池の導入には多くの資金が必要です。",
+    "example_segments": [
+      {
+        "text": "蓄電池",
+        "reading": "ちくでんち"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "導入",
+        "reading": "どうにゅう"
+      },
+      {
+        "text": "には",
+        "reading": ""
+      },
+      {
+        "text": "多",
+        "reading": "おお"
+      },
+      {
+        "text": "くの",
+        "reading": ""
+      },
+      {
+        "text": "資金",
+        "reading": "しきん"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "必要",
+        "reading": "ひつよう"
+      },
+      {
+        "text": "です。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ちくでんちのどうにゅうにはおおくのしきんがひつようです。",
+    "example_meaning": "Cần nhiều vốn để đưa pin lưu trữ vào sử dụng.",
+    "pitch": [
+      2,
+      1
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "1aab01961708",
+    "deck": "PPS",
+    "word": "活用する",
+    "reading": "かつようする",
+    "word_segments": [
+      {
+        "text": "活用",
+        "reading": "かつよう"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "katsuyou suru",
+    "meaning": "Tận dụng, sử dụng có hiệu quả",
+    "han_viet": "Hoạt dụng",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "データを活用して需要を予測します。",
+    "example_segments": [
+      {
+        "text": "データを",
+        "reading": ""
+      },
+      {
+        "text": "活用",
+        "reading": "かつよう"
+      },
+      {
+        "text": "して",
+        "reading": ""
+      },
+      {
+        "text": "需要",
+        "reading": "じゅよう"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "予測",
+        "reading": "よそく"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "データをかつようしてじゅようをよそくします。",
+    "example_meaning": "Tận dụng dữ liệu để dự báo nhu cầu.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "427da650b876",
+    "deck": "PPS",
+    "word": "実現する",
+    "reading": "じつげんする",
+    "word_segments": [
+      {
+        "text": "実現",
+        "reading": "じつげん"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "jitsugen suru",
+    "meaning": "Hiện thực hóa, biến ý tưởng thành thực tế",
+    "han_viet": "Thực hiện",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "AIで自動入札を実現しました。",
+    "example_segments": [
+      {
+        "text": "AIで",
+        "reading": ""
+      },
+      {
+        "text": "自動",
+        "reading": "じどう"
+      },
+      {
+        "text": "入札",
+        "reading": "にゅうさつ"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "実現",
+        "reading": "じつげん"
+      },
+      {
+        "text": "しました。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "AIでじどうにゅうさつをじつげんしました。",
+    "example_meaning": "Đã hiện thực hóa việc đặt giá tự động bằng AI.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "0110091da958",
+    "deck": "PPS",
+    "word": "業務効率化",
+    "reading": "ぎょうむこうりつか",
+    "word_segments": [
+      {
+        "text": "業務効率化",
+        "reading": "ぎょうむこうりつか"
+      }
+    ],
+    "romaji": "gyoumu kouritsuka",
+    "meaning": "Nâng cao hiệu quả công việc, cải tiến quy trình",
+    "han_viet": "Nghiệp vụ hiệu suất hóa",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "ツールを導入して業務効率化を進めます。",
+    "example_segments": [
+      {
+        "text": "ツールを",
+        "reading": ""
+      },
+      {
+        "text": "導入",
+        "reading": "どうにゅう"
+      },
+      {
+        "text": "して",
+        "reading": ""
+      },
+      {
+        "text": "業務効率化",
+        "reading": "ぎょうむこうりつか"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "進",
+        "reading": "すす"
+      },
+      {
+        "text": "めます。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ツールをどうにゅうしてぎょうむこうりつかをすすめます。",
+    "example_meaning": "Đưa công cụ vào để nâng cao hiệu quả công việc.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "771305945c2c",
+    "deck": "PPS",
+    "word": "並行して",
+    "reading": "へいこうして",
+    "word_segments": [
+      {
+        "text": "並行",
+        "reading": "へいこう"
+      },
+      {
+        "text": "して",
+        "reading": ""
+      }
+    ],
+    "romaji": "heikou shite",
+    "meaning": "Thực hiện song song",
+    "han_viet": "Tịnh hành",
+    "word_type": "cụm từ",
+    "jlpt": "",
+    "example": "開発と並行してテストも行います。",
+    "example_segments": [
+      {
+        "text": "開発",
+        "reading": "かいはつ"
+      },
+      {
+        "text": "と",
+        "reading": ""
+      },
+      {
+        "text": "並行",
+        "reading": "へいこう"
+      },
+      {
+        "text": "してテストも",
+        "reading": ""
+      },
+      {
+        "text": "行",
+        "reading": "おこな"
+      },
+      {
+        "text": "います。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "かいはつとへいこうしてテストもおこないます。",
+    "example_meaning": "Tiến hành kiểm thử song song với phát triển.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "09f12057e15a",
+    "deck": "PPS",
+    "word": "要件",
+    "reading": "ようけん",
+    "word_segments": [
+      {
+        "text": "要件",
+        "reading": "ようけん"
+      }
+    ],
+    "romaji": "youken",
+    "meaning": "Yêu cầu, điều kiện cần đáp ứng",
+    "han_viet": "Yếu kiện",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "市場に参入するための要件を確認します。",
+    "example_segments": [
+      {
+        "text": "市場",
+        "reading": "しじょう"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "参入",
+        "reading": "さんにゅう"
+      },
+      {
+        "text": "するための",
+        "reading": ""
+      },
+      {
+        "text": "要件",
+        "reading": "ようけん"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "確認",
+        "reading": "かくにん"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "しじょうにさんにゅうするためのようけんをかくにんします。",
+    "example_meaning": "Kiểm tra các điều kiện để gia nhập thị trường.",
+    "pitch": [
+      3,
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "a2760bd44498",
+    "deck": "PPS",
+    "word": "調達する",
+    "reading": "ちょうたつする",
+    "word_segments": [
+      {
+        "text": "調達",
+        "reading": "ちょうたつ"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "choutatsu suru",
+    "meaning": "Tìm nguồn, thu mua hoặc huy động thứ cần thiết",
+    "han_viet": "Điều đạt",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "卸電力市場から電力を調達します。",
+    "example_segments": [
+      {
+        "text": "卸電力市場",
+        "reading": "おろしでんりょくしじょう"
+      },
+      {
+        "text": "から",
+        "reading": ""
+      },
+      {
+        "text": "電力",
+        "reading": "でんりょく"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "調達",
+        "reading": "ちょうたつ"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "おろしでんりょくしじょうからでんりょくをちょうたつします。",
+    "example_meaning": "Mua điện từ thị trường bán buôn.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "9ee949c1a5f7",
+    "deck": "PPS",
+    "word": "連携する",
+    "reading": "れんけいする",
+    "word_segments": [
+      {
+        "text": "連携",
+        "reading": "れんけい"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "renkei suru",
+    "meaning": "Phối hợp giữa các nhóm; kết nối giữa các hệ thống",
+    "han_viet": "Liên huề",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "運用システムと市場システムを連携します。",
+    "example_segments": [
+      {
+        "text": "運用",
+        "reading": "うんよう"
+      },
+      {
+        "text": "システムと",
+        "reading": ""
+      },
+      {
+        "text": "市場",
+        "reading": "しじょう"
+      },
+      {
+        "text": "システムを",
+        "reading": ""
+      },
+      {
+        "text": "連携",
+        "reading": "れんけい"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "うんようシステムとしじょうシステムをれんけいします。",
+    "example_meaning": "Kết nối hệ thống vận hành với hệ thống thị trường.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "8cc738bd2c60",
+    "deck": "PPS",
+    "word": "抑制する",
+    "reading": "よくせいする",
+    "word_segments": [
+      {
+        "text": "抑制",
+        "reading": "よくせい"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "yokusei suru",
+    "meaning": "Kiềm chế, hạn chế",
+    "han_viet": "Ức chế",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "電池の劣化を抑制する運用が必要です。",
+    "example_segments": [
+      {
+        "text": "電池",
+        "reading": "でんち"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "劣化",
+        "reading": "れっか"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "抑制",
+        "reading": "よくせい"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      },
+      {
+        "text": "運用",
+        "reading": "うんよう"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "必要",
+        "reading": "ひつよう"
+      },
+      {
+        "text": "です。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "でんちのれっかをよくせいするうんようがひつようです。",
+    "example_meaning": "Cần cách vận hành hạn chế sự xuống cấp của pin.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "8321104115e9",
+    "deck": "PPS",
+    "word": "体制",
+    "reading": "たいせい",
+    "word_segments": [
+      {
+        "text": "体制",
+        "reading": "たいせい"
+      }
+    ],
+    "romaji": "taisei",
+    "meaning": "Cơ chế tổ chức, cách bố trí nhân sự để thực hiện công việc",
+    "han_viet": "Thể chế",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "24時間の監視体制を整えました。",
+    "example_segments": [
+      {
+        "text": "24",
+        "reading": ""
+      },
+      {
+        "text": "時間",
+        "reading": "にじゅうよじかん"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "監視",
+        "reading": "かんし"
+      },
+      {
+        "text": "体制",
+        "reading": "たいせい"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "整",
+        "reading": "ととの"
+      },
+      {
+        "text": "えました。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "24にじゅうよじかんのかんしたいせいをととのえました。",
+    "example_meaning": "Đã thiết lập cơ chế giám sát 24 giờ.",
+    "pitch": [
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "c50325abd58e",
+    "deck": "PPS",
+    "word": "最大化する",
+    "reading": "さいだいかする",
+    "word_segments": [
+      {
+        "text": "最大化",
+        "reading": "さいだいか"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "saidaika suru",
+    "meaning": "Tối đa hóa",
+    "han_viet": "Tối đại hóa",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "利益を最大化する入札戦略を考えます。",
+    "example_segments": [
+      {
+        "text": "利益",
+        "reading": "りえき"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "最大化",
+        "reading": "さいだいか"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      },
+      {
+        "text": "入札",
+        "reading": "にゅうさつ"
+      },
+      {
+        "text": "戦略",
+        "reading": "せんりゃく"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "考",
+        "reading": "かんが"
+      },
+      {
+        "text": "えます。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "りえきをさいだいかするにゅうさつせんりゃくをかんがえます。",
+    "example_meaning": "Nghĩ chiến lược đặt giá để tối đa hóa lợi nhuận.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "7294d83a6804",
+    "deck": "PPS",
+    "word": "公表する",
+    "reading": "こうひょうする",
+    "word_segments": [
+      {
+        "text": "公表",
+        "reading": "こうひょう"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "kouhyou suru",
+    "meaning": "Công bố, công khai thông tin",
+    "han_viet": "Công biểu",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "約定結果は翌日に公表されます。",
+    "example_segments": [
+      {
+        "text": "約定",
+        "reading": "やくじょう"
+      },
+      {
+        "text": "結果",
+        "reading": "けっか"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      },
+      {
+        "text": "翌日",
+        "reading": "よくじつ"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "公表",
+        "reading": "こうひょう"
+      },
+      {
+        "text": "されます。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "やくじょうけっかはよくじつにこうひょうされます。",
+    "example_meaning": "Kết quả khớp lệnh được công bố vào ngày hôm sau.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "254e21b7e108",
+    "deck": "PPS",
+    "word": "戦略",
+    "reading": "せんりゃく",
+    "word_segments": [
+      {
+        "text": "戦略",
+        "reading": "せんりゃく"
+      }
+    ],
+    "romaji": "senryaku",
+    "meaning": "Chiến lược",
+    "han_viet": "Chiến lược",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "入札の戦略を見直しましょう。",
+    "example_segments": [
+      {
+        "text": "入札",
+        "reading": "にゅうさつ"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "戦略",
+        "reading": "せんりゃく"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "見直",
+        "reading": "みなお"
+      },
+      {
+        "text": "しましょう。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "にゅうさつのせんりゃくをみなおしましょう。",
+    "example_meaning": "Hãy xem lại chiến lược đặt giá.",
+    "pitch": [
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "e9519b70158e",
+    "deck": "PPS",
+    "word": "読み解く",
+    "reading": "よみとく",
+    "word_segments": [
+      {
+        "text": "読",
+        "reading": "よ"
+      },
+      {
+        "text": "み",
+        "reading": ""
+      },
+      {
+        "text": "解",
+        "reading": "と"
+      },
+      {
+        "text": "く",
+        "reading": ""
+      }
+    ],
+    "romaji": "yomitoku",
+    "meaning": "Đọc và phân tích để hiểu được ý nghĩa, thông tin bên trong",
+    "han_viet": "Độc giải",
+    "word_type": "động từ nhóm 1",
+    "jlpt": "",
+    "example": "公表データを読み解いて市場の傾向をつかみます。",
+    "example_segments": [
+      {
+        "text": "公表",
+        "reading": "こうひょう"
+      },
+      {
+        "text": "データを",
+        "reading": ""
+      },
+      {
+        "text": "読",
+        "reading": "よ"
+      },
+      {
+        "text": "み",
+        "reading": ""
+      },
+      {
+        "text": "解",
+        "reading": "と"
+      },
+      {
+        "text": "いて",
+        "reading": ""
+      },
+      {
+        "text": "市場",
+        "reading": "しじょう"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "傾向",
+        "reading": "けいこう"
+      },
+      {
+        "text": "をつかみます。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "こうひょうデータをよみといてしじょうのけいこうをつかみます。",
+    "example_meaning": "Phân tích dữ liệu được công bố để nắm xu hướng thị trường.",
+    "pitch": [
+      3,
+      4,
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "4b26f881e0c9",
+    "deck": "PPS",
+    "word": "最適化する",
+    "reading": "さいてきかする",
+    "word_segments": [
+      {
+        "text": "最適化",
+        "reading": "さいてきか"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "saitekika suru",
+    "meaning": "Tối ưu hóa",
+    "han_viet": "Tối thích hóa",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "充放電の計画を最適化します。",
+    "example_segments": [
+      {
+        "text": "充放電",
+        "reading": "じゅうほうでん"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "計画",
+        "reading": "けいかく"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "最適化",
+        "reading": "さいてきか"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "じゅうほうでんのけいかくをさいてきかします。",
+    "example_meaning": "Tối ưu kế hoạch sạc/xả.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "18098b0c2fc5",
+    "deck": "PPS",
+    "word": "機械学習",
+    "reading": "きかいがくしゅう",
+    "word_segments": [
+      {
+        "text": "機械学習",
+        "reading": "きかいがくしゅう"
+      }
+    ],
+    "romaji": "kikai gakushuu",
+    "meaning": "Học máy, machine learning",
+    "han_viet": "Cơ giới học tập",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "機械学習で市場価格を予測しています。",
+    "example_segments": [
+      {
+        "text": "機械学習",
+        "reading": "きかいがくしゅう"
+      },
+      {
+        "text": "で",
+        "reading": ""
+      },
+      {
+        "text": "市場価格",
+        "reading": "しじょうかかく"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "予測",
+        "reading": "よそく"
+      },
+      {
+        "text": "しています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "きかいがくしゅうでしじょうかかくをよそくしています。",
+    "example_meaning": "Dùng học máy để dự đoán giá thị trường.",
+    "pitch": [
+      4
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "b63d58bbca50",
+    "deck": "PPS",
+    "word": "予測する",
+    "reading": "よそくする",
+    "word_segments": [
+      {
+        "text": "予測",
+        "reading": "よそく"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "yosoku suru",
+    "meaning": "Dự đoán, dự báo",
+    "han_viet": "Dự trắc",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "明日の需要を予測します。",
+    "example_segments": [
+      {
+        "text": "明日",
+        "reading": "あした"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "需要",
+        "reading": "じゅよう"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "予測",
+        "reading": "よそく"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "あしたのじゅようをよそくします。",
+    "example_meaning": "Dự báo nhu cầu ngày mai.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "629421628eb1",
+    "deck": "PPS",
+    "word": "見直し",
+    "reading": "みなおし",
+    "word_segments": [
+      {
+        "text": "見直",
+        "reading": "みなお"
+      },
+      {
+        "text": "し",
+        "reading": ""
+      }
+    ],
+    "romaji": "minaoshi",
+    "meaning": "Việc xem xét lại để điều chỉnh, cải thiện",
+    "han_viet": "Kiến trực",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "料金プランの見直しを行います。",
+    "example_segments": [
+      {
+        "text": "料金",
+        "reading": "りょうきん"
+      },
+      {
+        "text": "プランの",
+        "reading": ""
+      },
+      {
+        "text": "見直",
+        "reading": "みなお"
+      },
+      {
+        "text": "しを",
+        "reading": ""
+      },
+      {
+        "text": "行",
+        "reading": "おこな"
+      },
+      {
+        "text": "います。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "りょうきんプランのみなおしをおこないます。",
+    "example_meaning": "Tiến hành xem xét lại các gói giá.",
+    "pitch": [
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "77ce5507b366",
+    "deck": "PPS",
+    "word": "不定期",
+    "reading": "ふていき",
+    "word_segments": [
+      {
+        "text": "不定期",
+        "reading": "ふていき"
+      }
+    ],
+    "romaji": "futeiki",
+    "meaning": "Không theo lịch cố định",
+    "han_viet": "Bất định kỳ",
+    "word_type": "danh từ / tính từ đuôi な",
+    "jlpt": "",
+    "example": "モデルの見直しは不定期に行っています。",
+    "example_segments": [
+      {
+        "text": "モデルの",
+        "reading": ""
+      },
+      {
+        "text": "見直",
+        "reading": "みなお"
+      },
+      {
+        "text": "しは",
+        "reading": ""
+      },
+      {
+        "text": "不定期",
+        "reading": "ふていき"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "行",
+        "reading": "おこな"
+      },
+      {
+        "text": "っています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "モデルのみなおしはふていきにおこなっています。",
+    "example_meaning": "Việc xem lại mô hình được làm không theo lịch cố định.",
+    "pitch": [
+      2
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "ac7bf68bd327",
+    "deck": "PPS",
+    "word": "手法",
+    "reading": "しゅほう",
+    "word_segments": [
+      {
+        "text": "手法",
+        "reading": "しゅほう"
+      }
+    ],
+    "romaji": "shuhou",
+    "meaning": "Phương pháp, cách thực hiện",
+    "han_viet": "Thủ pháp",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "新しい予測手法を試しています。",
+    "example_segments": [
+      {
+        "text": "新",
+        "reading": "あたら"
+      },
+      {
+        "text": "しい",
+        "reading": ""
+      },
+      {
+        "text": "予測",
+        "reading": "よそく"
+      },
+      {
+        "text": "手法",
+        "reading": "しゅほう"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "試",
+        "reading": "ため"
+      },
+      {
+        "text": "しています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "あたらしいよそくしゅほうをためしています。",
+    "example_meaning": "Đang thử phương pháp dự báo mới.",
+    "pitch": [
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "12edc758d918",
+    "deck": "PPS",
+    "word": "情報交換",
+    "reading": "じょうほうこうかん",
+    "word_segments": [
+      {
+        "text": "情報交換",
+        "reading": "じょうほうこうかん"
+      }
+    ],
+    "romaji": "jouhou koukan",
+    "meaning": "Trao đổi thông tin",
+    "han_viet": "Tình báo giao hoán",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "他社と定期的に情報交換をしています。",
+    "example_segments": [
+      {
+        "text": "他社",
+        "reading": "たしゃ"
+      },
+      {
+        "text": "と",
+        "reading": ""
+      },
+      {
+        "text": "定期的",
+        "reading": "ていきてき"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "情報交換",
+        "reading": "じょうほうこうかん"
+      },
+      {
+        "text": "をしています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "たしゃとていきてきにじょうほうこうかんをしています。",
+    "example_meaning": "Chúng tôi trao đổi thông tin định kỳ với các công ty khác.",
+    "pitch": [
+      5
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "0abc9c4be407",
+    "deck": "PPS",
+    "word": "新電力",
+    "reading": "しんでんりょく",
+    "word_segments": [
+      {
+        "text": "新電力",
+        "reading": "しんでんりょく"
+      }
+    ],
+    "romaji": "shin denryoku",
+    "meaning": "Nhà cung cấp điện mới, tham gia thị trường sau tự do hóa điện lực",
+    "han_viet": "Tân điện lực",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "新電力に切り替える企業が増えています。",
+    "example_segments": [
+      {
+        "text": "新電力",
+        "reading": "しんでんりょく"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "切",
+        "reading": "き"
+      },
+      {
+        "text": "り",
+        "reading": ""
+      },
+      {
+        "text": "替",
+        "reading": "か"
+      },
+      {
+        "text": "える",
+        "reading": ""
+      },
+      {
+        "text": "企業",
+        "reading": "きぎょう"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "増",
+        "reading": "ふ"
+      },
+      {
+        "text": "えています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "しんでんりょくにきりかえるきぎょうがふえています。",
+    "example_meaning": "Số doanh nghiệp chuyển sang nhà cung cấp điện mới đang tăng.",
+    "pitch": [
+      3
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "bd74fe695df2",
+    "deck": "PPS",
+    "word": "停電",
+    "reading": "ていでん",
+    "word_segments": [
+      {
+        "text": "停電",
+        "reading": "ていでん"
+      }
+    ],
+    "romaji": "teiden",
+    "meaning": "Mất điện",
+    "han_viet": "Đình điện",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "台風で大規模な停電が起きました。",
+    "example_segments": [
+      {
+        "text": "台風",
+        "reading": "たいふう"
+      },
+      {
+        "text": "で",
+        "reading": ""
+      },
+      {
+        "text": "大規模",
+        "reading": "だいきぼ"
+      },
+      {
+        "text": "な",
+        "reading": ""
+      },
+      {
+        "text": "停電",
+        "reading": "ていでん"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "起",
+        "reading": "お"
+      },
+      {
+        "text": "きました。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "たいふうでだいきぼなていでんがおきました。",
+    "example_meaning": "Bão gây mất điện trên diện rộng.",
+    "pitch": [
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "54e740a86da1",
+    "deck": "PPS",
+    "word": "電力系統",
+    "reading": "でんりょくけいとう",
+    "word_segments": [
+      {
+        "text": "電力系統",
+        "reading": "でんりょくけいとう"
+      }
+    ],
+    "romaji": "denryoku keitou",
+    "meaning": "Hệ thống điện, lưới điện",
+    "han_viet": "Điện lực hệ thống",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "蓄電池は電力系統の安定に役立ちます。",
+    "example_segments": [
+      {
+        "text": "蓄電池",
+        "reading": "ちくでんち"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      },
+      {
+        "text": "電力系統",
+        "reading": "でんりょくけいとう"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "安定",
+        "reading": "あんてい"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "役立",
+        "reading": "やくだ"
+      },
+      {
+        "text": "ちます。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ちくでんちはでんりょくけいとうのあんていにやくだちます。",
+    "example_meaning": "Pin lưu trữ giúp ổn định lưới điện.",
+    "pitch": [
+      5
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "69d93c56f02f",
+    "deck": "PPS",
+    "word": "火力発電",
+    "reading": "かりょくはつでん",
+    "word_segments": [
+      {
+        "text": "火力発電",
+        "reading": "かりょくはつでん"
+      }
+    ],
+    "romaji": "karyoku hatsuden",
+    "meaning": "Nhiệt điện",
+    "han_viet": "Hỏa lực phát điện",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "日本では火力発電の割合がまだ高いです。",
+    "example_segments": [
+      {
+        "text": "日本",
+        "reading": "にほん"
+      },
+      {
+        "text": "では",
+        "reading": ""
+      },
+      {
+        "text": "火力発電",
+        "reading": "かりょくはつでん"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "割合",
+        "reading": "わりあい"
+      },
+      {
+        "text": "がまだ",
+        "reading": ""
+      },
+      {
+        "text": "高",
+        "reading": "たか"
+      },
+      {
+        "text": "いです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "にほんではかりょくはつでんのわりあいがまだたかいです。",
+    "example_meaning": "Ở Nhật, tỷ lệ nhiệt điện vẫn còn cao.",
+    "pitch": [
+      4
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "567c8f983460",
+    "deck": "PPS",
+    "word": "太陽光発電",
+    "reading": "たいようこうはつでん",
+    "word_segments": [
+      {
+        "text": "太陽光発電",
+        "reading": "たいようこうはつでん"
+      }
+    ],
+    "romaji": "taiyoukou hatsuden",
+    "meaning": "Phát điện bằng năng lượng mặt trời",
+    "han_viet": "Thái dương quang phát điện",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "昼間は太陽光発電の出力が増えます。",
+    "example_segments": [
+      {
+        "text": "昼間",
+        "reading": "ひるま"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      },
+      {
+        "text": "太陽光発電",
+        "reading": "たいようこうはつでん"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "出力",
+        "reading": "しゅつりょく"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "増",
+        "reading": "ふ"
+      },
+      {
+        "text": "えます。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ひるまはたいようこうはつでんのしゅつりょくがふえます。",
+    "example_meaning": "Ban ngày công suất điện mặt trời tăng lên.",
+    "pitch": [
+      7
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "3a2507951cce",
+    "deck": "PPS",
+    "word": "送電線",
+    "reading": "そうでんせん",
+    "word_segments": [
+      {
+        "text": "送電線",
+        "reading": "そうでんせん"
+      }
+    ],
+    "romaji": "soudensen",
+    "meaning": "Đường dây truyền tải điện",
+    "han_viet": "Tống điện tuyến",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "送電線の容量が足りません。",
+    "example_segments": [
+      {
+        "text": "送電線",
+        "reading": "そうでんせん"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "容量",
+        "reading": "ようりょう"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "足",
+        "reading": "た"
+      },
+      {
+        "text": "りません。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "そうでんせんのようりょうがたりません。",
+    "example_meaning": "Dung lượng đường dây truyền tải không đủ.",
+    "pitch": [
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "a05ee90414bf",
+    "deck": "PPS",
+    "word": "調整する",
+    "reading": "ちょうせいする",
+    "word_segments": [
+      {
+        "text": "調整",
+        "reading": "ちょうせい"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "chousei suru",
+    "meaning": "Điều chỉnh để phù hợp, cân bằng",
+    "han_viet": "Điều chỉnh",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "需要と供給のバランスを調整します。",
+    "example_segments": [
+      {
+        "text": "需要",
+        "reading": "じゅよう"
+      },
+      {
+        "text": "と",
+        "reading": ""
+      },
+      {
+        "text": "供給",
+        "reading": "きょうきゅう"
+      },
+      {
+        "text": "のバランスを",
+        "reading": ""
+      },
+      {
+        "text": "調整",
+        "reading": "ちょうせい"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "じゅようときょうきゅうのバランスをちょうせいします。",
+    "example_meaning": "Điều chỉnh sự cân bằng giữa cung và cầu.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "65afa331a295",
+    "deck": "PPS",
+    "word": "需要",
+    "reading": "じゅよう",
+    "word_segments": [
+      {
+        "text": "需要",
+        "reading": "じゅよう"
+      }
+    ],
+    "romaji": "juyou",
+    "meaning": "Nhu cầu sử dụng điện; phía cầu",
+    "han_viet": "Nhu yếu",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "夏の午後は電力の需要が高くなります。",
+    "example_segments": [
+      {
+        "text": "夏",
+        "reading": "なつ"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "午後",
+        "reading": "ごご"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      },
+      {
+        "text": "電力",
+        "reading": "でんりょく"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "需要",
+        "reading": "じゅよう"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "高",
+        "reading": "たか"
+      },
+      {
+        "text": "くなります。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "なつのごごはでんりょくのじゅようがたかくなります。",
+    "example_meaning": "Chiều mùa hè nhu cầu điện tăng cao.",
+    "pitch": [
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "6158e4cf3a9f",
+    "deck": "PPS",
+    "word": "供給",
+    "reading": "きょうきゅう",
+    "word_segments": [
+      {
+        "text": "供給",
+        "reading": "きょうきゅう"
+      }
+    ],
+    "romaji": "kyoukyuu",
+    "meaning": "Việc cung cấp điện; phía cung",
+    "han_viet": "Cung cấp",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "安定した電力の供給が求められます。",
+    "example_segments": [
+      {
+        "text": "安定",
+        "reading": "あんてい"
+      },
+      {
+        "text": "した",
+        "reading": ""
+      },
+      {
+        "text": "電力",
+        "reading": "でんりょく"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "供給",
+        "reading": "きょうきゅう"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "求",
+        "reading": "もと"
+      },
+      {
+        "text": "められます。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "あんていしたでんりょくのきょうきゅうがもとめられます。",
+    "example_meaning": "Cần cung cấp điện ổn định.",
+    "pitch": [
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "980e619a7b72",
+    "deck": "PPS",
+    "word": "電力小売",
+    "reading": "でんりょくこうり",
+    "word_segments": [
+      {
+        "text": "電力小売",
+        "reading": "でんりょくこうり"
+      }
+    ],
+    "romaji": "denryoku kouri",
+    "meaning": "Bán lẻ điện cho khách hàng sử dụng",
+    "han_viet": "Điện lực tiểu mại",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "2016年に電力小売が全面自由化されました。",
+    "example_segments": [
+      {
+        "text": "2016",
+        "reading": ""
+      },
+      {
+        "text": "年",
+        "reading": "にせんじゅうろくねん"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "電力小売",
+        "reading": "でんりょくこうり"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "全面",
+        "reading": "ぜんめん"
+      },
+      {
+        "text": "自由化",
+        "reading": "じゆうか"
+      },
+      {
+        "text": "されました。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "2016にせんじゅうろくねんにでんりょくこうりがぜんめんじゆうかされました。",
+    "example_meaning": "Năm 2016 bán lẻ điện được tự do hóa hoàn toàn.",
+    "pitch": [
+      5
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "ce9294020c52",
+    "deck": "PPS",
+    "word": "託送料金",
+    "reading": "たくそうりょうきん",
+    "word_segments": [
+      {
+        "text": "託送料金",
+        "reading": "たくそうりょうきん"
+      }
+    ],
+    "romaji": "takusou ryoukin",
+    "meaning": "Phí sử dụng mạng lưới truyền tải và phân phối điện",
+    "han_viet": "Thác tống liệu kim",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "託送料金は送配電事業者に支払います。",
+    "example_segments": [
+      {
+        "text": "託送料金",
+        "reading": "たくそうりょうきん"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      },
+      {
+        "text": "送配電事業者",
+        "reading": "そうはいでんじぎょうしゃ"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "支払",
+        "reading": "しはら"
+      },
+      {
+        "text": "います。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "たくそうりょうきんはそうはいでんじぎょうしゃにしはらいます。",
+    "example_meaning": "Phí truyền tải được trả cho đơn vị truyền tải và phân phối điện.",
+    "pitch": [
+      5
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "ded9b9f61c68",
+    "deck": "PPS",
+    "word": "需給",
+    "reading": "じゅきゅう",
+    "word_segments": [
+      {
+        "text": "需給",
+        "reading": "じゅきゅう"
+      }
+    ],
+    "romaji": "jukyuu",
+    "meaning": "Cung và cầu; viết gọn của 需要と供給",
+    "han_viet": "Nhu cấp",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "冬は電力の需給がひっ迫しやすいです。",
+    "example_segments": [
+      {
+        "text": "冬",
+        "reading": "ふゆ"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      },
+      {
+        "text": "電力",
+        "reading": "でんりょく"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "需給",
+        "reading": "じゅきゅう"
+      },
+      {
+        "text": "がひっ",
+        "reading": ""
+      },
+      {
+        "text": "迫",
+        "reading": "ぱく"
+      },
+      {
+        "text": "しやすいです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ふゆはでんりょくのじゅきゅうがひっぱくしやすいです。",
+    "example_meaning": "Mùa đông cung cầu điện dễ bị căng thẳng.",
+    "pitch": [
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "a774b35e2e35",
+    "deck": "PPS",
+    "word": "再生可能エネルギー",
+    "reading": "さいせいかのうエネルギー",
+    "word_segments": [
+      {
+        "text": "再生可能",
+        "reading": "さいせいかのう"
+      },
+      {
+        "text": "エネルギー",
+        "reading": ""
+      }
+    ],
+    "romaji": "saisei kanou enerugii",
+    "meaning": "Năng lượng tái tạo",
+    "han_viet": "Tái sinh khả năng",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "再生可能エネルギーの導入が進んでいます。",
+    "example_segments": [
+      {
+        "text": "再生可能",
+        "reading": "さいせいかのう"
+      },
+      {
+        "text": "エネルギーの",
+        "reading": ""
+      },
+      {
+        "text": "導入",
+        "reading": "どうにゅう"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "進",
+        "reading": "すす"
+      },
+      {
+        "text": "んでいます。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "さいせいかのうエネルギーのどうにゅうがすすんでいます。",
+    "example_meaning": "Việc đưa năng lượng tái tạo vào sử dụng đang được đẩy mạnh.",
+    "pitch": [
+      10
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "b6bedb41d19c",
+    "deck": "PPS",
+    "word": "蓄電池",
+    "reading": "ちくでんち",
+    "word_segments": [
+      {
+        "text": "蓄電池",
+        "reading": "ちくでんち"
+      }
+    ],
+    "romaji": "chikudenchi",
+    "meaning": "Pin lưu trữ điện, bộ pin tích điện",
+    "han_viet": "Súc điện trì",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "昼の電気を蓄電池に貯めます。",
+    "example_segments": [
+      {
+        "text": "昼",
+        "reading": "ひる"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "電気",
+        "reading": "でんき"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "蓄電池",
+        "reading": "ちくでんち"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "貯",
+        "reading": "た"
+      },
+      {
+        "text": "めます。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ひるのでんきをちくでんちにためます。",
+    "example_meaning": "Tích điện ban ngày vào pin lưu trữ.",
+    "pitch": [
+      3
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "8f06340b18cc",
+    "deck": "PPS",
+    "word": "揚水発電",
+    "reading": "ようすいはつでん",
+    "word_segments": [
+      {
+        "text": "揚水発電",
+        "reading": "ようすいはつでん"
+      }
+    ],
+    "romaji": "yousui hatsuden",
+    "meaning": "Thủy điện tích năng: bơm nước lên để tích trữ năng lượng rồi xả nước phát điện",
+    "han_viet": "Dương thủy phát điện",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "揚水発電は大きな蓄電池のような役割を果たします。",
+    "example_segments": [
+      {
+        "text": "揚水発電",
+        "reading": "ようすいはつでん"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      },
+      {
+        "text": "大",
+        "reading": "おお"
+      },
+      {
+        "text": "きな",
+        "reading": ""
+      },
+      {
+        "text": "蓄電池",
+        "reading": "ちくでんち"
+      },
+      {
+        "text": "のような",
+        "reading": ""
+      },
+      {
+        "text": "役割",
+        "reading": "やくわり"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "果",
+        "reading": "は"
+      },
+      {
+        "text": "たします。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ようすいはつでんはおおきなちくでんちのようなやくわりをはたします。",
+    "example_meaning": "Thủy điện tích năng đóng vai trò như một bộ pin lưu trữ lớn.",
+    "pitch": [
+      5
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "66a9649ec854",
+    "deck": "PPS",
+    "word": "充電する",
+    "reading": "じゅうでんする",
+    "word_segments": [
+      {
+        "text": "充電",
+        "reading": "じゅうでん"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "juuden suru",
+    "meaning": "Sạc, nạp điện",
+    "han_viet": "Sung điện",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "電気が安い時間帯に充電します。",
+    "example_segments": [
+      {
+        "text": "電気",
+        "reading": "でんき"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "安",
+        "reading": "やす"
+      },
+      {
+        "text": "い",
+        "reading": ""
+      },
+      {
+        "text": "時間帯",
+        "reading": "じかんたい"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "充電",
+        "reading": "じゅうでん"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "でんきがやすいじかんたいにじゅうでんします。",
+    "example_meaning": "Sạc vào khung giờ điện rẻ.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "1abd42792c3e",
+    "deck": "PPS",
+    "word": "放電する",
+    "reading": "ほうでんする",
+    "word_segments": [
+      {
+        "text": "放電",
+        "reading": "ほうでん"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "houden suru",
+    "meaning": "Xả điện từ pin hoặc thiết bị lưu trữ",
+    "han_viet": "Phóng điện",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "価格が高い時間帯に放電します。",
+    "example_segments": [
+      {
+        "text": "価格",
+        "reading": "かかく"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "高",
+        "reading": "たか"
+      },
+      {
+        "text": "い",
+        "reading": ""
+      },
+      {
+        "text": "時間帯",
+        "reading": "じかんたい"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "放電",
+        "reading": "ほうでん"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "かかくがたかいじかんたいにほうでんします。",
+    "example_meaning": "Xả điện vào khung giờ giá cao.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "e24cee80c4c4",
+    "deck": "PPS",
+    "word": "容量",
+    "reading": "ようりょう",
+    "word_segments": [
+      {
+        "text": "容量",
+        "reading": "ようりょう"
+      }
+    ],
+    "romaji": "youryou",
+    "meaning": "Dung lượng, sức chứa",
+    "han_viet": "Dung lượng",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "この蓄電池の容量は2MWhです。",
+    "example_segments": [
+      {
+        "text": "この",
+        "reading": ""
+      },
+      {
+        "text": "蓄電池",
+        "reading": "ちくでんち"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "容量",
+        "reading": "ようりょう"
+      },
+      {
+        "text": "は2MWhです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "このちくでんちのようりょうは2MWhです。",
+    "example_meaning": "Dung lượng của pin lưu trữ này là 2MWh.",
+    "pitch": [
+      3,
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "ab5c58f6e1a2",
+    "deck": "PPS",
+    "word": "応答速度",
+    "reading": "おうとうそくど",
+    "word_segments": [
+      {
+        "text": "応答速度",
+        "reading": "おうとうそくど"
+      }
+    ],
+    "romaji": "outou sokudo",
+    "meaning": "Tốc độ phản hồi, tốc độ đáp ứng khi nhận lệnh",
+    "han_viet": "Ứng đáp tốc độ",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "蓄電池は応答速度が速いのが特長です。",
+    "example_segments": [
+      {
+        "text": "蓄電池",
+        "reading": "ちくでんち"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      },
+      {
+        "text": "応答速度",
+        "reading": "おうとうそくど"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "速",
+        "reading": "はや"
+      },
+      {
+        "text": "いのが",
+        "reading": ""
+      },
+      {
+        "text": "特長",
+        "reading": "とくちょう"
+      },
+      {
+        "text": "です。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ちくでんちはおうとうそくどがはやいのがとくちょうです。",
+    "example_meaning": "Đặc điểm của pin lưu trữ là tốc độ phản hồi nhanh.",
+    "pitch": [
+      5
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "9e8f1364339c",
+    "deck": "PPS",
+    "word": "指令",
+    "reading": "しれい",
+    "word_segments": [
+      {
+        "text": "指令",
+        "reading": "しれい"
+      }
+    ],
+    "romaji": "shirei",
+    "meaning": "Lệnh điều khiển, lệnh vận hành",
+    "han_viet": "Chỉ lệnh",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "送配電事業者からの指令に従って出力を変えます。",
+    "example_segments": [
+      {
+        "text": "送配電事業者",
+        "reading": "そうはいでんじぎょうしゃ"
+      },
+      {
+        "text": "からの",
+        "reading": ""
+      },
+      {
+        "text": "指令",
+        "reading": "しれい"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "従",
+        "reading": "したが"
+      },
+      {
+        "text": "って",
+        "reading": ""
+      },
+      {
+        "text": "出力",
+        "reading": "しゅつりょく"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "変",
+        "reading": "か"
+      },
+      {
+        "text": "えます。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "そうはいでんじぎょうしゃからのしれいにしたがってしゅつりょくをかえます。",
+    "example_meaning": "Thay đổi công suất theo lệnh từ đơn vị truyền tải và phân phối điện.",
+    "pitch": [
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "f3fff2fde7ec",
+    "deck": "PPS",
+    "word": "同時同量",
+    "reading": "どうじどうりょう",
+    "word_segments": [
+      {
+        "text": "同時同量",
+        "reading": "どうじどうりょう"
+      }
+    ],
+    "romaji": "douji douryou",
+    "meaning": "Cung và cầu điện phải cân bằng tại cùng thời điểm",
+    "han_viet": "Đồng thời đồng lượng",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "電気は同時同量が原則です。",
+    "example_segments": [
+      {
+        "text": "電気",
+        "reading": "でんき"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      },
+      {
+        "text": "同時同量",
+        "reading": "どうじどうりょう"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "原則",
+        "reading": "げんそく"
+      },
+      {
+        "text": "です。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "でんきはどうじどうりょうがげんそくです。",
+    "example_meaning": "Nguyên tắc của điện là cung và cầu phải cân bằng cùng lúc.",
+    "pitch": [
+      4
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "a70a6a1b3fb6",
+    "deck": "PPS",
+    "word": "周波数",
+    "reading": "しゅうはすう",
+    "word_segments": [
+      {
+        "text": "周波数",
+        "reading": "しゅうはすう"
+      }
+    ],
+    "romaji": "shuuhasuu",
+    "meaning": "Tần số điện",
+    "han_viet": "Chu ba số",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "東日本の周波数は50Hzです。",
+    "example_segments": [
+      {
+        "text": "東日本",
+        "reading": "ひがしにほん"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "周波数",
+        "reading": "しゅうはすう"
+      },
+      {
+        "text": "は50Hzです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ひがしにほんのしゅうはすうは50Hzです。",
+    "example_meaning": "Tần số điện ở miền Đông Nhật Bản là 50Hz.",
+    "pitch": [
+      3
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "b8503134b435",
+    "deck": "PPS",
+    "word": "制御",
+    "reading": "せいぎょ",
+    "word_segments": [
+      {
+        "text": "制御",
+        "reading": "せいぎょ"
+      }
+    ],
+    "romaji": "seigyo",
+    "meaning": "Điều khiển hoạt động của thiết bị/hệ thống",
+    "han_viet": "Chế ngự",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "システムで蓄電池を遠隔制御します。",
+    "example_segments": [
+      {
+        "text": "システムで",
+        "reading": ""
+      },
+      {
+        "text": "蓄電池",
+        "reading": "ちくでんち"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "遠隔",
+        "reading": "えんかく"
+      },
+      {
+        "text": "制御",
+        "reading": "せいぎょ"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "システムでちくでんちをえんかくせいぎょします。",
+    "example_meaning": "Điều khiển pin lưu trữ từ xa bằng hệ thống.",
+    "pitch": [
+      1
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "e6613e9fdea2",
+    "deck": "PPS",
+    "word": "劣化する",
+    "reading": "れっかする",
+    "word_segments": [
+      {
+        "text": "劣化",
+        "reading": "れっか"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "rekka suru",
+    "meaning": "Xuống cấp, suy giảm chất lượng; với pin là bị chai",
+    "han_viet": "Liệt hóa",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "充放電を繰り返すと電池が劣化します。",
+    "example_segments": [
+      {
+        "text": "充放電",
+        "reading": "じゅうほうでん"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "繰",
+        "reading": "く"
+      },
+      {
+        "text": "り",
+        "reading": ""
+      },
+      {
+        "text": "返",
+        "reading": "かえ"
+      },
+      {
+        "text": "すと",
+        "reading": ""
+      },
+      {
+        "text": "電池",
+        "reading": "でんち"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "劣化",
+        "reading": "れっか"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "じゅうほうでんをくりかえすとでんちがれっかします。",
+    "example_meaning": "Sạc xả lặp lại nhiều lần thì pin sẽ bị chai.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "9e68005ebcd7",
+    "deck": "PPS",
+    "word": "市場",
+    "reading": "しじょう",
+    "word_segments": [
+      {
+        "text": "市場",
+        "reading": "しじょう"
+      }
+    ],
+    "romaji": "shijou",
+    "meaning": "Thị trường; trong ngữ cảnh kinh tế đọc là しじょう",
+    "han_viet": "Thị trường",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "市場の価格を毎日確認しています。",
+    "example_segments": [
+      {
+        "text": "市場",
+        "reading": "しじょう"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "価格",
+        "reading": "かかく"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "毎日",
+        "reading": "まいにち"
+      },
+      {
+        "text": "確認",
+        "reading": "かくにん"
+      },
+      {
+        "text": "しています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "しじょうのかかくをまいにちかくにんしています。",
+    "example_meaning": "Hằng ngày tôi kiểm tra giá thị trường.",
+    "pitch": [
+      0
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "9082f74ec910",
+    "deck": "PPS",
+    "word": "卸電力市場",
+    "reading": "おろしでんりょくしじょう",
+    "word_segments": [
+      {
+        "text": "卸電力市場",
+        "reading": "おろしでんりょくしじょう"
+      }
+    ],
+    "romaji": "oroshi denryoku shijou",
+    "meaning": "Thị trường bán buôn điện",
+    "han_viet": "Tá điện lực thị trường",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "卸電力市場の価格が高騰しました。",
+    "example_segments": [
+      {
+        "text": "卸電力市場",
+        "reading": "おろしでんりょくしじょう"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "価格",
+        "reading": "かかく"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "高騰",
+        "reading": "こうとう"
+      },
+      {
+        "text": "しました。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "おろしでんりょくしじょうのかかくがこうとうしました。",
+    "example_meaning": "Giá trên thị trường bán buôn điện đã tăng vọt.",
+    "pitch": [
+      8
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "0021c021ecc1",
+    "deck": "PPS",
+    "word": "売買",
+    "reading": "ばいばい",
+    "word_segments": [
+      {
+        "text": "売買",
+        "reading": "ばいばい"
+      }
+    ],
+    "romaji": "baibai",
+    "meaning": "Mua bán",
+    "han_viet": "Mại mãi",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "市場で電力を売買します。",
+    "example_segments": [
+      {
+        "text": "市場",
+        "reading": "しじょう"
+      },
+      {
+        "text": "で",
+        "reading": ""
+      },
+      {
+        "text": "電力",
+        "reading": "でんりょく"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "売買",
+        "reading": "ばいばい"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "しじょうででんりょくをばいばいします。",
+    "example_meaning": "Mua bán điện trên thị trường.",
+    "pitch": [
+      1
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "97c54fa57e63",
+    "deck": "PPS",
+    "word": "運用する",
+    "reading": "うんようする",
+    "word_segments": [
+      {
+        "text": "運用",
+        "reading": "うんよう"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "un'you suru",
+    "meaning": "Vận hành, khai thác thiết bị hoặc nguồn lực để đạt mục tiêu",
+    "han_viet": "Vận dụng",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "複数の蓄電池をまとめて運用します。",
+    "example_segments": [
+      {
+        "text": "複数",
+        "reading": "ふくすう"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "蓄電池",
+        "reading": "ちくでんち"
+      },
+      {
+        "text": "をまとめて",
+        "reading": ""
+      },
+      {
+        "text": "運用",
+        "reading": "うんよう"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ふくすうのちくでんちをまとめてうんようします。",
+    "example_meaning": "Vận hành gộp nhiều pin lưu trữ.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "c6d2f6a8c17d",
+    "deck": "PPS",
+    "word": "市場連動型",
+    "reading": "しじょうれんどうがた",
+    "word_segments": [
+      {
+        "text": "市場連動型",
+        "reading": "しじょうれんどうがた"
+      }
+    ],
+    "romaji": "shijou rendougata",
+    "meaning": "Dạng liên động với thị trường; giá điện thay đổi theo giá thị trường",
+    "han_viet": "Thị trường liên động hình",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "市場連動型プランには価格変動のリスクがあります。",
+    "example_segments": [
+      {
+        "text": "市場連動型",
+        "reading": "しじょうれんどうがた"
+      },
+      {
+        "text": "プランには",
+        "reading": ""
+      },
+      {
+        "text": "価格",
+        "reading": "かかく"
+      },
+      {
+        "text": "変動",
+        "reading": "へんどう"
+      },
+      {
+        "text": "のリスクがあります。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "しじょうれんどうがたプランにはかかくへんどうのリスクがあります。",
+    "example_meaning": "Gói liên động thị trường có rủi ro biến động giá.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "a17a4a8f6fd9",
+    "deck": "PPS",
+    "word": "取引する",
+    "reading": "とりひきする",
+    "word_segments": [
+      {
+        "text": "取引",
+        "reading": "とりひき"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "torihiki suru",
+    "meaning": "Giao dịch, mua bán giữa các bên",
+    "han_viet": "Thủ dẫn",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "スポット市場で電力を取引します。",
+    "example_segments": [
+      {
+        "text": "スポット",
+        "reading": ""
+      },
+      {
+        "text": "市場",
+        "reading": "しじょう"
+      },
+      {
+        "text": "で",
+        "reading": ""
+      },
+      {
+        "text": "電力",
+        "reading": "でんりょく"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "取引",
+        "reading": "とりひき"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "スポットしじょうででんりょくをとりひきします。",
+    "example_meaning": "Giao dịch điện trên thị trường giao ngay.",
+    "pitch": [
+      2
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "34394d604c24",
+    "deck": "PPS",
+    "word": "アグリゲーション",
+    "reading": "アグリゲーション",
+    "word_segments": [
+      {
+        "text": "アグリゲーション",
+        "reading": ""
+      }
+    ],
+    "romaji": "agurigeeshon",
+    "meaning": "Tập hợp và điều phối các nguồn điện, thiết bị lưu trữ để vận hành",
+    "han_viet": "",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "家庭用蓄電池のアグリゲーションを進めています。",
+    "example_segments": [
+      {
+        "text": "家庭用",
+        "reading": "かていよう"
+      },
+      {
+        "text": "蓄電池",
+        "reading": "ちくでんち"
+      },
+      {
+        "text": "のアグリゲーションを",
+        "reading": ""
+      },
+      {
+        "text": "進",
+        "reading": "すす"
+      },
+      {
+        "text": "めています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "かていようちくでんちのアグリゲーションをすすめています。",
+    "example_meaning": "Đang triển khai tập hợp các pin lưu trữ gia đình để vận hành chung.",
+    "pitch": [
+      4
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "7394414c0618",
+    "deck": "PPS",
+    "word": "アービトラージ",
+    "reading": "アービトラージ",
+    "word_segments": [
+      {
+        "text": "アービトラージ",
+        "reading": ""
+      }
+    ],
+    "romaji": "aabitoraaji",
+    "meaning": "Khai thác chênh lệch giá; ví dụ mua điện lúc rẻ, bán lúc đắt",
+    "han_viet": "",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "安く充電して高く売るアービトラージで収益を得ます。",
+    "example_segments": [
+      {
+        "text": "安",
+        "reading": "やす"
+      },
+      {
+        "text": "く",
+        "reading": ""
+      },
+      {
+        "text": "充電",
+        "reading": "じゅうでん"
+      },
+      {
+        "text": "して",
+        "reading": ""
+      },
+      {
+        "text": "高",
+        "reading": "たか"
+      },
+      {
+        "text": "く",
+        "reading": ""
+      },
+      {
+        "text": "売",
+        "reading": "う"
+      },
+      {
+        "text": "るアービトラージで",
+        "reading": ""
+      },
+      {
+        "text": "収益",
+        "reading": "しゅうえき"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "得",
+        "reading": "え"
+      },
+      {
+        "text": "ます。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "やすくじゅうでんしてたかくうるアービトラージでしゅうえきをえます。",
+    "example_meaning": "Kiếm thu nhập nhờ khai thác chênh lệch giá: sạc lúc rẻ, bán lúc đắt.",
+    "pitch": [
+      5
+    ],
+    "created": 1796111360483
+  },
+  {
+    "id": "3aa077dd892f",
+    "deck": "PPS",
+    "word": "需給調整市場",
+    "reading": "じゅきゅうちょうせいしじょう",
+    "word_segments": [
+      {
+        "text": "需給調整市場",
+        "reading": "じゅきゅうちょうせいしじょう"
+      }
+    ],
+    "romaji": "jukyuu chousei shijou",
+    "meaning": "Thị trường giao dịch khả năng điều chỉnh để cân bằng cung–cầu điện",
+    "han_viet": "Nhu cấp điều chỉnh thị trường",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "蓄電池で需給調整市場に参加します。",
+    "example_segments": [
+      {
+        "text": "蓄電池",
+        "reading": "ちくでんち"
+      },
+      {
+        "text": "で",
+        "reading": ""
+      },
+      {
+        "text": "需給調整市場",
+        "reading": "じゅきゅうちょうせいしじょう"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "参加",
+        "reading": "さんか"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ちくでんちでじゅきゅうちょうせいしじょうにさんかします。",
+    "example_meaning": "Tham gia thị trường điều chỉnh cung cầu bằng pin lưu trữ.",
+    "pitch": [
+      8
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "482b049b7664",
+    "deck": "PPS",
+    "word": "一次調整力",
+    "reading": "いちじちょうせいりょく",
+    "word_segments": [
+      {
+        "text": "一次調整力",
+        "reading": "いちじちょうせいりょく"
+      }
+    ],
+    "romaji": "ichiji chouseiryoku",
+    "meaning": "Khả năng điều chỉnh sơ cấp, đáp ứng biến động rất nhanh để hỗ trợ ổn định tần số",
+    "han_viet": "Nhất thứ điều chỉnh lực",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "一次調整力には速い応答速度が求められます。",
+    "example_segments": [
+      {
+        "text": "一次調整力",
+        "reading": "いちじちょうせいりょく"
+      },
+      {
+        "text": "には",
+        "reading": ""
+      },
+      {
+        "text": "速",
+        "reading": "はや"
+      },
+      {
+        "text": "い",
+        "reading": ""
+      },
+      {
+        "text": "応答速度",
+        "reading": "おうとうそくど"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "求",
+        "reading": "もと"
+      },
+      {
+        "text": "められます。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "いちじちょうせいりょくにははやいおうとうそくどがもとめられます。",
+    "example_meaning": "Khả năng điều chỉnh sơ cấp đòi hỏi tốc độ phản hồi nhanh.",
+    "pitch": [
+      4
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "07cf891c4107",
+    "deck": "PPS",
+    "word": "参入する",
+    "reading": "さんにゅうする",
+    "word_segments": [
+      {
+        "text": "参入",
+        "reading": "さんにゅう"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "sannyuu suru",
+    "meaning": "Gia nhập, bắt đầu tham gia một thị trường/ngành",
+    "han_viet": "Tham nhập",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "来年度から新たな市場に参入します。",
+    "example_segments": [
+      {
+        "text": "来年度",
+        "reading": "らいねんど"
+      },
+      {
+        "text": "から",
+        "reading": ""
+      },
+      {
+        "text": "新",
+        "reading": "あら"
+      },
+      {
+        "text": "たな",
+        "reading": ""
+      },
+      {
+        "text": "市場",
+        "reading": "しじょう"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "参入",
+        "reading": "さんにゅう"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "らいねんどからあらたなしじょうにさんにゅうします。",
+    "example_meaning": "Từ năm tài chính tới, chúng tôi sẽ gia nhập thị trường mới.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "34705816fcc5",
+    "deck": "PPS",
+    "word": "入札する",
+    "reading": "にゅうさつする",
+    "word_segments": [
+      {
+        "text": "入札",
+        "reading": "にゅうさつ"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "nyuusatsu suru",
+    "meaning": "Dự thầu, đưa mức giá và điều kiện tham gia giao dịch",
+    "han_viet": "Nhập trát",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "前日の10時までに入札します。",
+    "example_segments": [
+      {
+        "text": "前日",
+        "reading": "ぜんじつ"
+      },
+      {
+        "text": "の10",
+        "reading": ""
+      },
+      {
+        "text": "時",
+        "reading": "じゅうじ"
+      },
+      {
+        "text": "までに",
+        "reading": ""
+      },
+      {
+        "text": "入札",
+        "reading": "にゅうさつ"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ぜんじつの10じゅうじまでににゅうさつします。",
+    "example_meaning": "Đặt giá trước 10 giờ ngày hôm trước.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "00fb6d7c4a97",
+    "deck": "PPS",
+    "word": "上限価格",
+    "reading": "じょうげんかかく",
+    "word_segments": [
+      {
+        "text": "上限価格",
+        "reading": "じょうげんかかく"
+      }
+    ],
+    "romaji": "jougen kakaku",
+    "meaning": "Giá trần, mức giá tối đa",
+    "han_viet": "Thượng hạn giá cách",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "入札価格には上限価格が設けられています。",
+    "example_segments": [
+      {
+        "text": "入札",
+        "reading": "にゅうさつ"
+      },
+      {
+        "text": "価格",
+        "reading": "かかく"
+      },
+      {
+        "text": "には",
+        "reading": ""
+      },
+      {
+        "text": "上限価格",
+        "reading": "じょうげんかかく"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "設",
+        "reading": "もう"
+      },
+      {
+        "text": "けられています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "にゅうさつかかくにはじょうげんかかくがもうけられています。",
+    "example_meaning": "Giá đặt có quy định giá trần.",
+    "pitch": [
+      5
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "a130f9270782",
+    "deck": "PPS",
+    "word": "成立する",
+    "reading": "せいりつする",
+    "word_segments": [
+      {
+        "text": "成立",
+        "reading": "せいりつ"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "seiritsu suru",
+    "meaning": "Được xác lập, thành công; ví dụ giao dịch được hình thành",
+    "han_viet": "Thành lập",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "条件が合えば取引が成立します。",
+    "example_segments": [
+      {
+        "text": "条件",
+        "reading": "じょうけん"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "合",
+        "reading": "あ"
+      },
+      {
+        "text": "えば",
+        "reading": ""
+      },
+      {
+        "text": "取引",
+        "reading": "とりひき"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "成立",
+        "reading": "せいりつ"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "じょうけんがあえばとりひきがせいりつします。",
+    "example_meaning": "Nếu điều kiện khớp thì giao dịch được xác lập.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "c368007fc396",
+    "deck": "PPS",
+    "word": "約定する",
+    "reading": "やくじょうする",
+    "word_segments": [
+      {
+        "text": "約定",
+        "reading": "やくじょう"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "yakujou suru",
+    "meaning": "Giao dịch được khớp, được xác lập",
+    "han_viet": "Ước định",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "入札した量の半分だけ約定しました。",
+    "example_segments": [
+      {
+        "text": "入札",
+        "reading": "にゅうさつ"
+      },
+      {
+        "text": "した",
+        "reading": ""
+      },
+      {
+        "text": "量",
+        "reading": "りょう"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "半分",
+        "reading": "はんぶん"
+      },
+      {
+        "text": "だけ",
+        "reading": ""
+      },
+      {
+        "text": "約定",
+        "reading": "やくじょう"
+      },
+      {
+        "text": "しました。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "にゅうさつしたりょうのはんぶんだけやくじょうしました。",
+    "example_meaning": "Chỉ một nửa lượng đặt giá được khớp.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "69bd182df582",
+    "deck": "PPS",
+    "word": "頭を切り替える",
+    "reading": "あたまをきりかえる",
+    "word_segments": [
+      {
+        "text": "頭",
+        "reading": "あたま"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "切",
+        "reading": "き"
+      },
+      {
+        "text": "り",
+        "reading": ""
+      },
+      {
+        "text": "替",
+        "reading": "か"
+      },
+      {
+        "text": "える",
+        "reading": ""
+      }
+    ],
+    "romaji": "atama wo kirikaeru",
+    "meaning": "Chuyển cách suy nghĩ, chuyển sang chủ đề/cách nhìn khác",
+    "han_viet": "Đầu thiết thế",
+    "word_type": "cụm từ",
+    "jlpt": "",
+    "example": "ここからは頭を切り替えて、蓄電池の話をします。",
+    "example_segments": [
+      {
+        "text": "ここからは",
+        "reading": ""
+      },
+      {
+        "text": "頭",
+        "reading": "あたま"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "切",
+        "reading": "き"
+      },
+      {
+        "text": "り",
+        "reading": ""
+      },
+      {
+        "text": "替",
+        "reading": "か"
+      },
+      {
+        "text": "えて、",
+        "reading": ""
+      },
+      {
+        "text": "蓄電池",
+        "reading": "ちくでんち"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "話",
+        "reading": "はなし"
+      },
+      {
+        "text": "をします。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ここからはあたまをきりかえて、ちくでんちのはなしをします。",
+    "example_meaning": "Từ đây chúng ta chuyển hướng, tôi sẽ nói về pin lưu trữ.",
+    "pitch": [
+      3
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "3af20abeda01",
+    "deck": "PPS",
+    "word": "経験を踏まえて",
+    "reading": "けいけんをふまえて",
+    "word_segments": [
+      {
+        "text": "経験",
+        "reading": "けいけん"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "踏",
+        "reading": "ふ"
+      },
+      {
+        "text": "まえて",
+        "reading": ""
+      }
+    ],
+    "romaji": "keiken wo fumaete",
+    "meaning": "Dựa trên, có tính đến kinh nghiệm đã có",
+    "han_viet": "Kinh nghiệm đạp",
+    "word_type": "cụm từ",
+    "jlpt": "",
+    "example": "これまでの経験を踏まえて、計画を立てました。",
+    "example_segments": [
+      {
+        "text": "これまでの",
+        "reading": ""
+      },
+      {
+        "text": "経験",
+        "reading": "けいけん"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "踏",
+        "reading": "ふ"
+      },
+      {
+        "text": "まえて、",
+        "reading": ""
+      },
+      {
+        "text": "計画",
+        "reading": "けいかく"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "立",
+        "reading": "た"
+      },
+      {
+        "text": "てました。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "これまでのけいけんをふまえて、けいかくをたてました。",
+    "example_meaning": "Dựa trên kinh nghiệm từ trước đến nay, chúng tôi đã lập kế hoạch.",
+    "pitch": [
+      7
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "2a5ef7915d03",
+    "deck": "PPS",
+    "word": "ルールに対応する",
+    "reading": "ルールにたいおうする",
+    "word_segments": [
+      {
+        "text": "ルールに",
+        "reading": ""
+      },
+      {
+        "text": "対応",
+        "reading": "たいおう"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "ruuru ni taiou suru",
+    "meaning": "Điều chỉnh cách làm để đáp ứng quy tắc",
+    "han_viet": "Đối ứng",
+    "word_type": "cụm từ",
+    "jlpt": "",
+    "example": "新しいルールに対応するため、システムを改修します。",
+    "example_segments": [
+      {
+        "text": "新",
+        "reading": "あたら"
+      },
+      {
+        "text": "しいルールに",
+        "reading": ""
+      },
+      {
+        "text": "対応",
+        "reading": "たいおう"
+      },
+      {
+        "text": "するため、システムを",
+        "reading": ""
+      },
+      {
+        "text": "改修",
+        "reading": "かいしゅう"
+      },
+      {
+        "text": "します。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "あたらしいルールにたいおうするため、システムをかいしゅうします。",
+    "example_meaning": "Sửa hệ thống để đáp ứng quy tắc mới.",
+    "pitch": [
+      1
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "570aa4115501",
+    "deck": "PPS",
+    "word": "各チームと連携する",
+    "reading": "かくチームとれんけいする",
+    "word_segments": [
+      {
+        "text": "各",
+        "reading": "かく"
+      },
+      {
+        "text": "チームと",
+        "reading": ""
+      },
+      {
+        "text": "連携",
+        "reading": "れんけい"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "kaku chiimu to renkei suru",
+    "meaning": "Phối hợp với các nhóm",
+    "han_viet": "Các liên huề",
+    "word_type": "cụm từ",
+    "jlpt": "",
+    "example": "各チームと連携してプロジェクトを進めます。",
+    "example_segments": [
+      {
+        "text": "各",
+        "reading": "かく"
+      },
+      {
+        "text": "チームと",
+        "reading": ""
+      },
+      {
+        "text": "連携",
+        "reading": "れんけい"
+      },
+      {
+        "text": "してプロジェクトを",
+        "reading": ""
+      },
+      {
+        "text": "進",
+        "reading": "すす"
+      },
+      {
+        "text": "めます。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "かくチームとれんけいしてプロジェクトをすすめます。",
+    "example_meaning": "Phối hợp với các nhóm để triển khai dự án.",
+    "pitch": [
+      1
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "5f38c6d3186a",
+    "deck": "PPS",
+    "word": "収益を最大化する",
+    "reading": "しゅうえきをさいだいかする",
+    "word_segments": [
+      {
+        "text": "収益",
+        "reading": "しゅうえき"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "最大化",
+        "reading": "さいだいか"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "shuueki wo saidaika suru",
+    "meaning": "Tối đa hóa thu nhập từ hoạt động kinh doanh/vận hành",
+    "han_viet": "Thu ích tối đại hóa",
+    "word_type": "cụm từ",
+    "jlpt": "",
+    "example": "AIを使って収益を最大化する仕組みを作ります。",
+    "example_segments": [
+      {
+        "text": "AIを",
+        "reading": ""
+      },
+      {
+        "text": "使",
+        "reading": "つか"
+      },
+      {
+        "text": "って",
+        "reading": ""
+      },
+      {
+        "text": "収益",
+        "reading": "しゅうえき"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "最大化",
+        "reading": "さいだいか"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      },
+      {
+        "text": "仕組",
+        "reading": "しく"
+      },
+      {
+        "text": "みを",
+        "reading": ""
+      },
+      {
+        "text": "作",
+        "reading": "つく"
+      },
+      {
+        "text": "ります。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "AIをつかってしゅうえきをさいだいかするしくみをつくります。",
+    "example_meaning": "Xây dựng cơ chế dùng AI để tối đa hóa thu nhập.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "6b3694ed94ae",
+    "deck": "PPS",
+    "word": "蓋を開けてみないと分からない",
+    "reading": "ふたをあけてみないとわからない",
+    "word_segments": [
+      {
+        "text": "蓋",
+        "reading": "ふた"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "開",
+        "reading": "あ"
+      },
+      {
+        "text": "けてみないと",
+        "reading": ""
+      },
+      {
+        "text": "分",
+        "reading": "わ"
+      },
+      {
+        "text": "からない",
+        "reading": ""
+      }
+    ],
+    "romaji": "futa wo akete minai to wakaranai",
+    "meaning": "Phải đợi thực tế diễn ra mới biết kết quả",
+    "han_viet": "Cái khai phân",
+    "word_type": "cụm từ",
+    "jlpt": "",
+    "example": "落札できるかどうかは蓋を開けてみないと分かりません。",
+    "example_segments": [
+      {
+        "text": "落札",
+        "reading": "らくさつ"
+      },
+      {
+        "text": "できるかどうかは",
+        "reading": ""
+      },
+      {
+        "text": "蓋",
+        "reading": "ふた"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "開",
+        "reading": "あ"
+      },
+      {
+        "text": "けてみないと",
+        "reading": ""
+      },
+      {
+        "text": "分",
+        "reading": "わ"
+      },
+      {
+        "text": "かりません。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "らくさつできるかどうかはふたをあけてみないとわかりません。",
+    "example_meaning": "Có trúng thầu hay không thì phải đợi kết quả mới biết.",
+    "pitch": [
+      7
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "7a3005f33a4a",
+    "deck": "PPS",
+    "word": "需要を満たす",
+    "reading": "じゅようをみたす",
+    "word_segments": [
+      {
+        "text": "需要",
+        "reading": "じゅよう"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "満",
+        "reading": "み"
+      },
+      {
+        "text": "たす",
+        "reading": ""
+      }
+    ],
+    "romaji": "juyou wo mitasu",
+    "meaning": "Đáp ứng nhu cầu",
+    "han_viet": "Nhu yếu mãn",
+    "word_type": "cụm từ",
+    "jlpt": "",
+    "example": "再生可能エネルギーだけで需要を満たすのは難しいです。",
+    "example_segments": [
+      {
+        "text": "再生可能",
+        "reading": "さいせいかのう"
+      },
+      {
+        "text": "エネルギーだけで",
+        "reading": ""
+      },
+      {
+        "text": "需要",
+        "reading": "じゅよう"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "満",
+        "reading": "み"
+      },
+      {
+        "text": "たすのは",
+        "reading": ""
+      },
+      {
+        "text": "難",
+        "reading": "むずか"
+      },
+      {
+        "text": "しいです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "さいせいかのうエネルギーだけでじゅようをみたすのはむずかしいです。",
+    "example_meaning": "Chỉ dùng năng lượng tái tạo thì khó đáp ứng nhu cầu.",
+    "pitch": [
+      6
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
+  },
+  {
+    "id": "3c153e666f9c",
+    "deck": "PPS",
+    "word": "問題を抱えている",
+    "reading": "もんだいをかかえている",
+    "word_segments": [
+      {
+        "text": "問題",
+        "reading": "もんだい"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "抱",
+        "reading": "かか"
+      },
+      {
+        "text": "えている",
+        "reading": ""
+      }
+    ],
+    "romaji": "mondai wo kakaete iru",
+    "meaning": "Đang gặp, đang phải giải quyết một vấn đề",
+    "han_viet": "Vấn đề bão",
+    "word_type": "cụm từ",
+    "jlpt": "",
+    "example": "多くの新電力が資金の問題を抱えています。",
+    "example_segments": [
+      {
+        "text": "多",
+        "reading": "おお"
+      },
+      {
+        "text": "くの",
+        "reading": ""
+      },
+      {
+        "text": "新電力",
+        "reading": "しんでんりょく"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "資金",
+        "reading": "しきん"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "問題",
+        "reading": "もんだい"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "抱",
+        "reading": "かか"
+      },
+      {
+        "text": "えています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "おおくのしんでんりょくがしきんのもんだいをかかえています。",
+    "example_meaning": "Nhiều nhà cung cấp điện mới đang gặp vấn đề về vốn.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796111360483
   }
 ]

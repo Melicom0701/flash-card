@@ -2,6 +2,7 @@
 
 Web app tĩnh (HTML + CSS + JS, không có backend) để học từ vựng tiếng Nhật. Có thể host miễn phí trên **Cloudflare Pages**.
 
+- Từ vựng chia theo **bộ** (ví dụ EMS). Chọn bộ ở đầu trang, mỗi bộ hiện số thẻ, số thẻ đến hạn và tỉ lệ đã thuộc.
 - Học từ cả 2 mặt (Nhật → Việt, Việt → Nhật, hoặc trộn). Mặt trước không có furigana, mặt sau có.
 - Phát âm bằng giọng tiếng Nhật của trình duyệt.
 - Mặt sau hiện **pitch accent** (đường cao/thấp theo mora, ký hiệu NHK) và **Hán Việt** tách theo từng kanji.
@@ -36,8 +37,8 @@ Sau đó mở http://localhost:8000.
 Xem chi tiết trong [GUIDE-THEM-TU-VUNG.md](GUIDE-THEM-TU-VUNG.md). Tóm tắt:
 
 ```bash
-python3 add_cards.py new_cards.json --dry-run   # kiểm tra
-python3 add_cards.py new_cards.json             # ghi vào static/cards.json
+python3 add_cards.py new_cards.json --deck EMS --dry-run   # kiểm tra
+python3 add_cards.py new_cards.json --deck EMS             # ghi vào bộ EMS trong static/cards.json
 python3 add_cards.py --remove 図面               # xoá thẻ
 ```
 
