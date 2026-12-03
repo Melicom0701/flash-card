@@ -13606,5 +13606,5161 @@
     ],
     "pitch_estimated": true,
     "created": 1796111360483
+  },
+  {
+    "id": "9296f9bbceca",
+    "deck": "PPS",
+    "word": "まあ",
+    "reading": "まあ",
+    "word_segments": [
+      {
+        "text": "まあ",
+        "reading": ""
+      }
+    ],
+    "romaji": "maa",
+    "meaning": "Thì, nói chung là… (từ đệm làm câu nói mềm đi, tránh khẳng định quá mạnh; người nói trong bài dùng gần như mỗi câu, thường rút gọn thành 「ま、」)",
+    "han_viet": "",
+    "word_type": "từ đệm (khẩu ngữ)",
+    "jlpt": "",
+    "example": "ま、いろんなニーズがありますので、ま、そういったニーズに合わせて提案しております。",
+    "example_segments": [
+      {
+        "text": "ま、いろんなニーズがありますので、ま、そういったニーズに",
+        "reading": ""
+      },
+      {
+        "text": "合",
+        "reading": "あ"
+      },
+      {
+        "text": "わせて",
+        "reading": ""
+      },
+      {
+        "text": "提案",
+        "reading": "ていあん"
+      },
+      {
+        "text": "しております。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ま、いろんなニーズがありますので、ま、そういったニーズにあわせてていあんしております。",
+    "example_meaning": "Thì cũng có nhiều nhu cầu khác nhau, nên chúng tôi đề xuất phù hợp với từng nhu cầu đó.",
+    "pitch": [
+      1
+    ],
+    "created": 1796198616668
+  },
+  {
+    "id": "2e6f1d0eb467",
+    "deck": "PPS",
+    "word": "こう",
+    "reading": "こう",
+    "word_segments": [
+      {
+        "text": "こう",
+        "reading": ""
+      }
+    ],
+    "romaji": "kou",
+    "meaning": "Kiểu như, cái kiểu… (từ đệm khi đang tìm cách diễn đạt, không mang nghĩa 'như thế này')",
+    "han_viet": "",
+    "word_type": "từ đệm (khẩu ngữ)",
+    "jlpt": "",
+    "example": "電力会社同士の競争がこう、始まるようになりました。",
+    "example_segments": [
+      {
+        "text": "電力会社",
+        "reading": "でんりょくがいしゃ"
+      },
+      {
+        "text": "同士",
+        "reading": "どうし"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "競争",
+        "reading": "きょうそう"
+      },
+      {
+        "text": "がこう、",
+        "reading": ""
+      },
+      {
+        "text": "始",
+        "reading": "はじ"
+      },
+      {
+        "text": "まるようになりました。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "でんりょくがいしゃどうしのきょうそうがこう、はじまるようになりました。",
+    "example_meaning": "Kiểu như là cạnh tranh giữa các công ty điện bắt đầu diễn ra.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796198616668
+  },
+  {
+    "id": "860b3e49850d",
+    "deck": "PPS",
+    "word": "なんか",
+    "reading": "なんか",
+    "word_segments": [
+      {
+        "text": "なんか",
+        "reading": ""
+      }
+    ],
+    "romaji": "nanka",
+    "meaning": "Kiểu như, hình như, gì đó (từ đệm, làm câu bớt chắc chắn)",
+    "han_viet": "",
+    "word_type": "từ đệm (khẩu ngữ)",
+    "jlpt": "",
+    "example": "会社を変えたら、なんか停電しやすくなるんじゃないかってよく聞かれます。",
+    "example_segments": [
+      {
+        "text": "会社",
+        "reading": "かいしゃ"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "変",
+        "reading": "か"
+      },
+      {
+        "text": "えたら、なんか",
+        "reading": ""
+      },
+      {
+        "text": "停電",
+        "reading": "ていでん"
+      },
+      {
+        "text": "しやすくなるんじゃないかってよく",
+        "reading": ""
+      },
+      {
+        "text": "聞",
+        "reading": "き"
+      },
+      {
+        "text": "かれます。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "かいしゃをかえたら、なんかていでんしやすくなるんじゃないかってよくきかれます。",
+    "example_meaning": "Hay bị hỏi kiểu như: đổi công ty thì có dễ bị mất điện hơn không.",
+    "pitch": [
+      1
+    ],
+    "pitch_estimated": true,
+    "created": 1796198616668
+  },
+  {
+    "id": "7e0b9d782524",
+    "deck": "PPS",
+    "word": "ですね",
+    "reading": "ですね",
+    "word_segments": [
+      {
+        "text": "ですね",
+        "reading": ""
+      }
+    ],
+    "romaji": "desu ne",
+    "meaning": "Chêm giữa câu để ngắt nhịp, nhấn vào cụm vừa nói (không phải đuôi câu hỏi). Rất hay gặp trong thuyết trình",
+    "han_viet": "",
+    "word_type": "từ đệm (khẩu ngữ)",
+    "jlpt": "",
+    "example": "2016年からですね、全面自由化が始まりました。",
+    "example_segments": [
+      {
+        "text": "2016",
+        "reading": ""
+      },
+      {
+        "text": "年",
+        "reading": "ねん"
+      },
+      {
+        "text": "からですね、",
+        "reading": ""
+      },
+      {
+        "text": "全面",
+        "reading": "ぜんめん"
+      },
+      {
+        "text": "自由化",
+        "reading": "じゆうか"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "始",
+        "reading": "はじ"
+      },
+      {
+        "text": "まりました。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "2016ねんからですね、ぜんめんじゆうかがはじまりました。",
+    "example_meaning": "Từ năm 2016 thì, việc tự do hóa hoàn toàn đã bắt đầu.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "a39eafd949c2",
+    "deck": "PPS",
+    "word": "なんでしょう",
+    "reading": "なんでしょう",
+    "word_segments": [
+      {
+        "text": "なんでしょう",
+        "reading": ""
+      }
+    ],
+    "romaji": "nan deshou",
+    "meaning": "Nói thế nào nhỉ… (nói khi đang suy nghĩ tìm từ)",
+    "han_viet": "",
+    "word_type": "từ đệm (khẩu ngữ)",
+    "jlpt": "",
+    "example": "法人と比べると、なんでしょう、対象が非常に多いんです。",
+    "example_segments": [
+      {
+        "text": "法人",
+        "reading": "ほうじん"
+      },
+      {
+        "text": "と",
+        "reading": ""
+      },
+      {
+        "text": "比",
+        "reading": "くら"
+      },
+      {
+        "text": "べると、なんでしょう、",
+        "reading": ""
+      },
+      {
+        "text": "対象",
+        "reading": "たいしょう"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "非常",
+        "reading": "ひじょう"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "多",
+        "reading": "おお"
+      },
+      {
+        "text": "いんです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ほうじんとくらべると、なんでしょう、たいしょうがひじょうにおおいんです。",
+    "example_meaning": "So với khách doanh nghiệp thì, nói sao nhỉ, số đối tượng nhiều hơn rất nhiều.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "9861d66daeb0",
+    "deck": "PPS",
+    "word": "というか",
+    "reading": "というか",
+    "word_segments": [
+      {
+        "text": "というか",
+        "reading": ""
+      }
+    ],
+    "romaji": "to iu ka",
+    "meaning": "Hay nói đúng hơn là, nói cách khác (sửa lại lời mình vừa nói)",
+    "han_viet": "",
+    "word_type": "từ nối (khẩu ngữ)",
+    "jlpt": "",
+    "example": "最終的な目標というか、ゴールは収益の最大化です。",
+    "example_segments": [
+      {
+        "text": "最終",
+        "reading": "さいしゅう"
+      },
+      {
+        "text": "的",
+        "reading": "てき"
+      },
+      {
+        "text": "な",
+        "reading": ""
+      },
+      {
+        "text": "目標",
+        "reading": "もくひょう"
+      },
+      {
+        "text": "というか、ゴールは",
+        "reading": ""
+      },
+      {
+        "text": "収益",
+        "reading": "しゅうえき"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "最大化",
+        "reading": "さいだいか"
+      },
+      {
+        "text": "です。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "さいしゅうてきなもくひょうというか、ゴールはしゅうえきのさいだいかです。",
+    "example_meaning": "Mục tiêu cuối cùng, hay nói đúng hơn là đích đến, là tối đa hóa lợi nhuận.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "2a90f5bab781",
+    "deck": "PPS",
+    "word": "要は",
+    "reading": "ようは",
+    "word_segments": [
+      {
+        "text": "要",
+        "reading": "よう"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      }
+    ],
+    "romaji": "you wa",
+    "meaning": "Tóm lại là, nói gọn là",
+    "han_viet": "Yếu",
+    "word_type": "phó từ",
+    "jlpt": "",
+    "example": "要は0円で買って10円で売るみたいなもんですね。",
+    "example_segments": [
+      {
+        "text": "要",
+        "reading": "よう"
+      },
+      {
+        "text": "は0",
+        "reading": ""
+      },
+      {
+        "text": "円",
+        "reading": "えん"
+      },
+      {
+        "text": "で",
+        "reading": ""
+      },
+      {
+        "text": "買",
+        "reading": "か"
+      },
+      {
+        "text": "って10",
+        "reading": ""
+      },
+      {
+        "text": "円",
+        "reading": "えん"
+      },
+      {
+        "text": "で",
+        "reading": ""
+      },
+      {
+        "text": "売",
+        "reading": "う"
+      },
+      {
+        "text": "るみたいなもんですね。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ようは0えんでかって10えんでうるみたいなもんですね。",
+    "example_meaning": "Tóm lại là giống như mua 0 yên rồi bán 10 yên vậy.",
+    "pitch": [
+      1
+    ],
+    "created": 1796198616668
+  },
+  {
+    "id": "ea4ad77f91b3",
+    "deck": "PPS",
+    "word": "ちなみに",
+    "reading": "ちなみに",
+    "word_segments": [
+      {
+        "text": "ちなみに",
+        "reading": ""
+      }
+    ],
+    "romaji": "chinami ni",
+    "meaning": "Nhân tiện, tiện đây xin nói thêm",
+    "han_viet": "",
+    "word_type": "từ nối",
+    "jlpt": "",
+    "example": "ちなみに、田中さんのご自宅も当社の電気ですか。",
+    "example_segments": [
+      {
+        "text": "ちなみに、",
+        "reading": ""
+      },
+      {
+        "text": "田中",
+        "reading": "たなか"
+      },
+      {
+        "text": "さんのご",
+        "reading": ""
+      },
+      {
+        "text": "自宅",
+        "reading": "じたく"
+      },
+      {
+        "text": "も",
+        "reading": ""
+      },
+      {
+        "text": "当社",
+        "reading": "とうしゃ"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "電気",
+        "reading": "でんき"
+      },
+      {
+        "text": "ですか。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ちなみに、たなかさんのごじたくもとうしゃのでんきですか。",
+    "example_meaning": "Nhân tiện, nhà anh Tanaka cũng dùng điện của công ty mình à?",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796198616668
+  },
+  {
+    "id": "13182e7fc58f",
+    "deck": "PPS",
+    "word": "逆に",
+    "reading": "ぎゃくに",
+    "word_segments": [
+      {
+        "text": "逆",
+        "reading": "ぎゃく"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      }
+    ],
+    "romaji": "gyaku ni",
+    "meaning": "Ngược lại; trái lại",
+    "han_viet": "Nghịch",
+    "word_type": "phó từ",
+    "jlpt": "",
+    "example": "消費が多すぎると水が減り、逆に入る水が多すぎると溢れてしまいます。",
+    "example_segments": [
+      {
+        "text": "消費",
+        "reading": "しょうひ"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "多",
+        "reading": "おお"
+      },
+      {
+        "text": "すぎると",
+        "reading": ""
+      },
+      {
+        "text": "水",
+        "reading": "みず"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "減",
+        "reading": "へ"
+      },
+      {
+        "text": "り、",
+        "reading": ""
+      },
+      {
+        "text": "逆",
+        "reading": "ぎゃく"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "入",
+        "reading": "はい"
+      },
+      {
+        "text": "る",
+        "reading": ""
+      },
+      {
+        "text": "水",
+        "reading": "みず"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "多",
+        "reading": "おお"
+      },
+      {
+        "text": "すぎると",
+        "reading": ""
+      },
+      {
+        "text": "溢",
+        "reading": "あふ"
+      },
+      {
+        "text": "れてしまいます。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "しょうひがおおすぎるとみずがへり、ぎゃくにはいるみずがおおすぎるとあふれてしまいます。",
+    "example_meaning": "Tiêu thụ quá nhiều thì nước cạn, ngược lại nước vào quá nhiều thì bị tràn.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796198616668
+  },
+  {
+    "id": "29da1ddd0f6d",
+    "deck": "PPS",
+    "word": "正直",
+    "reading": "しょうじき",
+    "word_segments": [
+      {
+        "text": "正直",
+        "reading": "しょうじき"
+      }
+    ],
+    "romaji": "shoujiki",
+    "meaning": "Thành thật mà nói, nói thật (dùng như phó từ đầu câu)",
+    "han_viet": "Chính trực",
+    "word_type": "phó từ / danh từ",
+    "jlpt": "",
+    "example": "どれぐらいの価格になるかは、正直なってみないと分かりません。",
+    "example_segments": [
+      {
+        "text": "どれぐらいの",
+        "reading": ""
+      },
+      {
+        "text": "価格",
+        "reading": "かかく"
+      },
+      {
+        "text": "になるかは、",
+        "reading": ""
+      },
+      {
+        "text": "正直",
+        "reading": "しょうじき"
+      },
+      {
+        "text": "なってみないと",
+        "reading": ""
+      },
+      {
+        "text": "分",
+        "reading": "わ"
+      },
+      {
+        "text": "かりません。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "どれぐらいのかかくになるかは、しょうじきなってみないとわかりません。",
+    "example_meaning": "Giá sẽ ra sao thì nói thật là phải đến lúc đó mới biết.",
+    "pitch": [
+      3,
+      4
+    ],
+    "created": 1796198616668
+  },
+  {
+    "id": "6b49cd5e7647",
+    "deck": "PPS",
+    "word": "おそらく",
+    "reading": "おそらく",
+    "word_segments": [
+      {
+        "text": "おそらく",
+        "reading": ""
+      }
+    ],
+    "romaji": "osoraku",
+    "meaning": "Có lẽ, e rằng (trang trọng hơn たぶん)",
+    "han_viet": "",
+    "word_type": "phó từ",
+    "jlpt": "",
+    "example": "おそらく2、3年もすれば、価格はかなり下がるでしょう。",
+    "example_segments": [
+      {
+        "text": "おそらく2、3",
+        "reading": ""
+      },
+      {
+        "text": "年",
+        "reading": "ねん"
+      },
+      {
+        "text": "もすれば、",
+        "reading": ""
+      },
+      {
+        "text": "価格",
+        "reading": "かかく"
+      },
+      {
+        "text": "はかなり",
+        "reading": ""
+      },
+      {
+        "text": "下",
+        "reading": "さ"
+      },
+      {
+        "text": "がるでしょう。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "おそらく2、3ねんもすれば、かかくはかなりさがるでしょう。",
+    "example_meaning": "Có lẽ khoảng 2, 3 năm nữa giá sẽ giảm khá nhiều.",
+    "pitch": [
+      2
+    ],
+    "pitch_estimated": true,
+    "created": 1796198616668
+  },
+  {
+    "id": "6245baafd9b7",
+    "deck": "PPS",
+    "word": "引き続き",
+    "reading": "ひきつづき",
+    "word_segments": [
+      {
+        "text": "引",
+        "reading": "ひ"
+      },
+      {
+        "text": "き",
+        "reading": ""
+      },
+      {
+        "text": "続",
+        "reading": "つづ"
+      },
+      {
+        "text": "き",
+        "reading": ""
+      }
+    ],
+    "romaji": "hikitsuzuki",
+    "meaning": "Tiếp tục, vẫn tiếp tục (như trước)",
+    "han_viet": "Dẫn tục",
+    "word_type": "phó từ / danh từ",
+    "jlpt": "",
+    "example": "引き続きよろしくお願いいたします。",
+    "example_segments": [
+      {
+        "text": "引",
+        "reading": "ひ"
+      },
+      {
+        "text": "き",
+        "reading": ""
+      },
+      {
+        "text": "続",
+        "reading": "つづ"
+      },
+      {
+        "text": "きよろしくお",
+        "reading": ""
+      },
+      {
+        "text": "願",
+        "reading": "ねが"
+      },
+      {
+        "text": "いいたします。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ひきつづきよろしくおねがいいたします。",
+    "example_meaning": "Rất mong tiếp tục nhận được sự giúp đỡ.",
+    "pitch": [
+      0
+    ],
+    "created": 1796198616668
+  },
+  {
+    "id": "1222c9704268",
+    "deck": "PPS",
+    "word": "一旦",
+    "reading": "いったん",
+    "word_segments": [
+      {
+        "text": "一旦",
+        "reading": "いったん"
+      }
+    ],
+    "romaji": "ittan",
+    "meaning": "Tạm thời, trước mắt; một khi đã",
+    "han_viet": "Nhất đán",
+    "word_type": "phó từ",
+    "jlpt": "",
+    "example": "ここから全く違う話になるので、一旦頭を切り替えてください。",
+    "example_segments": [
+      {
+        "text": "ここから",
+        "reading": ""
+      },
+      {
+        "text": "全",
+        "reading": "まった"
+      },
+      {
+        "text": "く",
+        "reading": ""
+      },
+      {
+        "text": "違",
+        "reading": "ちが"
+      },
+      {
+        "text": "う",
+        "reading": ""
+      },
+      {
+        "text": "話",
+        "reading": "はなし"
+      },
+      {
+        "text": "になるので、",
+        "reading": ""
+      },
+      {
+        "text": "一旦",
+        "reading": "いったん"
+      },
+      {
+        "text": "頭",
+        "reading": "あたま"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "切",
+        "reading": "き"
+      },
+      {
+        "text": "り",
+        "reading": ""
+      },
+      {
+        "text": "替",
+        "reading": "か"
+      },
+      {
+        "text": "えてください。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ここからまったくちがうはなしになるので、いったんあたまをきりかえてください。",
+    "example_meaning": "Từ đây là câu chuyện hoàn toàn khác, nên mọi người tạm thời chuyển đầu óc sang nhé.",
+    "pitch": [
+      0
+    ],
+    "created": 1796198616668
+  },
+  {
+    "id": "b0ca28900291",
+    "deck": "PPS",
+    "word": "まさに",
+    "reading": "まさに",
+    "word_segments": [
+      {
+        "text": "まさに",
+        "reading": ""
+      }
+    ],
+    "romaji": "masa ni",
+    "meaning": "Chính là, đúng là",
+    "han_viet": "",
+    "word_type": "phó từ",
+    "jlpt": "",
+    "example": "これがまさに今後の大事なポイントです。",
+    "example_segments": [
+      {
+        "text": "これがまさに",
+        "reading": ""
+      },
+      {
+        "text": "今後",
+        "reading": "こんご"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "大事",
+        "reading": "だいじ"
+      },
+      {
+        "text": "なポイントです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "これがまさにこんごのだいじなポイントです。",
+    "example_meaning": "Đây chính là điểm quan trọng sắp tới.",
+    "pitch": [
+      1
+    ],
+    "pitch_estimated": true,
+    "created": 1796198616668
+  },
+  {
+    "id": "2bb1b95f5f36",
+    "deck": "PPS",
+    "word": "しょっちゅう",
+    "reading": "しょっちゅう",
+    "word_segments": [
+      {
+        "text": "しょっちゅう",
+        "reading": ""
+      }
+    ],
+    "romaji": "shocchuu",
+    "meaning": "Suốt, thường xuyên (khẩu ngữ của 頻繁に)",
+    "han_viet": "",
+    "word_type": "phó từ (khẩu ngữ)",
+    "jlpt": "",
+    "example": "市場のルールがしょっちゅう変わります。",
+    "example_segments": [
+      {
+        "text": "市場",
+        "reading": "しじょう"
+      },
+      {
+        "text": "のルールがしょっちゅう",
+        "reading": ""
+      },
+      {
+        "text": "変",
+        "reading": "か"
+      },
+      {
+        "text": "わります。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "しじょうのルールがしょっちゅうかわります。",
+    "example_meaning": "Quy tắc thị trường thay đổi suốt.",
+    "pitch": [
+      1
+    ],
+    "created": 1796198616668
+  },
+  {
+    "id": "3124f2907b23",
+    "deck": "PPS",
+    "word": "一気に",
+    "reading": "いっきに",
+    "word_segments": [
+      {
+        "text": "一気",
+        "reading": "いっき"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      }
+    ],
+    "romaji": "ikki ni",
+    "meaning": "Một mạch, một lèo; (tăng/giảm) vọt lên trong thời gian ngắn",
+    "han_viet": "Nhất khí",
+    "word_type": "phó từ",
+    "jlpt": "",
+    "example": "ここ数年で一気に販売量を拡大しました。",
+    "example_segments": [
+      {
+        "text": "ここ",
+        "reading": ""
+      },
+      {
+        "text": "数年",
+        "reading": "すうねん"
+      },
+      {
+        "text": "で",
+        "reading": ""
+      },
+      {
+        "text": "一気",
+        "reading": "いっき"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "販売量",
+        "reading": "はんばいりょう"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "拡大",
+        "reading": "かくだい"
+      },
+      {
+        "text": "しました。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ここすうねんでいっきにはんばいりょうをかくだいしました。",
+    "example_meaning": "Mấy năm gần đây đã mở rộng lượng bán một cách nhanh chóng.",
+    "pitch": [
+      1
+    ],
+    "created": 1796198616668
+  },
+  {
+    "id": "ee276ded08d6",
+    "deck": "PPS",
+    "word": "割と",
+    "reading": "わりと",
+    "word_segments": [
+      {
+        "text": "割",
+        "reading": "わり"
+      },
+      {
+        "text": "と",
+        "reading": ""
+      }
+    ],
+    "romaji": "wari to",
+    "meaning": "Khá là, tương đối (hơn mức mình nghĩ)",
+    "han_viet": "Cát",
+    "word_type": "phó từ (khẩu ngữ)",
+    "jlpt": "",
+    "example": "実はいろんなプランを割と作っています。",
+    "example_segments": [
+      {
+        "text": "実",
+        "reading": "じつ"
+      },
+      {
+        "text": "はいろんなプランを",
+        "reading": ""
+      },
+      {
+        "text": "割",
+        "reading": "わり"
+      },
+      {
+        "text": "と",
+        "reading": ""
+      },
+      {
+        "text": "作",
+        "reading": "つく"
+      },
+      {
+        "text": "っています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "じつはいろんなプランをわりとつくっています。",
+    "example_meaning": "Thực ra chúng tôi làm khá nhiều gói giá khác nhau.",
+    "pitch": [
+      0
+    ],
+    "created": 1796198616668
+  },
+  {
+    "id": "db99e742101d",
+    "deck": "PPS",
+    "word": "是非",
+    "reading": "ぜひ",
+    "word_segments": [
+      {
+        "text": "是非",
+        "reading": "ぜひ"
+      }
+    ],
+    "romaji": "zehi",
+    "meaning": "Nhất định, rất mong (đi với 〜たい / 〜てください)",
+    "han_viet": "Thị phi",
+    "word_type": "phó từ",
+    "jlpt": "",
+    "example": "是非ITチームと一緒に取り組みたいです。",
+    "example_segments": [
+      {
+        "text": "是非",
+        "reading": "ぜひ"
+      },
+      {
+        "text": "ITチームと",
+        "reading": ""
+      },
+      {
+        "text": "一緒",
+        "reading": "いっしょ"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "取",
+        "reading": "と"
+      },
+      {
+        "text": "り",
+        "reading": ""
+      },
+      {
+        "text": "組",
+        "reading": "く"
+      },
+      {
+        "text": "みたいです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ぜひITチームといっしょにとりくみたいです。",
+    "example_meaning": "Rất mong được cùng đội IT thực hiện.",
+    "pitch": [
+      1
+    ],
+    "created": 1796198616668
+  },
+  {
+    "id": "778caacdb3ff",
+    "deck": "PPS",
+    "word": "続々",
+    "reading": "ぞくぞく",
+    "word_segments": [
+      {
+        "text": "続々",
+        "reading": "ぞくぞく"
+      }
+    ],
+    "romaji": "zokuzoku",
+    "meaning": "Lần lượt, liên tiếp, cái này nối cái kia",
+    "han_viet": "Tục tục",
+    "word_type": "phó từ",
+    "jlpt": "",
+    "example": "100件ぐらい案件が控えているので、続々建てていきます。",
+    "example_segments": [
+      {
+        "text": "100",
+        "reading": ""
+      },
+      {
+        "text": "件",
+        "reading": "けん"
+      },
+      {
+        "text": "ぐらい",
+        "reading": ""
+      },
+      {
+        "text": "案件",
+        "reading": "あんけん"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "控",
+        "reading": "ひか"
+      },
+      {
+        "text": "えているので、",
+        "reading": ""
+      },
+      {
+        "text": "続々",
+        "reading": "ぞくぞく"
+      },
+      {
+        "text": "建",
+        "reading": "た"
+      },
+      {
+        "text": "てていきます。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "100けんぐらいあんけんがひかえているので、ぞくぞくたてていきます。",
+    "example_meaning": "Có khoảng 100 dự án đang chờ nên sẽ lần lượt xây dựng.",
+    "pitch": [
+      0,
+      1
+    ],
+    "created": 1796198616668
+  },
+  {
+    "id": "2b9e4776e25f",
+    "deck": "PPS",
+    "word": "足元",
+    "reading": "あしもと",
+    "word_segments": [
+      {
+        "text": "足元",
+        "reading": "あしもと"
+      }
+    ],
+    "romaji": "ashimoto",
+    "meaning": "Hiện tại, thời điểm gần đây (cách nói trong kinh doanh, nghĩa gốc là 'dưới chân')",
+    "han_viet": "Túc nguyên",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "足元の情報では、来月から新しいルールになります。",
+    "example_segments": [
+      {
+        "text": "足元",
+        "reading": "あしもと"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "情報",
+        "reading": "じょうほう"
+      },
+      {
+        "text": "では、",
+        "reading": ""
+      },
+      {
+        "text": "来月",
+        "reading": "らいげつ"
+      },
+      {
+        "text": "から",
+        "reading": ""
+      },
+      {
+        "text": "新",
+        "reading": "あたら"
+      },
+      {
+        "text": "しいルールになります。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "あしもとのじょうほうでは、らいげつからあたらしいルールになります。",
+    "example_meaning": "Theo thông tin hiện tại thì từ tháng sau sẽ áp dụng quy tắc mới.",
+    "pitch": [
+      3
+    ],
+    "created": 1796198616668
+  },
+  {
+    "id": "8be976086cc4",
+    "deck": "PPS",
+    "word": "っつって",
+    "reading": "っつって",
+    "word_segments": [
+      {
+        "text": "っつって",
+        "reading": ""
+      }
+    ],
+    "romaji": "ttsutte",
+    "meaning": "Nói là…, bảo rằng… (dạng nói rất suồng sã của 「と言って」)",
+    "han_viet": "",
+    "word_type": "khẩu ngữ (rút gọn)",
+    "jlpt": "",
+    "example": "ルールがおかしいっつって、国に意見を出したりしています。",
+    "example_segments": [
+      {
+        "text": "ルールがおかしいっつって、",
+        "reading": ""
+      },
+      {
+        "text": "国",
+        "reading": "くに"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "意見",
+        "reading": "いけん"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "出",
+        "reading": "だ"
+      },
+      {
+        "text": "したりしています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ルールがおかしいっつって、くににいけんをだしたりしています。",
+    "example_meaning": "Bảo là quy tắc vô lý, rồi gửi ý kiến lên nhà nước.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "ab43d7a7e60e",
+    "deck": "PPS",
+    "word": "そっから",
+    "reading": "そっから",
+    "word_segments": [
+      {
+        "text": "そっから",
+        "reading": ""
+      }
+    ],
+    "romaji": "sokkara",
+    "meaning": "Từ đó (khẩu ngữ của そこから)",
+    "han_viet": "",
+    "word_type": "khẩu ngữ (rút gọn)",
+    "jlpt": "",
+    "example": "コストを除いた残りが利益で、そっから色々な費用を払います。",
+    "example_segments": [
+      {
+        "text": "コストを",
+        "reading": ""
+      },
+      {
+        "text": "除",
+        "reading": "のぞ"
+      },
+      {
+        "text": "いた",
+        "reading": ""
+      },
+      {
+        "text": "残",
+        "reading": "のこ"
+      },
+      {
+        "text": "りが",
+        "reading": ""
+      },
+      {
+        "text": "利益",
+        "reading": "りえき"
+      },
+      {
+        "text": "で、そっから",
+        "reading": ""
+      },
+      {
+        "text": "色々",
+        "reading": "いろいろ"
+      },
+      {
+        "text": "な",
+        "reading": ""
+      },
+      {
+        "text": "費用",
+        "reading": "ひよう"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "払",
+        "reading": "はら"
+      },
+      {
+        "text": "います。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "コストをのぞいたのこりがりえきで、そっからいろいろなひようをはらいます。",
+    "example_meaning": "Phần còn lại sau khi trừ chi phí là lợi nhuận, rồi từ đó trả các khoản chi khác.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "57275ac8e30f",
+    "deck": "PPS",
+    "word": "どっか",
+    "reading": "どっか",
+    "word_segments": [
+      {
+        "text": "どっか",
+        "reading": ""
+      }
+    ],
+    "romaji": "dokka",
+    "meaning": "Đâu đó (khẩu ngữ của どこか)",
+    "han_viet": "",
+    "word_type": "khẩu ngữ (rút gọn)",
+    "jlpt": "",
+    "example": "電気を売るには、どっかから電気を買ってこないといけません。",
+    "example_segments": [
+      {
+        "text": "電気",
+        "reading": "でんき"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "売",
+        "reading": "う"
+      },
+      {
+        "text": "るには、どっかから",
+        "reading": ""
+      },
+      {
+        "text": "電気",
+        "reading": "でんき"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "買",
+        "reading": "か"
+      },
+      {
+        "text": "ってこないといけません。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "でんきをうるには、どっかからでんきをかってこないといけません。",
+    "example_meaning": "Muốn bán điện thì phải mua điện từ đâu đó về.",
+    "pitch": [
+      1
+    ],
+    "pitch_estimated": true,
+    "created": 1796198616668
+  },
+  {
+    "id": "00c0d5b607aa",
+    "deck": "PPS",
+    "word": "溜めとく",
+    "reading": "ためとく",
+    "word_segments": [
+      {
+        "text": "溜",
+        "reading": "た"
+      },
+      {
+        "text": "めとく",
+        "reading": ""
+      }
+    ],
+    "romaji": "tametoku",
+    "meaning": "Tích sẵn, để dành (〜とく = 〜ておく: làm trước để chuẩn bị)",
+    "han_viet": "Lựu",
+    "word_type": "khẩu ngữ (rút gọn)",
+    "jlpt": "",
+    "example": "発電した後の水を下の池に溜めといて、ポンプで組み上げます。",
+    "example_segments": [
+      {
+        "text": "発電",
+        "reading": "はつでん"
+      },
+      {
+        "text": "した",
+        "reading": ""
+      },
+      {
+        "text": "後",
+        "reading": "あと"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "水",
+        "reading": "みず"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "下",
+        "reading": "した"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "池",
+        "reading": "いけ"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "溜",
+        "reading": "た"
+      },
+      {
+        "text": "めといて、ポンプで",
+        "reading": ""
+      },
+      {
+        "text": "組",
+        "reading": "く"
+      },
+      {
+        "text": "み",
+        "reading": ""
+      },
+      {
+        "text": "上",
+        "reading": "あ"
+      },
+      {
+        "text": "げます。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "はつでんしたあとのみずをしたのいけにためといて、ポンプでくみあげます。",
+    "example_meaning": "Nước sau khi phát điện được tích sẵn ở hồ dưới, rồi bơm ngược lên.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "54aa8a0a1bc6",
+    "deck": "PPS",
+    "word": "ちゃう",
+    "reading": "ちゃう",
+    "word_segments": [
+      {
+        "text": "ちゃう",
+        "reading": ""
+      }
+    ],
+    "romaji": "chau",
+    "meaning": "Lỡ…, mất rồi (khẩu ngữ của 〜てしまう; 〜じゃう sau động từ đuôi ぬ/ぶ/む/ぐ)",
+    "han_viet": "",
+    "word_type": "khẩu ngữ (rút gọn)",
+    "jlpt": "",
+    "example": "価格が上がりすぎちゃうと、最後は電気代が上がっちゃいます。",
+    "example_segments": [
+      {
+        "text": "価格",
+        "reading": "かかく"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "上",
+        "reading": "あ"
+      },
+      {
+        "text": "がりすぎちゃうと、",
+        "reading": ""
+      },
+      {
+        "text": "最後",
+        "reading": "さいご"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      },
+      {
+        "text": "電気代",
+        "reading": "でんきだい"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "上",
+        "reading": "あ"
+      },
+      {
+        "text": "がっちゃいます。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "かかくがあがりすぎちゃうと、さいごはでんきだいがあがっちゃいます。",
+    "example_meaning": "Giá mà tăng quá mức thì cuối cùng tiền điện cũng tăng theo.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "cd3cad6dacc4",
+    "deck": "PPS",
+    "word": "なきゃいけない",
+    "reading": "なきゃいけない",
+    "word_segments": [
+      {
+        "text": "なきゃいけない",
+        "reading": ""
+      }
+    ],
+    "romaji": "nakya ikenai",
+    "meaning": "Phải… (khẩu ngữ của 〜なければいけない)",
+    "han_viet": "",
+    "word_type": "khẩu ngữ (rút gọn)",
+    "jlpt": "",
+    "example": "ルールに対してしっかり対応しなきゃいけません。",
+    "example_segments": [
+      {
+        "text": "ルールに",
+        "reading": ""
+      },
+      {
+        "text": "対",
+        "reading": "たい"
+      },
+      {
+        "text": "してしっかり",
+        "reading": ""
+      },
+      {
+        "text": "対応",
+        "reading": "たいおう"
+      },
+      {
+        "text": "しなきゃいけません。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ルールにたいしてしっかりたいおうしなきゃいけません。",
+    "example_meaning": "Phải ứng phó đúng với các quy tắc.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "7ab2153e7447",
+    "deck": "PPS",
+    "word": "じゃん",
+    "reading": "じゃん",
+    "word_segments": [
+      {
+        "text": "じゃん",
+        "reading": ""
+      }
+    ],
+    "romaji": "jan",
+    "meaning": "…còn gì, …đúng không (khẩu ngữ, tìm sự đồng tình; lịch sự hơn: じゃないですか)",
+    "han_viet": "",
+    "word_type": "khẩu ngữ (đuôi câu)",
+    "jlpt": "",
+    "example": "10円で入札しても、5円だったら取れないじゃないですか。",
+    "example_segments": [
+      {
+        "text": "10",
+        "reading": ""
+      },
+      {
+        "text": "円",
+        "reading": "えん"
+      },
+      {
+        "text": "で",
+        "reading": ""
+      },
+      {
+        "text": "入札",
+        "reading": "にゅうさつ"
+      },
+      {
+        "text": "しても、5",
+        "reading": ""
+      },
+      {
+        "text": "円",
+        "reading": "えん"
+      },
+      {
+        "text": "だったら",
+        "reading": ""
+      },
+      {
+        "text": "取",
+        "reading": "と"
+      },
+      {
+        "text": "れないじゃないですか。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "10えんでにゅうさつしても、5えんだったらとれないじゃないですか。",
+    "example_meaning": "Đặt giá 10 yên mà người khác đặt 5 yên thì đâu có thắng được, đúng không?",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "245d26d36209",
+    "deck": "PPS",
+    "word": "みたいなもん",
+    "reading": "みたいなもん",
+    "word_segments": [
+      {
+        "text": "みたいなもん",
+        "reading": ""
+      }
+    ],
+    "romaji": "mitai na mon",
+    "meaning": "Kiểu như là…, cũng giống như… (khẩu ngữ của みたいなもの)",
+    "han_viet": "",
+    "word_type": "khẩu ngữ",
+    "jlpt": "",
+    "example": "揚水発電所は水を使う巨大な蓄電池みたいなもんです。",
+    "example_segments": [
+      {
+        "text": "揚水",
+        "reading": "ようすい"
+      },
+      {
+        "text": "発電所",
+        "reading": "はつでんしょ"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      },
+      {
+        "text": "水",
+        "reading": "みず"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "使",
+        "reading": "つか"
+      },
+      {
+        "text": "う",
+        "reading": ""
+      },
+      {
+        "text": "巨大",
+        "reading": "きょだい"
+      },
+      {
+        "text": "な",
+        "reading": ""
+      },
+      {
+        "text": "蓄電池",
+        "reading": "ちくでんち"
+      },
+      {
+        "text": "みたいなもんです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ようすいはつでんしょはみずをつかうきょだいなちくでんちみたいなもんです。",
+    "example_meaning": "Nhà máy thủy điện tích năng giống như một cục pin khổng lồ dùng nước vậy.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "bfd1de688e68",
+    "deck": "PPS",
+    "word": "というところです",
+    "reading": "というところです",
+    "word_segments": [
+      {
+        "text": "というところです",
+        "reading": ""
+      }
+    ],
+    "romaji": "to iu tokoro desu",
+    "meaning": "Là như vậy đấy / tình hình là thế (kết câu mềm, tránh khẳng định cứng; cũng nói 〜というところになります)",
+    "han_viet": "",
+    "word_type": "mẫu câu",
+    "jlpt": "",
+    "example": "今、新しいプランを開発しようとしているというところです。",
+    "example_segments": [
+      {
+        "text": "今",
+        "reading": "いま"
+      },
+      {
+        "text": "、",
+        "reading": ""
+      },
+      {
+        "text": "新",
+        "reading": "あたら"
+      },
+      {
+        "text": "しいプランを",
+        "reading": ""
+      },
+      {
+        "text": "開発",
+        "reading": "かいはつ"
+      },
+      {
+        "text": "しようとしているというところです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "いま、あたらしいプランをかいはつしようとしているというところです。",
+    "example_meaning": "Hiện tại thì tình hình là chúng tôi đang cố gắng phát triển gói giá mới.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "5fb130d90c76",
+    "deck": "PPS",
+    "word": "ということになります",
+    "reading": "ということになります",
+    "word_segments": [
+      {
+        "text": "ということになります",
+        "reading": ""
+      }
+    ],
+    "romaji": "to iu koto ni narimasu",
+    "meaning": "Nghĩa là…, kết quả là… (tổng kết, rút ra kết luận một cách lịch sự)",
+    "han_viet": "",
+    "word_type": "mẫu câu",
+    "jlpt": "",
+    "example": "電力の品質はどの会社と契約しても変わらないということになります。",
+    "example_segments": [
+      {
+        "text": "電力",
+        "reading": "でんりょく"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "品質",
+        "reading": "ひんしつ"
+      },
+      {
+        "text": "はどの",
+        "reading": ""
+      },
+      {
+        "text": "会社",
+        "reading": "かいしゃ"
+      },
+      {
+        "text": "と",
+        "reading": ""
+      },
+      {
+        "text": "契約",
+        "reading": "けいやく"
+      },
+      {
+        "text": "しても",
+        "reading": ""
+      },
+      {
+        "text": "変",
+        "reading": "か"
+      },
+      {
+        "text": "わらないということになります。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "でんりょくのひんしつはどのかいしゃとけいやくしてもかわらないということになります。",
+    "example_meaning": "Nghĩa là chất lượng điện không thay đổi dù ký hợp đồng với công ty nào.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "13c06c0c97f0",
+    "deck": "PPS",
+    "word": "わけです",
+    "reading": "わけです",
+    "word_segments": [
+      {
+        "text": "わけです",
+        "reading": ""
+      }
+    ],
+    "romaji": "wake desu",
+    "meaning": "Thế nên là…, chuyện là… (giải thích lý do / kết quả hiển nhiên; hay đi với 〜わけですけども)",
+    "han_viet": "",
+    "word_type": "mẫu câu",
+    "jlpt": "",
+    "example": "大手としか契約できない時代が長く続いたわけですけども、",
+    "example_segments": [
+      {
+        "text": "大手",
+        "reading": "おおて"
+      },
+      {
+        "text": "としか",
+        "reading": ""
+      },
+      {
+        "text": "契約",
+        "reading": "けいやく"
+      },
+      {
+        "text": "できない",
+        "reading": ""
+      },
+      {
+        "text": "時代",
+        "reading": "じだい"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "長",
+        "reading": "なが"
+      },
+      {
+        "text": "く",
+        "reading": ""
+      },
+      {
+        "text": "続",
+        "reading": "つづ"
+      },
+      {
+        "text": "いたわけですけども、",
+        "reading": ""
+      }
+    ],
+    "example_reading": "おおてとしかけいやくできないじだいがながくつづいたわけですけども、",
+    "example_meaning": "Thời kỳ chỉ được ký với các công ty lớn đã kéo dài rất lâu, thế nhưng…",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "4c7804ec6fda",
+    "deck": "PPS",
+    "word": "わけではない",
+    "reading": "わけではない",
+    "word_segments": [
+      {
+        "text": "わけではない",
+        "reading": ""
+      }
+    ],
+    "romaji": "wake de wa nai",
+    "meaning": "Không hẳn là, không có nghĩa là (phủ định một phần; khẩu ngữ: わけじゃなくて)",
+    "han_viet": "",
+    "word_type": "mẫu câu",
+    "jlpt": "",
+    "example": "送電線は我々が所有しているわけではありません。",
+    "example_segments": [
+      {
+        "text": "送電線",
+        "reading": "そうでんせん"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      },
+      {
+        "text": "我々",
+        "reading": "われわれ"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "所有",
+        "reading": "しょゆう"
+      },
+      {
+        "text": "しているわけではありません。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "そうでんせんはわれわれがしょゆうしているわけではありません。",
+    "example_meaning": "Đường dây truyền tải không phải là thứ chúng tôi sở hữu.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "f3e17ebbe3dd",
+    "deck": "PPS",
+    "word": "からといって",
+    "reading": "からといって",
+    "word_segments": [
+      {
+        "text": "からといって",
+        "reading": ""
+      }
+    ],
+    "romaji": "kara to itte",
+    "meaning": "Không phải vì… mà (thường đi kèm phủ định ở vế sau)",
+    "han_viet": "",
+    "word_type": "mẫu câu",
+    "jlpt": "",
+    "example": "電力会社が変わったからといって、停電しやすくなることはありません。",
+    "example_segments": [
+      {
+        "text": "電力会社",
+        "reading": "でんりょくがいしゃ"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "変",
+        "reading": "か"
+      },
+      {
+        "text": "わったからといって、",
+        "reading": ""
+      },
+      {
+        "text": "停電",
+        "reading": "ていでん"
+      },
+      {
+        "text": "しやすくなることはありません。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "でんりょくがいしゃがかわったからといって、ていでんしやすくなることはありません。",
+    "example_meaning": "Không phải vì đổi công ty điện mà dễ bị mất điện hơn.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "638d31d1182a",
+    "deck": "PPS",
+    "word": "そうは言っても",
+    "reading": "そうはいっても",
+    "word_segments": [
+      {
+        "text": "そうは",
+        "reading": ""
+      },
+      {
+        "text": "言",
+        "reading": "い"
+      },
+      {
+        "text": "っても",
+        "reading": ""
+      }
+    ],
+    "romaji": "sou wa itte mo",
+    "meaning": "Dù nói vậy nhưng, tuy thế",
+    "han_viet": "Ngôn",
+    "word_type": "từ nối",
+    "jlpt": "",
+    "example": "上位の新電力ですが、そうは言っても大手に比べるとまだまだです。",
+    "example_segments": [
+      {
+        "text": "上位",
+        "reading": "じょうい"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "新電力",
+        "reading": "しんでんりょく"
+      },
+      {
+        "text": "ですが、そうは",
+        "reading": ""
+      },
+      {
+        "text": "言",
+        "reading": "い"
+      },
+      {
+        "text": "っても",
+        "reading": ""
+      },
+      {
+        "text": "大手",
+        "reading": "おおて"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "比",
+        "reading": "くら"
+      },
+      {
+        "text": "べるとまだまだです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "じょういのしんでんりょくですが、そうはいってもおおてにくらべるとまだまだです。",
+    "example_meaning": "Là nhà cung cấp mới thuộc nhóm đầu, nhưng dù vậy so với các công ty lớn thì vẫn còn kém xa.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "e45ddef08276",
+    "deck": "PPS",
+    "word": "以上は",
+    "reading": "いじょうは",
+    "word_segments": [
+      {
+        "text": "以上",
+        "reading": "いじょう"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      }
+    ],
+    "romaji": "ijou wa",
+    "meaning": "Một khi đã… thì (đương nhiên)",
+    "han_viet": "Dĩ thượng",
+    "word_type": "mẫu câu",
+    "jlpt": "",
+    "example": "市場として開設されている以上は、参加する対象になります。",
+    "example_segments": [
+      {
+        "text": "市場",
+        "reading": "しじょう"
+      },
+      {
+        "text": "として",
+        "reading": ""
+      },
+      {
+        "text": "開設",
+        "reading": "かいせつ"
+      },
+      {
+        "text": "されている",
+        "reading": ""
+      },
+      {
+        "text": "以上",
+        "reading": "いじょう"
+      },
+      {
+        "text": "は、",
+        "reading": ""
+      },
+      {
+        "text": "参加",
+        "reading": "さんか"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      },
+      {
+        "text": "対象",
+        "reading": "たいしょう"
+      },
+      {
+        "text": "になります。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "しじょうとしてかいせつされているいじょうは、さんかするたいしょうになります。",
+    "example_meaning": "Một khi đã được mở thành thị trường thì đó là đối tượng để tham gia.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "3c0946dce6a7",
+    "deck": "PPS",
+    "word": "からには",
+    "reading": "からには",
+    "word_segments": [
+      {
+        "text": "からには",
+        "reading": ""
+      }
+    ],
+    "romaji": "kara ni wa",
+    "meaning": "Đã… thì phải (nêu điều tất yếu, trách nhiệm đi kèm)",
+    "han_viet": "",
+    "word_type": "mẫu câu",
+    "jlpt": "",
+    "example": "電気を売るからには、どこかから電気を買わないといけません。",
+    "example_segments": [
+      {
+        "text": "電気",
+        "reading": "でんき"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "売",
+        "reading": "う"
+      },
+      {
+        "text": "るからには、どこかから",
+        "reading": ""
+      },
+      {
+        "text": "電気",
+        "reading": "でんき"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "買",
+        "reading": "か"
+      },
+      {
+        "text": "わないといけません。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "でんきをうるからには、どこかからでんきをかわないといけません。",
+    "example_meaning": "Đã bán điện thì phải mua điện từ đâu đó.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "c7b6ccf1aa83",
+    "deck": "PPS",
+    "word": "上で",
+    "reading": "うえで",
+    "word_segments": [
+      {
+        "text": "上",
+        "reading": "うえ"
+      },
+      {
+        "text": "で",
+        "reading": ""
+      }
+    ],
+    "romaji": "ue de",
+    "meaning": "Sau khi (làm xong) thì…, trên cơ sở…",
+    "han_viet": "Thượng",
+    "word_type": "mẫu câu",
+    "jlpt": "",
+    "example": "ルールをしっかり理解した上で運用することが大事です。",
+    "example_segments": [
+      {
+        "text": "ルールをしっかり",
+        "reading": ""
+      },
+      {
+        "text": "理解",
+        "reading": "りかい"
+      },
+      {
+        "text": "した",
+        "reading": ""
+      },
+      {
+        "text": "上",
+        "reading": "うえ"
+      },
+      {
+        "text": "で",
+        "reading": ""
+      },
+      {
+        "text": "運用",
+        "reading": "うんよう"
+      },
+      {
+        "text": "することが",
+        "reading": ""
+      },
+      {
+        "text": "大事",
+        "reading": "だいじ"
+      },
+      {
+        "text": "です。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ルールをしっかりりかいしたうえでうんようすることがだいじです。",
+    "example_meaning": "Quan trọng là vận hành sau khi đã hiểu rõ quy tắc.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "e61eb4b87b36",
+    "deck": "PPS",
+    "word": "がち",
+    "reading": "がち",
+    "word_segments": [
+      {
+        "text": "がち",
+        "reading": ""
+      }
+    ],
+    "romaji": "gachi",
+    "meaning": "Hay bị…, có xu hướng… (thường là điều không mong muốn)",
+    "han_viet": "",
+    "word_type": "hậu tố",
+    "jlpt": "",
+    "example": "日中の価格は安くなりがちです。",
+    "example_segments": [
+      {
+        "text": "日中",
+        "reading": "にっちゅう"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "価格",
+        "reading": "かかく"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      },
+      {
+        "text": "安",
+        "reading": "やす"
+      },
+      {
+        "text": "くなりがちです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "にっちゅうのかかくはやすくなりがちです。",
+    "example_meaning": "Giá ban ngày có xu hướng rẻ.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "69a8a9e789e9",
+    "deck": "PPS",
+    "word": "ごとに",
+    "reading": "ごとに",
+    "word_segments": [
+      {
+        "text": "ごとに",
+        "reading": ""
+      }
+    ],
+    "romaji": "goto ni",
+    "meaning": "Mỗi, theo từng (đơn vị)",
+    "han_viet": "",
+    "word_type": "mẫu câu",
+    "jlpt": "",
+    "example": "電気は30分ごとに商品が分かれています。",
+    "example_segments": [
+      {
+        "text": "電気",
+        "reading": "でんき"
+      },
+      {
+        "text": "は30",
+        "reading": ""
+      },
+      {
+        "text": "分",
+        "reading": "ぷん"
+      },
+      {
+        "text": "ごとに",
+        "reading": ""
+      },
+      {
+        "text": "商品",
+        "reading": "しょうひん"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "分",
+        "reading": "わ"
+      },
+      {
+        "text": "かれています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "でんきは30ぷんごとにしょうひんがわかれています。",
+    "example_meaning": "Điện được chia thành sản phẩm theo từng 30 phút.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "e02e0c541057",
+    "deck": "PPS",
+    "word": "に応じて",
+    "reading": "におうじて",
+    "word_segments": [
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "応",
+        "reading": "おう"
+      },
+      {
+        "text": "じて",
+        "reading": ""
+      }
+    ],
+    "romaji": "ni oujite",
+    "meaning": "Tùy theo, đáp ứng theo",
+    "han_viet": "Ứng",
+    "word_type": "mẫu câu",
+    "jlpt": "",
+    "example": "周波数の動きに応じて発電量を増やしたり減らしたりします。",
+    "example_segments": [
+      {
+        "text": "周波数",
+        "reading": "しゅうはすう"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "動",
+        "reading": "うご"
+      },
+      {
+        "text": "きに",
+        "reading": ""
+      },
+      {
+        "text": "応",
+        "reading": "おう"
+      },
+      {
+        "text": "じて",
+        "reading": ""
+      },
+      {
+        "text": "発電量",
+        "reading": "はつでんりょう"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "増",
+        "reading": "ふ"
+      },
+      {
+        "text": "やしたり",
+        "reading": ""
+      },
+      {
+        "text": "減",
+        "reading": "へ"
+      },
+      {
+        "text": "らしたりします。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "しゅうはすうのうごきにおうじてはつでんりょうをふやしたりへらしたりします。",
+    "example_meaning": "Tăng giảm lượng phát điện tùy theo biến động tần số.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "d190e3622b7e",
+    "deck": "PPS",
+    "word": "にわたって",
+    "reading": "にわたって",
+    "word_segments": [
+      {
+        "text": "にわたって",
+        "reading": ""
+      }
+    ],
+    "romaji": "ni watatte",
+    "meaning": "Suốt, trải dài (khoảng thời gian / phạm vi)",
+    "han_viet": "",
+    "word_type": "mẫu câu",
+    "jlpt": "",
+    "example": "45年にわたって運用してきました。",
+    "example_segments": [
+      {
+        "text": "45",
+        "reading": ""
+      },
+      {
+        "text": "年",
+        "reading": "ねん"
+      },
+      {
+        "text": "にわたって",
+        "reading": ""
+      },
+      {
+        "text": "運用",
+        "reading": "うんよう"
+      },
+      {
+        "text": "してきました。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "45ねんにわたってうんようしてきました。",
+    "example_meaning": "Đã vận hành suốt 45 năm.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "bbf85c5a11bb",
+    "deck": "PPS",
+    "word": "を通じて",
+    "reading": "をつうじて",
+    "word_segments": [
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "通",
+        "reading": "つう"
+      },
+      {
+        "text": "じて",
+        "reading": ""
+      }
+    ],
+    "romaji": "wo tsuujite",
+    "meaning": "Thông qua; suốt (cả năm…)",
+    "han_viet": "Thông",
+    "word_type": "mẫu câu",
+    "jlpt": "",
+    "example": "年間を通じて価格を完全に固定するプランもあります。",
+    "example_segments": [
+      {
+        "text": "年間",
+        "reading": "ねんかん"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "通",
+        "reading": "つう"
+      },
+      {
+        "text": "じて",
+        "reading": ""
+      },
+      {
+        "text": "価格",
+        "reading": "かかく"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "完全",
+        "reading": "かんぜん"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "固定",
+        "reading": "こてい"
+      },
+      {
+        "text": "するプランもあります。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ねんかんをつうじてかかくをかんぜんにこていするプランもあります。",
+    "example_meaning": "Cũng có gói cố định hoàn toàn giá suốt cả năm.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "66bbe680f9ff",
+    "deck": "PPS",
+    "word": "を問わず",
+    "reading": "をとわず",
+    "word_segments": [
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "問",
+        "reading": "と"
+      },
+      {
+        "text": "わず",
+        "reading": ""
+      }
+    ],
+    "romaji": "wo towazu",
+    "meaning": "Không phân biệt, bất kể",
+    "han_viet": "Vấn",
+    "word_type": "mẫu câu",
+    "jlpt": "",
+    "example": "法人、個人を問わず電力を販売しています。",
+    "example_segments": [
+      {
+        "text": "法人",
+        "reading": "ほうじん"
+      },
+      {
+        "text": "、",
+        "reading": ""
+      },
+      {
+        "text": "個人",
+        "reading": "こじん"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "問",
+        "reading": "と"
+      },
+      {
+        "text": "わず",
+        "reading": ""
+      },
+      {
+        "text": "電力",
+        "reading": "でんりょく"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "販売",
+        "reading": "はんばい"
+      },
+      {
+        "text": "しています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ほうじん、こじんをとわずでんりょくをはんばいしています。",
+    "example_meaning": "Chúng tôi bán điện không phân biệt doanh nghiệp hay cá nhân.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "74e9a8daa9ae",
+    "deck": "PPS",
+    "word": "をはじめとする",
+    "reading": "をはじめとする",
+    "word_segments": [
+      {
+        "text": "をはじめとする",
+        "reading": ""
+      }
+    ],
+    "romaji": "wo hajime to suru",
+    "meaning": "Mà tiêu biểu là, đứng đầu là…",
+    "han_viet": "",
+    "word_type": "mẫu câu",
+    "jlpt": "",
+    "example": "太陽光発電をはじめとする再生可能エネルギーが一気に増えました。",
+    "example_segments": [
+      {
+        "text": "太陽光",
+        "reading": "たいようこう"
+      },
+      {
+        "text": "発電",
+        "reading": "はつでん"
+      },
+      {
+        "text": "をはじめとする",
+        "reading": ""
+      },
+      {
+        "text": "再生",
+        "reading": "さいせい"
+      },
+      {
+        "text": "可能",
+        "reading": "かのう"
+      },
+      {
+        "text": "エネルギーが",
+        "reading": ""
+      },
+      {
+        "text": "一気",
+        "reading": "いっき"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "増",
+        "reading": "ふ"
+      },
+      {
+        "text": "えました。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "たいようこうはつでんをはじめとするさいせいかのうエネルギーがいっきにふえました。",
+    "example_meaning": "Năng lượng tái tạo, tiêu biểu là điện mặt trời, đã tăng vọt.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "3a005aa231ec",
+    "deck": "PPS",
+    "word": "ているところです",
+    "reading": "ているところです",
+    "word_segments": [
+      {
+        "text": "ているところです",
+        "reading": ""
+      }
+    ],
+    "romaji": "te iru tokoro desu",
+    "meaning": "Đang trong quá trình (làm dở, chưa xong)",
+    "han_viet": "",
+    "word_type": "mẫu câu",
+    "jlpt": "",
+    "example": "蓄電池を活用したプランを今考えているところです。",
+    "example_segments": [
+      {
+        "text": "蓄電池",
+        "reading": "ちくでんち"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "活用",
+        "reading": "かつよう"
+      },
+      {
+        "text": "したプランを",
+        "reading": ""
+      },
+      {
+        "text": "今",
+        "reading": "いま"
+      },
+      {
+        "text": "考",
+        "reading": "かんが"
+      },
+      {
+        "text": "えているところです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ちくでんちをかつようしたプランをいまかんがえているところです。",
+    "example_meaning": "Chúng tôi đang trong quá trình suy nghĩ gói giá tận dụng pin lưu trữ.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "4c4039a67f54",
+    "deck": "PPS",
+    "word": "ようとしている",
+    "reading": "ようとしている",
+    "word_segments": [
+      {
+        "text": "ようとしている",
+        "reading": ""
+      }
+    ],
+    "romaji": "you to shite iru",
+    "meaning": "Đang định, đang cố gắng làm…",
+    "han_viet": "",
+    "word_type": "mẫu câu",
+    "jlpt": "",
+    "example": "いろんな事業者が今すごい勢いで参入しようとしています。",
+    "example_segments": [
+      {
+        "text": "いろんな",
+        "reading": ""
+      },
+      {
+        "text": "事業者",
+        "reading": "じぎょうしゃ"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "今",
+        "reading": "いま"
+      },
+      {
+        "text": "すごい",
+        "reading": ""
+      },
+      {
+        "text": "勢",
+        "reading": "いきお"
+      },
+      {
+        "text": "いで",
+        "reading": ""
+      },
+      {
+        "text": "参入",
+        "reading": "さんにゅう"
+      },
+      {
+        "text": "しようとしています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "いろんなじぎょうしゃがいますごいいきおいでさんにゅうしようとしています。",
+    "example_meaning": "Nhiều doanh nghiệp đang ồ ạt tìm cách gia nhập.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "1d8a0098e08c",
+    "deck": "PPS",
+    "word": "ないことはない",
+    "reading": "ないことはない",
+    "word_segments": [
+      {
+        "text": "ないことはない",
+        "reading": ""
+      }
+    ],
+    "romaji": "nai koto wa nai",
+    "meaning": "Không phải là không… (có thể, nhưng không dễ / không hoàn toàn)",
+    "han_viet": "",
+    "word_type": "mẫu câu",
+    "jlpt": "",
+    "example": "乗っかれないことはないですけど、条件はかなり厳しいです。",
+    "example_segments": [
+      {
+        "text": "乗",
+        "reading": "の"
+      },
+      {
+        "text": "っかれないことはないですけど、",
+        "reading": ""
+      },
+      {
+        "text": "条件",
+        "reading": "じょうけん"
+      },
+      {
+        "text": "はかなり",
+        "reading": ""
+      },
+      {
+        "text": "厳",
+        "reading": "きび"
+      },
+      {
+        "text": "しいです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "のっかれないことはないですけど、じょうけんはかなりきびしいです。",
+    "example_meaning": "Không phải là không tham gia được, nhưng điều kiện khá khắt khe.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "f0007cc14215",
+    "deck": "PPS",
+    "word": "かなと思います",
+    "reading": "かなとおもいます",
+    "word_segments": [
+      {
+        "text": "かなと",
+        "reading": ""
+      },
+      {
+        "text": "思",
+        "reading": "おも"
+      },
+      {
+        "text": "います",
+        "reading": ""
+      }
+    ],
+    "romaji": "ka na to omoimasu",
+    "meaning": "Tôi nghĩ là có lẽ… (nêu ý kiến một cách khiêm tốn, không áp đặt)",
+    "han_viet": "Tư",
+    "word_type": "mẫu câu",
+    "jlpt": "",
+    "example": "これが会社の屋台骨を支えている一つかなと思います。",
+    "example_segments": [
+      {
+        "text": "これが",
+        "reading": ""
+      },
+      {
+        "text": "会社",
+        "reading": "かいしゃ"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "屋台骨",
+        "reading": "やたいぼね"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "支",
+        "reading": "ささ"
+      },
+      {
+        "text": "えている",
+        "reading": ""
+      },
+      {
+        "text": "一",
+        "reading": "ひと"
+      },
+      {
+        "text": "つかなと",
+        "reading": ""
+      },
+      {
+        "text": "思",
+        "reading": "おも"
+      },
+      {
+        "text": "います。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "これがかいしゃのやたいぼねをささえているひとつかなとおもいます。",
+    "example_meaning": "Tôi nghĩ có lẽ đây là một trong những thứ đang chống đỡ công ty.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "645239bd32ec",
+    "deck": "PPS",
+    "word": "できたらいいな",
+    "reading": "できたらいいな",
+    "word_segments": [
+      {
+        "text": "できたらいいな",
+        "reading": ""
+      }
+    ],
+    "romaji": "dekitara ii na",
+    "meaning": "Giá mà làm được thì hay biết mấy / mong là làm được",
+    "han_viet": "",
+    "word_type": "mẫu câu",
+    "jlpt": "",
+    "example": "蓄電池を活用したプランもできたらいいなと考えています。",
+    "example_segments": [
+      {
+        "text": "蓄電池",
+        "reading": "ちくでんち"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "活用",
+        "reading": "かつよう"
+      },
+      {
+        "text": "したプランもできたらいいなと",
+        "reading": ""
+      },
+      {
+        "text": "考",
+        "reading": "かんが"
+      },
+      {
+        "text": "えています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ちくでんちをかつようしたプランもできたらいいなとかんがえています。",
+    "example_meaning": "Chúng tôi mong là cũng làm được gói giá tận dụng pin lưu trữ.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "968bc316cf7d",
+    "deck": "PPS",
+    "word": "んじゃないか",
+    "reading": "んじゃないか",
+    "word_segments": [
+      {
+        "text": "んじゃないか",
+        "reading": ""
+      }
+    ],
+    "romaji": "n ja nai ka",
+    "meaning": "Chẳng phải là… sao, liệu có phải… không (phỏng đoán, lo ngại)",
+    "han_viet": "",
+    "word_type": "mẫu câu",
+    "jlpt": "",
+    "example": "電気の質が悪くなるんじゃないかとよく聞かれます。",
+    "example_segments": [
+      {
+        "text": "電気",
+        "reading": "でんき"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "質",
+        "reading": "しつ"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "悪",
+        "reading": "わる"
+      },
+      {
+        "text": "くなるんじゃないかとよく",
+        "reading": ""
+      },
+      {
+        "text": "聞",
+        "reading": "き"
+      },
+      {
+        "text": "かれます。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "でんきのしつがわるくなるんじゃないかとよくきかれます。",
+    "example_meaning": "Hay bị hỏi liệu chất lượng điện có kém đi không.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "bfce6980d76c",
+    "deck": "PPS",
+    "word": "ありえない",
+    "reading": "ありえない",
+    "word_segments": [
+      {
+        "text": "ありえない",
+        "reading": ""
+      }
+    ],
+    "romaji": "arienai",
+    "meaning": "Không thể có, không thể xảy ra (khẩu ngữ: ありえない! = vô lý quá!)",
+    "han_viet": "",
+    "word_type": "cụm từ",
+    "jlpt": "",
+    "example": "停電しやすくなることは物理的にありえません。",
+    "example_segments": [
+      {
+        "text": "停電",
+        "reading": "ていでん"
+      },
+      {
+        "text": "しやすくなることは",
+        "reading": ""
+      },
+      {
+        "text": "物理",
+        "reading": "ぶつり"
+      },
+      {
+        "text": "的",
+        "reading": "てき"
+      },
+      {
+        "text": "にありえません。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ていでんしやすくなることはぶつりてきにありえません。",
+    "example_meaning": "Việc dễ mất điện hơn là điều không thể xảy ra về mặt vật lý.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "a71fa98b632f",
+    "deck": "PPS",
+    "word": "まだまだこれから",
+    "reading": "まだまだこれから",
+    "word_segments": [
+      {
+        "text": "まだまだこれから",
+        "reading": ""
+      }
+    ],
+    "romaji": "madamada korekara",
+    "meaning": "Vẫn còn ở giai đoạn đầu, còn phải phát triển nhiều",
+    "han_viet": "",
+    "word_type": "cụm từ",
+    "jlpt": "",
+    "example": "規模としてはまだまだこれからの成長途中の事業です。",
+    "example_segments": [
+      {
+        "text": "規模",
+        "reading": "きぼ"
+      },
+      {
+        "text": "としてはまだまだこれからの",
+        "reading": ""
+      },
+      {
+        "text": "成長",
+        "reading": "せいちょう"
+      },
+      {
+        "text": "途中",
+        "reading": "とちゅう"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "事業",
+        "reading": "じぎょう"
+      },
+      {
+        "text": "です。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "きぼとしてはまだまだこれからのせいちょうとちゅうのじぎょうです。",
+    "example_meaning": "Về quy mô thì đây vẫn là mảng kinh doanh đang trên đà phát triển.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "e777b42cc839",
+    "deck": "PPS",
+    "word": "十名弱",
+    "reading": "じゅうめいじゃく",
+    "word_segments": [
+      {
+        "text": "十名弱",
+        "reading": "じゅうめいじゃく"
+      }
+    ],
+    "romaji": "juumei jaku",
+    "meaning": "Gần 10 người, chưa tới 10 người (〜弱 sau con số = ít hơn một chút; ngược lại 〜強 = hơn một chút)",
+    "han_viet": "Thập danh nhược",
+    "word_type": "danh từ (số lượng)",
+    "jlpt": "",
+    "example": "受給管理は十名弱で運用しています。",
+    "example_segments": [
+      {
+        "text": "受給",
+        "reading": "じゅきゅう"
+      },
+      {
+        "text": "管理",
+        "reading": "かんり"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      },
+      {
+        "text": "十名弱",
+        "reading": "じゅうめいじゃく"
+      },
+      {
+        "text": "で",
+        "reading": ""
+      },
+      {
+        "text": "運用",
+        "reading": "うんよう"
+      },
+      {
+        "text": "しています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "じゅきゅうかんりはじゅうめいじゃくでうんようしています。",
+    "example_meaning": "Mảng quản lý cung cầu vận hành với chưa tới 10 người.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "6da4a6fd2117",
+    "deck": "PPS",
+    "word": "三割強",
+    "reading": "さんわりきょう",
+    "word_segments": [
+      {
+        "text": "三割強",
+        "reading": "さんわりきょう"
+      }
+    ],
+    "romaji": "sanwari kyou",
+    "meaning": "Hơn 30% một chút (〜強 sau con số = nhiều hơn một chút; 割 = 10%)",
+    "han_viet": "Tam cát cường",
+    "word_type": "danh từ (số lượng)",
+    "jlpt": "",
+    "example": "日本の電気の三割強がこの市場で取引されています。",
+    "example_segments": [
+      {
+        "text": "日本",
+        "reading": "にほん"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "電気",
+        "reading": "でんき"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "三割強",
+        "reading": "さんわりきょう"
+      },
+      {
+        "text": "がこの",
+        "reading": ""
+      },
+      {
+        "text": "市場",
+        "reading": "しじょう"
+      },
+      {
+        "text": "で",
+        "reading": ""
+      },
+      {
+        "text": "取引",
+        "reading": "とりひき"
+      },
+      {
+        "text": "されています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "にほんのでんきのさんわりきょうがこのしじょうでとりひきされています。",
+    "example_meaning": "Hơn 30% điện của Nhật được giao dịch trên thị trường này.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "dde3f00efc7b",
+    "deck": "PPS",
+    "word": "させていただく",
+    "reading": "させていただく",
+    "word_segments": [
+      {
+        "text": "させていただく",
+        "reading": ""
+      }
+    ],
+    "romaji": "sasete itadaku",
+    "meaning": "Xin phép được làm… (khiêm nhường, dùng rất nhiều trong công việc)",
+    "han_viet": "",
+    "word_type": "kính ngữ",
+    "jlpt": "",
+    "example": "では、質疑応答に移らせていただきます。",
+    "example_segments": [
+      {
+        "text": "では、",
+        "reading": ""
+      },
+      {
+        "text": "質疑",
+        "reading": "しつぎ"
+      },
+      {
+        "text": "応答",
+        "reading": "おうとう"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "移",
+        "reading": "うつ"
+      },
+      {
+        "text": "らせていただきます。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "では、しつぎおうとうにうつらせていただきます。",
+    "example_meaning": "Vậy xin phép chuyển sang phần hỏi đáp.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "cfc06cbecf3e",
+    "deck": "PPS",
+    "word": "ていただければと思います",
+    "reading": "ていただければとおもいます",
+    "word_segments": [
+      {
+        "text": "ていただければと",
+        "reading": ""
+      },
+      {
+        "text": "思",
+        "reading": "おも"
+      },
+      {
+        "text": "います",
+        "reading": ""
+      }
+    ],
+    "romaji": "te itadakereba to omoimasu",
+    "meaning": "Nếu được anh/chị … thì tốt quá (nhờ vả rất lịch sự, gián tiếp)",
+    "han_viet": "Tư",
+    "word_type": "kính ngữ",
+    "jlpt": "",
+    "example": "他のチームに依頼したいことがあれば、お聞かせいただければと思います。",
+    "example_segments": [
+      {
+        "text": "他",
+        "reading": "ほか"
+      },
+      {
+        "text": "のチームに",
+        "reading": ""
+      },
+      {
+        "text": "依頼",
+        "reading": "いらい"
+      },
+      {
+        "text": "したいことがあれば、お",
+        "reading": ""
+      },
+      {
+        "text": "聞",
+        "reading": "き"
+      },
+      {
+        "text": "かせいただければと",
+        "reading": ""
+      },
+      {
+        "text": "思",
+        "reading": "おも"
+      },
+      {
+        "text": "います。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ほかのチームにいらいしたいことがあれば、おきかせいただければとおもいます。",
+    "example_meaning": "Nếu có điều gì muốn nhờ các đội khác, rất mong anh chia sẻ.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "7a5a35ec4aaf",
+    "deck": "PPS",
+    "word": "いらっしゃいますでしょうか",
+    "reading": "いらっしゃいますでしょうか",
+    "word_segments": [
+      {
+        "text": "いらっしゃいますでしょうか",
+        "reading": ""
+      }
+    ],
+    "romaji": "irasshaimasu deshou ka",
+    "meaning": "Có ai… không ạ? (hỏi cực kỳ lịch sự, hay dùng khi chủ trì cuộc họp)",
+    "han_viet": "",
+    "word_type": "kính ngữ",
+    "jlpt": "",
+    "example": "ご質問のある方はいらっしゃいますでしょうか。",
+    "example_segments": [
+      {
+        "text": "ご",
+        "reading": ""
+      },
+      {
+        "text": "質問",
+        "reading": "しつもん"
+      },
+      {
+        "text": "のある",
+        "reading": ""
+      },
+      {
+        "text": "方",
+        "reading": "かた"
+      },
+      {
+        "text": "はいらっしゃいますでしょうか。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ごしつもんのあるかたはいらっしゃいますでしょうか。",
+    "example_meaning": "Có ai có câu hỏi không ạ?",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "856114b81385",
+    "deck": "PPS",
+    "word": "何なりと",
+    "reading": "なんなりと",
+    "word_segments": [
+      {
+        "text": "何",
+        "reading": "なん"
+      },
+      {
+        "text": "なりと",
+        "reading": ""
+      }
+    ],
+    "romaji": "nan nari to",
+    "meaning": "Bất cứ điều gì (cứ thoải mái; 「ご質問があれば何なりと」)",
+    "han_viet": "Hà",
+    "word_type": "cụm từ (lịch sự)",
+    "jlpt": "",
+    "example": "ご質問があれば何なりとどうぞ。",
+    "example_segments": [
+      {
+        "text": "ご",
+        "reading": ""
+      },
+      {
+        "text": "質問",
+        "reading": "しつもん"
+      },
+      {
+        "text": "があれば",
+        "reading": ""
+      },
+      {
+        "text": "何",
+        "reading": "なん"
+      },
+      {
+        "text": "なりとどうぞ。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ごしつもんがあればなんなりとどうぞ。",
+    "example_meaning": "Nếu có câu hỏi gì xin cứ thoải mái hỏi.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "66ca55dc3b98",
+    "deck": "PPS",
+    "word": "申し上げた通り",
+    "reading": "もうしあげたとおり",
+    "word_segments": [
+      {
+        "text": "申",
+        "reading": "もう"
+      },
+      {
+        "text": "し",
+        "reading": ""
+      },
+      {
+        "text": "上",
+        "reading": "あ"
+      },
+      {
+        "text": "げた",
+        "reading": ""
+      },
+      {
+        "text": "通",
+        "reading": "とお"
+      },
+      {
+        "text": "り",
+        "reading": ""
+      }
+    ],
+    "romaji": "moushiageta toori",
+    "meaning": "Như tôi đã trình bày (khiêm nhường của 言った通り)",
+    "han_viet": "Thân thượng thông",
+    "word_type": "kính ngữ",
+    "jlpt": "",
+    "example": "先ほど申し上げた通り、いろんなチームが関わっています。",
+    "example_segments": [
+      {
+        "text": "先",
+        "reading": "さき"
+      },
+      {
+        "text": "ほど",
+        "reading": ""
+      },
+      {
+        "text": "申",
+        "reading": "もう"
+      },
+      {
+        "text": "し",
+        "reading": ""
+      },
+      {
+        "text": "上",
+        "reading": "あ"
+      },
+      {
+        "text": "げた",
+        "reading": ""
+      },
+      {
+        "text": "通",
+        "reading": "とお"
+      },
+      {
+        "text": "り、いろんなチームが",
+        "reading": ""
+      },
+      {
+        "text": "関",
+        "reading": "かか"
+      },
+      {
+        "text": "わっています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "さきほどもうしあげたとおり、いろんなチームがかかわっています。",
+    "example_meaning": "Như tôi đã trình bày lúc nãy, có rất nhiều đội cùng tham gia.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "6ecb5d4c4ac3",
+    "deck": "PPS",
+    "word": "何かと言いますと",
+    "reading": "なにかといいますと",
+    "word_segments": [
+      {
+        "text": "何",
+        "reading": "なに"
+      },
+      {
+        "text": "かと",
+        "reading": ""
+      },
+      {
+        "text": "言",
+        "reading": "い"
+      },
+      {
+        "text": "いますと",
+        "reading": ""
+      }
+    ],
+    "romaji": "nani ka to iimasu to",
+    "meaning": "Đó là gì thì… (mở phần giải thích, thu hút sự chú ý)",
+    "han_viet": "Hà ngôn",
+    "word_type": "mẫu câu",
+    "jlpt": "",
+    "example": "市場連動型プランとは何かと言いますと、市場価格をそのまま使うプランです。",
+    "example_segments": [
+      {
+        "text": "市場",
+        "reading": "しじょう"
+      },
+      {
+        "text": "連動型",
+        "reading": "れんどうがた"
+      },
+      {
+        "text": "プランとは",
+        "reading": ""
+      },
+      {
+        "text": "何",
+        "reading": "なに"
+      },
+      {
+        "text": "かと",
+        "reading": ""
+      },
+      {
+        "text": "言",
+        "reading": "い"
+      },
+      {
+        "text": "いますと、",
+        "reading": ""
+      },
+      {
+        "text": "市場",
+        "reading": "しじょう"
+      },
+      {
+        "text": "価格",
+        "reading": "かかく"
+      },
+      {
+        "text": "をそのまま",
+        "reading": ""
+      },
+      {
+        "text": "使",
+        "reading": "つか"
+      },
+      {
+        "text": "うプランです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "しじょうれんどうがたプランとはなにかといいますと、しじょうかかくをそのままつかうプランです。",
+    "example_meaning": "Gói giá liên động thị trường là gì thì, đó là gói dùng nguyên giá thị trường.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "a535b77c5cde",
+    "deck": "PPS",
+    "word": "一例を挙げますと",
+    "reading": "いちれいをあげますと",
+    "word_segments": [
+      {
+        "text": "一例",
+        "reading": "いちれい"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "挙",
+        "reading": "あ"
+      },
+      {
+        "text": "げますと",
+        "reading": ""
+      }
+    ],
+    "romaji": "ichirei wo agemasu to",
+    "meaning": "Xin nêu một ví dụ (cách nói trang trọng của 例えば)",
+    "han_viet": "Nhất lệ cử",
+    "word_type": "mẫu câu",
+    "jlpt": "",
+    "example": "一例を挙げますと、地方公共団体の公共施設などです。",
+    "example_segments": [
+      {
+        "text": "一例",
+        "reading": "いちれい"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "挙",
+        "reading": "あ"
+      },
+      {
+        "text": "げますと、",
+        "reading": ""
+      },
+      {
+        "text": "地方",
+        "reading": "ちほう"
+      },
+      {
+        "text": "公共",
+        "reading": "こうきょう"
+      },
+      {
+        "text": "団体",
+        "reading": "だんたい"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "公共",
+        "reading": "こうきょう"
+      },
+      {
+        "text": "施設",
+        "reading": "しせつ"
+      },
+      {
+        "text": "などです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "いちれいをあげますと、ちほうこうきょうだんたいのこうきょうしせつなどです。",
+    "example_meaning": "Xin nêu một ví dụ, đó là các cơ sở công cộng của chính quyền địa phương.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "b907cab424eb",
+    "deck": "PPS",
+    "word": "よく聞かれる",
+    "reading": "よくきかれる",
+    "word_segments": [
+      {
+        "text": "よく",
+        "reading": ""
+      },
+      {
+        "text": "聞",
+        "reading": "き"
+      },
+      {
+        "text": "かれる",
+        "reading": ""
+      }
+    ],
+    "romaji": "yoku kikareru",
+    "meaning": "Hay bị hỏi, thường được hỏi (よく聞かれる質問 = câu hỏi thường gặp)",
+    "han_viet": "Văn",
+    "word_type": "cụm từ",
+    "jlpt": "",
+    "example": "よく聞かれる質問が、停電しやすくならないかということです。",
+    "example_segments": [
+      {
+        "text": "よく",
+        "reading": ""
+      },
+      {
+        "text": "聞",
+        "reading": "き"
+      },
+      {
+        "text": "かれる",
+        "reading": ""
+      },
+      {
+        "text": "質問",
+        "reading": "しつもん"
+      },
+      {
+        "text": "が、",
+        "reading": ""
+      },
+      {
+        "text": "停電",
+        "reading": "ていでん"
+      },
+      {
+        "text": "しやすくならないかということです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "よくきかれるしつもんが、ていでんしやすくならないかということです。",
+    "example_meaning": "Câu hỏi hay gặp là liệu có dễ mất điện hơn không.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "0ece5f2b7513",
+    "deck": "PPS",
+    "word": "お力をお借りする",
+    "reading": "おちからをおかりする",
+    "word_segments": [
+      {
+        "text": "お",
+        "reading": ""
+      },
+      {
+        "text": "力",
+        "reading": "ちから"
+      },
+      {
+        "text": "をお",
+        "reading": ""
+      },
+      {
+        "text": "借",
+        "reading": "か"
+      },
+      {
+        "text": "りする",
+        "reading": ""
+      }
+    ],
+    "romaji": "ochikara wo okari suru",
+    "meaning": "Nhờ sức giúp đỡ của ai đó (cách nhờ vả khiêm tốn)",
+    "han_viet": "Lực tá",
+    "word_type": "kính ngữ",
+    "jlpt": "",
+    "example": "ITチームのお力を最大限お借りしたいです。",
+    "example_segments": [
+      {
+        "text": "ITチームのお",
+        "reading": ""
+      },
+      {
+        "text": "力",
+        "reading": "ちから"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "最大限",
+        "reading": "さいだいげん"
+      },
+      {
+        "text": "お",
+        "reading": ""
+      },
+      {
+        "text": "借",
+        "reading": "か"
+      },
+      {
+        "text": "りしたいです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ITチームのおちからをさいだいげんおかりしたいです。",
+    "example_meaning": "Rất mong nhận được sự hỗ trợ tối đa từ đội IT.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "68180d9805e8",
+    "deck": "PPS",
+    "word": "頭が痛い",
+    "reading": "あたまがいたい",
+    "word_segments": [
+      {
+        "text": "頭",
+        "reading": "あたま"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "痛",
+        "reading": "いた"
+      },
+      {
+        "text": "い",
+        "reading": ""
+      }
+    ],
+    "romaji": "atama ga itai",
+    "meaning": "Đau đầu (vì vấn đề khó giải quyết); 頭が痛い問題 = vấn đề nan giải",
+    "han_viet": "Đầu thống",
+    "word_type": "thành ngữ",
+    "jlpt": "",
+    "example": "料金の踏み倒しは個人向けで一番頭が痛い問題です。",
+    "example_segments": [
+      {
+        "text": "料金",
+        "reading": "りょうきん"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "踏",
+        "reading": "ふ"
+      },
+      {
+        "text": "み",
+        "reading": ""
+      },
+      {
+        "text": "倒",
+        "reading": "たお"
+      },
+      {
+        "text": "しは",
+        "reading": ""
+      },
+      {
+        "text": "個人",
+        "reading": "こじん"
+      },
+      {
+        "text": "向",
+        "reading": "む"
+      },
+      {
+        "text": "けで",
+        "reading": ""
+      },
+      {
+        "text": "一番",
+        "reading": "いちばん"
+      },
+      {
+        "text": "頭",
+        "reading": "あたま"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "痛",
+        "reading": "いた"
+      },
+      {
+        "text": "い",
+        "reading": ""
+      },
+      {
+        "text": "問題",
+        "reading": "もんだい"
+      },
+      {
+        "text": "です。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "りょうきんのふみたおしはこじんむけでいちばんあたまがいたいもんだいです。",
+    "example_meaning": "Việc bị quỵt tiền điện là vấn đề đau đầu nhất ở mảng khách cá nhân.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "f82d14245b4b",
+    "deck": "PPS",
+    "word": "ただ同然",
+    "reading": "ただどうぜん",
+    "word_segments": [
+      {
+        "text": "ただ",
+        "reading": ""
+      },
+      {
+        "text": "同然",
+        "reading": "どうぜん"
+      }
+    ],
+    "romaji": "tada douzen",
+    "meaning": "Gần như miễn phí, rẻ như cho",
+    "han_viet": "Đồng nhiên",
+    "word_type": "cụm từ",
+    "jlpt": "",
+    "example": "晴れた日の日中は、電気がほぼただ同然になります。",
+    "example_segments": [
+      {
+        "text": "晴",
+        "reading": "は"
+      },
+      {
+        "text": "れた",
+        "reading": ""
+      },
+      {
+        "text": "日",
+        "reading": "ひ"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "日中",
+        "reading": "にっちゅう"
+      },
+      {
+        "text": "は、",
+        "reading": ""
+      },
+      {
+        "text": "電気",
+        "reading": "でんき"
+      },
+      {
+        "text": "がほぼただ",
+        "reading": ""
+      },
+      {
+        "text": "同然",
+        "reading": "どうぜん"
+      },
+      {
+        "text": "になります。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "はれたひのにっちゅうは、でんきがほぼただどうぜんになります。",
+    "example_meaning": "Ban ngày hôm trời nắng, điện gần như rẻ như cho.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "04a3d1722330",
+    "deck": "PPS",
+    "word": "薄利",
+    "reading": "はくり",
+    "word_segments": [
+      {
+        "text": "薄利",
+        "reading": "はくり"
+      }
+    ],
+    "romaji": "hakuri",
+    "meaning": "Lãi mỏng (薄い利益); 薄利多売 = lãi ít bán nhiều",
+    "han_viet": "Bạc lợi",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "電力小売は薄利の事業なので、たくさん売らないといけません。",
+    "example_segments": [
+      {
+        "text": "電力",
+        "reading": "でんりょく"
+      },
+      {
+        "text": "小売",
+        "reading": "こうり"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      },
+      {
+        "text": "薄利",
+        "reading": "はくり"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "事業",
+        "reading": "じぎょう"
+      },
+      {
+        "text": "なので、たくさん",
+        "reading": ""
+      },
+      {
+        "text": "売",
+        "reading": "う"
+      },
+      {
+        "text": "らないといけません。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "でんりょくこうりははくりのじぎょうなので、たくさんうらないといけません。",
+    "example_meaning": "Bán lẻ điện là mảng lãi mỏng nên phải bán thật nhiều.",
+    "pitch": [
+      1
+    ],
+    "created": 1796198616668
+  },
+  {
+    "id": "a5b716f11516",
+    "deck": "PPS",
+    "word": "利益が削られる",
+    "reading": "りえきがけずられる",
+    "word_segments": [
+      {
+        "text": "利益",
+        "reading": "りえき"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "削",
+        "reading": "けず"
+      },
+      {
+        "text": "られる",
+        "reading": ""
+      }
+    ],
+    "romaji": "rieki ga kezurareru",
+    "meaning": "Lợi nhuận bị bào mòn",
+    "han_viet": "Lợi ích tước",
+    "word_type": "cụm từ",
+    "jlpt": "",
+    "example": "値下げ合戦で薄い利益がどんどん削られています。",
+    "example_segments": [
+      {
+        "text": "値下",
+        "reading": "ねさ"
+      },
+      {
+        "text": "げ",
+        "reading": ""
+      },
+      {
+        "text": "合戦",
+        "reading": "がっせん"
+      },
+      {
+        "text": "で",
+        "reading": ""
+      },
+      {
+        "text": "薄",
+        "reading": "うす"
+      },
+      {
+        "text": "い",
+        "reading": ""
+      },
+      {
+        "text": "利益",
+        "reading": "りえき"
+      },
+      {
+        "text": "がどんどん",
+        "reading": ""
+      },
+      {
+        "text": "削",
+        "reading": "けず"
+      },
+      {
+        "text": "られています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ねさげがっせんでうすいりえきがどんどんけずられています。",
+    "example_meaning": "Vì cuộc chiến giảm giá mà lợi nhuận vốn đã mỏng ngày càng bị bào mòn.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "4de5c38ad4b0",
+    "deck": "PPS",
+    "word": "値下げ合戦",
+    "reading": "ねさげがっせん",
+    "word_segments": [
+      {
+        "text": "値下",
+        "reading": "ねさ"
+      },
+      {
+        "text": "げ",
+        "reading": ""
+      },
+      {
+        "text": "合戦",
+        "reading": "がっせん"
+      }
+    ],
+    "romaji": "nesage gassen",
+    "meaning": "Cuộc chiến giảm giá (giữa các đối thủ)",
+    "han_viet": "Trị hạ hợp chiến",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "競合が増えて値下げ合戦になっています。",
+    "example_segments": [
+      {
+        "text": "競合",
+        "reading": "きょうごう"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "増",
+        "reading": "ふ"
+      },
+      {
+        "text": "えて",
+        "reading": ""
+      },
+      {
+        "text": "値下",
+        "reading": "ねさ"
+      },
+      {
+        "text": "げ",
+        "reading": ""
+      },
+      {
+        "text": "合戦",
+        "reading": "がっせん"
+      },
+      {
+        "text": "になっています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "きょうごうがふえてねさげがっせんになっています。",
+    "example_meaning": "Đối thủ tăng lên nên đã thành cuộc chiến giảm giá.",
+    "pitch": [
+      4
+    ],
+    "pitch_estimated": true,
+    "created": 1796198616668
+  },
+  {
+    "id": "0cdddf461501",
+    "deck": "PPS",
+    "word": "生き残る",
+    "reading": "いきのこる",
+    "word_segments": [
+      {
+        "text": "生",
+        "reading": "い"
+      },
+      {
+        "text": "き",
+        "reading": ""
+      },
+      {
+        "text": "残",
+        "reading": "のこ"
+      },
+      {
+        "text": "る",
+        "reading": ""
+      }
+    ],
+    "romaji": "ikinokoru",
+    "meaning": "Sống sót, trụ lại được (trong cạnh tranh)",
+    "han_viet": "Sinh tàn",
+    "word_type": "động từ nhóm 1",
+    "jlpt": "",
+    "example": "このままだと生き残れないので、新しいプランを作っています。",
+    "example_segments": [
+      {
+        "text": "このままだと",
+        "reading": ""
+      },
+      {
+        "text": "生",
+        "reading": "い"
+      },
+      {
+        "text": "き",
+        "reading": ""
+      },
+      {
+        "text": "残",
+        "reading": "のこ"
+      },
+      {
+        "text": "れないので、",
+        "reading": ""
+      },
+      {
+        "text": "新",
+        "reading": "あたら"
+      },
+      {
+        "text": "しいプランを",
+        "reading": ""
+      },
+      {
+        "text": "作",
+        "reading": "つく"
+      },
+      {
+        "text": "っています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "このままだといきのこれないので、あたらしいプランをつくっています。",
+    "example_meaning": "Cứ thế này thì không trụ nổi, nên chúng tôi đang làm gói giá mới.",
+    "pitch": [
+      4,
+      0
+    ],
+    "created": 1796198616668
+  },
+  {
+    "id": "d0c0f13429c9",
+    "deck": "PPS",
+    "word": "読み合い",
+    "reading": "よみあい",
+    "word_segments": [
+      {
+        "text": "読",
+        "reading": "よ"
+      },
+      {
+        "text": "み",
+        "reading": ""
+      },
+      {
+        "text": "合",
+        "reading": "あ"
+      },
+      {
+        "text": "い",
+        "reading": ""
+      }
+    ],
+    "romaji": "yomiai",
+    "meaning": "Đấu trí, đoán ý nhau (đoán nước đi của đối thủ)",
+    "han_viet": "Độc hợp",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "入札は他社との価格の読み合いでもあります。",
+    "example_segments": [
+      {
+        "text": "入札",
+        "reading": "にゅうさつ"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      },
+      {
+        "text": "他社",
+        "reading": "たしゃ"
+      },
+      {
+        "text": "との",
+        "reading": ""
+      },
+      {
+        "text": "価格",
+        "reading": "かかく"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "読",
+        "reading": "よ"
+      },
+      {
+        "text": "み",
+        "reading": ""
+      },
+      {
+        "text": "合",
+        "reading": "あ"
+      },
+      {
+        "text": "いでもあります。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "にゅうさつはたしゃとのかかくのよみあいでもあります。",
+    "example_meaning": "Đấu thầu cũng là cuộc đấu trí về giá với các công ty khác.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796198616668
+  },
+  {
+    "id": "34fa4da6757d",
+    "deck": "PPS",
+    "word": "全振り",
+    "reading": "ぜんぶり",
+    "word_segments": [
+      {
+        "text": "全",
+        "reading": "ぜん"
+      },
+      {
+        "text": "振",
+        "reading": "ぶ"
+      },
+      {
+        "text": "り",
+        "reading": ""
+      }
+    ],
+    "romaji": "zenburi",
+    "meaning": "Dồn toàn bộ (vào một thứ), all-in (tiếng lóng)",
+    "han_viet": "Toàn chấn",
+    "word_type": "danh từ (tiếng lóng)",
+    "jlpt": "",
+    "example": "一つの商品に全振りするのは危ないです。",
+    "example_segments": [
+      {
+        "text": "一",
+        "reading": "ひと"
+      },
+      {
+        "text": "つの",
+        "reading": ""
+      },
+      {
+        "text": "商品",
+        "reading": "しょうひん"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "全",
+        "reading": "ぜん"
+      },
+      {
+        "text": "振",
+        "reading": "ぶ"
+      },
+      {
+        "text": "りするのは",
+        "reading": ""
+      },
+      {
+        "text": "危",
+        "reading": "あぶ"
+      },
+      {
+        "text": "ないです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ひとつのしょうひんにぜんぶりするのはあぶないです。",
+    "example_meaning": "Dồn hết vào một sản phẩm thì rất rủi ro.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "f0a0558debde",
+    "deck": "PPS",
+    "word": "チャリンチャリン",
+    "reading": "チャリンチャリン",
+    "word_segments": [
+      {
+        "text": "チャリンチャリン",
+        "reading": ""
+      }
+    ],
+    "romaji": "charin charin",
+    "meaning": "Leng keng (tiếng xu); チャリンチャリン儲かる = tiền cứ thế chảy về, kiếm tiền đều đều không tốn sức",
+    "han_viet": "",
+    "word_type": "từ tượng thanh",
+    "jlpt": "",
+    "example": "何もしなくてもチャリンチャリン儲かる時代はもう終わります。",
+    "example_segments": [
+      {
+        "text": "何",
+        "reading": "なに"
+      },
+      {
+        "text": "もしなくてもチャリンチャリン",
+        "reading": ""
+      },
+      {
+        "text": "儲",
+        "reading": "もう"
+      },
+      {
+        "text": "かる",
+        "reading": ""
+      },
+      {
+        "text": "時代",
+        "reading": "じだい"
+      },
+      {
+        "text": "はもう",
+        "reading": ""
+      },
+      {
+        "text": "終",
+        "reading": "お"
+      },
+      {
+        "text": "わります。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "なにもしなくてもチャリンチャリンもうかるじだいはもうおわります。",
+    "example_meaning": "Thời kỳ không làm gì cũng có tiền chảy về sắp kết thúc rồi.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "3fdeece865a7",
+    "deck": "PPS",
+    "word": "武器になる",
+    "reading": "ぶきになる",
+    "word_segments": [
+      {
+        "text": "武器",
+        "reading": "ぶき"
+      },
+      {
+        "text": "になる",
+        "reading": ""
+      }
+    ],
+    "romaji": "buki ni naru",
+    "meaning": "Trở thành vũ khí, thế mạnh (lợi thế cạnh tranh)",
+    "han_viet": "Vũ khí",
+    "word_type": "cụm từ",
+    "jlpt": "",
+    "example": "これが実現できたら、当社にとって大きな武器になります。",
+    "example_segments": [
+      {
+        "text": "これが",
+        "reading": ""
+      },
+      {
+        "text": "実現",
+        "reading": "じつげん"
+      },
+      {
+        "text": "できたら、",
+        "reading": ""
+      },
+      {
+        "text": "当社",
+        "reading": "とうしゃ"
+      },
+      {
+        "text": "にとって",
+        "reading": ""
+      },
+      {
+        "text": "大",
+        "reading": "おお"
+      },
+      {
+        "text": "きな",
+        "reading": ""
+      },
+      {
+        "text": "武器",
+        "reading": "ぶき"
+      },
+      {
+        "text": "になります。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "これがじつげんできたら、とうしゃにとっておおきなぶきになります。",
+    "example_meaning": "Nếu làm được điều này thì sẽ là vũ khí lớn đối với công ty.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "166c2e1b16d8",
+    "deck": "PPS",
+    "word": "掛け合わせる",
+    "reading": "かけあわせる",
+    "word_segments": [
+      {
+        "text": "掛",
+        "reading": "か"
+      },
+      {
+        "text": "け",
+        "reading": ""
+      },
+      {
+        "text": "合",
+        "reading": "あ"
+      },
+      {
+        "text": "わせる",
+        "reading": ""
+      }
+    ],
+    "romaji": "kakeawaseru",
+    "meaning": "Kết hợp, nhân lên (kết hợp hai thứ để tạo giá trị mới)",
+    "han_viet": "Quải hợp",
+    "word_type": "động từ nhóm 2",
+    "jlpt": "",
+    "example": "運用のノウハウとITの力を掛け合わせたいです。",
+    "example_segments": [
+      {
+        "text": "運用",
+        "reading": "うんよう"
+      },
+      {
+        "text": "のノウハウとITの",
+        "reading": ""
+      },
+      {
+        "text": "力",
+        "reading": "ちから"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "掛",
+        "reading": "か"
+      },
+      {
+        "text": "け",
+        "reading": ""
+      },
+      {
+        "text": "合",
+        "reading": "あ"
+      },
+      {
+        "text": "わせたいです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "うんようのノウハウとITのちからをかけあわせたいです。",
+    "example_meaning": "Muốn kết hợp bí quyết vận hành với sức mạnh của IT.",
+    "pitch": [
+      0,
+      5
+    ],
+    "created": 1796198616668
+  },
+  {
+    "id": "dcda17d62058",
+    "deck": "PPS",
+    "word": "実験台",
+    "reading": "じっけんだい",
+    "word_segments": [
+      {
+        "text": "実験台",
+        "reading": "じっけんだい"
+      }
+    ],
+    "romaji": "jikkendai",
+    "meaning": "Vật thí nghiệm, 'chuột bạch' (người dùng thử đầu tiên, nói đùa)",
+    "han_viet": "Thực nghiệm đài",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "私の家はもう完全に実験台です。",
+    "example_segments": [
+      {
+        "text": "私",
+        "reading": "わたし"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "家",
+        "reading": "いえ"
+      },
+      {
+        "text": "はもう",
+        "reading": ""
+      },
+      {
+        "text": "完全",
+        "reading": "かんぜん"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "実験台",
+        "reading": "じっけんだい"
+      },
+      {
+        "text": "です。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "わたしのいえはもうかんぜんにじっけんだいです。",
+    "example_meaning": "Nhà tôi hoàn toàn là chuột bạch rồi.",
+    "pitch": [
+      0
+    ],
+    "created": 1796198616668
+  },
+  {
+    "id": "ee4f5b654549",
+    "deck": "PPS",
+    "word": "第一号",
+    "reading": "だいいちごう",
+    "word_segments": [
+      {
+        "text": "第一号",
+        "reading": "だいいちごう"
+      }
+    ],
+    "romaji": "daiichigou",
+    "meaning": "Số 1, người/cái đầu tiên (khách hàng đầu tiên…)",
+    "han_viet": "Đệ nhất hiệu",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "私が個人契約の第一号です。",
+    "example_segments": [
+      {
+        "text": "私",
+        "reading": "わたし"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "個人",
+        "reading": "こじん"
+      },
+      {
+        "text": "契約",
+        "reading": "けいやく"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "第一号",
+        "reading": "だいいちごう"
+      },
+      {
+        "text": "です。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "わたしがこじんけいやくのだいいちごうです。",
+    "example_meaning": "Tôi là khách hàng cá nhân đầu tiên.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "b05395c02df4",
+    "deck": "PPS",
+    "word": "勢い",
+    "reading": "いきおい",
+    "word_segments": [
+      {
+        "text": "勢",
+        "reading": "いきお"
+      },
+      {
+        "text": "い",
+        "reading": ""
+      }
+    ],
+    "romaji": "ikioi",
+    "meaning": "Đà, khí thế; すごい勢いで = ồ ạt, với tốc độ chóng mặt",
+    "han_viet": "Thế",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "ライバルがすごい勢いで参入しています。",
+    "example_segments": [
+      {
+        "text": "ライバルがすごい",
+        "reading": ""
+      },
+      {
+        "text": "勢",
+        "reading": "いきお"
+      },
+      {
+        "text": "いで",
+        "reading": ""
+      },
+      {
+        "text": "参入",
+        "reading": "さんにゅう"
+      },
+      {
+        "text": "しています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ライバルがすごいいきおいでさんにゅうしています。",
+    "example_meaning": "Đối thủ đang gia nhập ồ ạt.",
+    "pitch": [
+      3
+    ],
+    "created": 1796198616668
+  },
+  {
+    "id": "f9df80ce68cc",
+    "deck": "PPS",
+    "word": "たら終わり",
+    "reading": "たらおわり",
+    "word_segments": [
+      {
+        "text": "たら",
+        "reading": ""
+      },
+      {
+        "text": "終",
+        "reading": "お"
+      },
+      {
+        "text": "わり",
+        "reading": ""
+      }
+    ],
+    "romaji": "tara owari",
+    "meaning": "Mà… là hết (là coi như xong, mất hết)",
+    "han_viet": "Chung",
+    "word_type": "mẫu câu",
+    "jlpt": "",
+    "example": "代理店に嫌われたら終わりなので、直接営業を増やしたいです。",
+    "example_segments": [
+      {
+        "text": "代理店",
+        "reading": "だいりてん"
+      },
+      {
+        "text": "に",
+        "reading": ""
+      },
+      {
+        "text": "嫌",
+        "reading": "きら"
+      },
+      {
+        "text": "われたら",
+        "reading": ""
+      },
+      {
+        "text": "終",
+        "reading": "お"
+      },
+      {
+        "text": "わりなので、",
+        "reading": ""
+      },
+      {
+        "text": "直接",
+        "reading": "ちょくせつ"
+      },
+      {
+        "text": "営業",
+        "reading": "えいぎょう"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "増",
+        "reading": "ふ"
+      },
+      {
+        "text": "やしたいです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "だいりてんにきらわれたらおわりなので、ちょくせつえいぎょうをふやしたいです。",
+    "example_meaning": "Bị đại lý ghét là coi như hết, nên muốn tăng bán hàng trực tiếp.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "42ad759038a5",
+    "deck": "PPS",
+    "word": "なぞらえる",
+    "reading": "なぞらえる",
+    "word_segments": [
+      {
+        "text": "なぞらえる",
+        "reading": ""
+      }
+    ],
+    "romaji": "nazoraeru",
+    "meaning": "Ví với, so sánh với (để dễ hiểu)",
+    "han_viet": "",
+    "word_type": "động từ nhóm 2",
+    "jlpt": "",
+    "example": "電力系統は大きなプールになぞらえることができます。",
+    "example_segments": [
+      {
+        "text": "電力",
+        "reading": "でんりょく"
+      },
+      {
+        "text": "系統",
+        "reading": "けいとう"
+      },
+      {
+        "text": "は",
+        "reading": ""
+      },
+      {
+        "text": "大",
+        "reading": "おお"
+      },
+      {
+        "text": "きなプールになぞらえることができます。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "でんりょくけいとうはおおきなプールになぞらえることができます。",
+    "example_meaning": "Hệ thống điện có thể ví như một cái bể bơi lớn.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "3c03208d297d",
+    "deck": "PPS",
+    "word": "細かい話",
+    "reading": "こまかいはなし",
+    "word_segments": [
+      {
+        "text": "細",
+        "reading": "こま"
+      },
+      {
+        "text": "かい",
+        "reading": ""
+      },
+      {
+        "text": "話",
+        "reading": "はなし"
+      }
+    ],
+    "romaji": "komakai hanashi",
+    "meaning": "Chuyện chi tiết, vụn vặt (ちょっと細かい話が続きます = sắp tới hơi đi vào chi tiết)",
+    "han_viet": "Tế thoại",
+    "word_type": "cụm từ",
+    "jlpt": "",
+    "example": "ちょっと細かい話が続きますが、ご了承ください。",
+    "example_segments": [
+      {
+        "text": "ちょっと",
+        "reading": ""
+      },
+      {
+        "text": "細",
+        "reading": "こま"
+      },
+      {
+        "text": "かい",
+        "reading": ""
+      },
+      {
+        "text": "話",
+        "reading": "はなし"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "続",
+        "reading": "つづ"
+      },
+      {
+        "text": "きますが、ご",
+        "reading": ""
+      },
+      {
+        "text": "了承",
+        "reading": "りょうしょう"
+      },
+      {
+        "text": "ください。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "ちょっとこまかいはなしがつづきますが、ごりょうしょうください。",
+    "example_meaning": "Phần sau hơi đi vào chi tiết, mong mọi người thông cảm.",
+    "pitch": [],
+    "created": 1796198616668
+  },
+  {
+    "id": "e8b36ee55e9a",
+    "deck": "PPS",
+    "word": "手動",
+    "reading": "しゅどう",
+    "word_segments": [
+      {
+        "text": "手動",
+        "reading": "しゅどう"
+      }
+    ],
+    "romaji": "shudou",
+    "meaning": "Làm thủ công, bằng tay (↔ 自動)",
+    "han_viet": "Thủ động",
+    "word_type": "danh từ",
+    "jlpt": "",
+    "example": "今まで手動でやっていたことを自動化したいです。",
+    "example_segments": [
+      {
+        "text": "今",
+        "reading": "いま"
+      },
+      {
+        "text": "まで",
+        "reading": ""
+      },
+      {
+        "text": "手動",
+        "reading": "しゅどう"
+      },
+      {
+        "text": "でやっていたことを",
+        "reading": ""
+      },
+      {
+        "text": "自動化",
+        "reading": "じどうか"
+      },
+      {
+        "text": "したいです。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "いままでしゅどうでやっていたことをじどうかしたいです。",
+    "example_meaning": "Muốn tự động hóa những việc trước giờ làm thủ công.",
+    "pitch": [
+      0
+    ],
+    "created": 1796198616668
+  },
+  {
+    "id": "158d9c960282",
+    "deck": "PPS",
+    "word": "獲得する",
+    "reading": "かくとくする",
+    "word_segments": [
+      {
+        "text": "獲得",
+        "reading": "かくとく"
+      },
+      {
+        "text": "する",
+        "reading": ""
+      }
+    ],
+    "romaji": "kakutoku suru",
+    "meaning": "Giành được, có được (khách hàng, hợp đồng)",
+    "han_viet": "Hoạch đắc",
+    "word_type": "động từ nhóm 3",
+    "jlpt": "",
+    "example": "競争が激しくて、なかなか思うように獲得できません。",
+    "example_segments": [
+      {
+        "text": "競争",
+        "reading": "きょうそう"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "激",
+        "reading": "はげ"
+      },
+      {
+        "text": "しくて、なかなか",
+        "reading": ""
+      },
+      {
+        "text": "思",
+        "reading": "おも"
+      },
+      {
+        "text": "うように",
+        "reading": ""
+      },
+      {
+        "text": "獲得",
+        "reading": "かくとく"
+      },
+      {
+        "text": "できません。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "きょうそうがはげしくて、なかなかおもうようにかくとくできません。",
+    "example_meaning": "Cạnh tranh gay gắt nên khó giành được khách như mong muốn.",
+    "pitch": [
+      0
+    ],
+    "pitch_estimated": true,
+    "created": 1796198616668
+  },
+  {
+    "id": "c2a9326cc5be",
+    "deck": "PPS",
+    "word": "屋台骨を支える",
+    "reading": "やたいぼねをささえる",
+    "word_segments": [
+      {
+        "text": "屋台骨",
+        "reading": "やたいぼね"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "支",
+        "reading": "ささ"
+      },
+      {
+        "text": "える",
+        "reading": ""
+      }
+    ],
+    "romaji": "yataibone wo sasaeru",
+    "meaning": "Là trụ cột, gánh vác (công ty); 屋台骨 = khung xương, nền tảng",
+    "han_viet": "Ốc đài cốt chi",
+    "word_type": "thành ngữ",
+    "jlpt": "",
+    "example": "PPS事業が会社の屋台骨を支えています。",
+    "example_segments": [
+      {
+        "text": "PPS",
+        "reading": ""
+      },
+      {
+        "text": "事業",
+        "reading": "じぎょう"
+      },
+      {
+        "text": "が",
+        "reading": ""
+      },
+      {
+        "text": "会社",
+        "reading": "かいしゃ"
+      },
+      {
+        "text": "の",
+        "reading": ""
+      },
+      {
+        "text": "屋台骨",
+        "reading": "やたいぼね"
+      },
+      {
+        "text": "を",
+        "reading": ""
+      },
+      {
+        "text": "支",
+        "reading": "ささ"
+      },
+      {
+        "text": "えています。",
+        "reading": ""
+      }
+    ],
+    "example_reading": "PPSじぎょうがかいしゃのやたいぼねをささえています。",
+    "example_meaning": "Mảng PPS đang là trụ cột của công ty.",
+    "pitch": [],
+    "created": 1796198616668
   }
 ]

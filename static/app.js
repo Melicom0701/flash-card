@@ -129,29 +129,37 @@ function voiceScore(v) {
   return s;
 }
 
+// Online fallback: phones often have no Japanese voice, and the browser then reads Japanese with the
+// default (e.g. Vietnamese) voice. Google Translate's TTS plays through <audio>, so it works everywhere.
+const ONLINE_VOICE = "__google_online__";
+const ONLINE_MAX = 190; // the endpoint rejects long text, so long sentences are split into chunks
+let useOnline = false;
+
 function loadVoices() {
-  jaVoices = speechSynthesis
-    .getVoices()
-    .filter((v) => v.lang.replace("_", "-").toLowerCase().startsWith("ja"))
-    .sort((a, b) => voiceScore(b) - voiceScore(a));
+  jaVoices = "speechSynthesis" in window
+    ? speechSynthesis
+        .getVoices()
+        .filter((v) => v.lang.replace("_", "-").toLowerCase().startsWith("ja"))
+        .sort((a, b) => voiceScore(b) - voiceScore(a))
+    : [];
   let saved = null;
   try { saved = localStorage.getItem(VOICE_KEY); } catch (e) {}
-  jaVoice = jaVoices.find((v) => v.voiceURI === saved) || jaVoices[0] || null;
+  jaVoice = saved === ONLINE_VOICE ? null : jaVoices.find((v) => v.voiceURI === saved) || jaVoices[0] || null;
+  useOnline = saved === ONLINE_VOICE || !jaVoice;
   const sel = $("#voice");
-  sel.innerHTML = jaVoices.length
-    ? jaVoices
-        .map((v) => `<option value="${esc(v.voiceURI)}">${esc(v.name)}${v.localService ? "" : " · online"}</option>`)
-        .join("")
-    : `<option value="">Không có giọng tiếng Nhật</option>`;
-  if (jaVoice) sel.value = jaVoice.voiceURI;
+  sel.innerHTML =
+    jaVoices
+      .map((v) => `<option value="${esc(v.voiceURI)}">${esc(v.name)}${v.localService ? "" : " · online"}</option>`)
+      .join("") + `<option value="${ONLINE_VOICE}">Google 日本語 · online (cần mạng)</option>`;
+  sel.value = useOnline ? ONLINE_VOICE : jaVoice.voiceURI;
 }
 
-if ("speechSynthesis" in window) {
-  loadVoices();
-  speechSynthesis.onvoiceschanged = loadVoices;
-}
+loadVoices();
+if ("speechSynthesis" in window) speechSynthesis.onvoiceschanged = loadVoices;
 $("#voice").addEventListener("change", (e) => {
-  jaVoice = jaVoices.find((v) => v.voiceURI === e.target.value) || null;
+  useOnline = e.target.value === ONLINE_VOICE;
+  jaVoice = useOnline ? null : jaVoices.find((v) => v.voiceURI === e.target.value) || null;
+  if (!jaVoice) useOnline = true;
   try { localStorage.setItem(VOICE_KEY, e.target.value); } catch (err) {}
   speak("こんにちは。よろしくお願いします。"); // preview
 });
@@ -169,12 +177,55 @@ function clearBtn(btn) {
 }
 
 let speakTimer = null;
-function speak(text, rate = 0.9, btn = null) {
-  if (!("speechSynthesis" in window)) return alert("Trình duyệt không hỗ trợ phát âm.");
+let audioEl = null;
+let audioToken = 0;
+
+/** Stop whatever is playing (speech synthesis or online audio). */
+function stopSpeaking() {
   clearTimeout(speakTimer);
-  const wasBusy = speechSynthesis.speaking || speechSynthesis.pending;
-  speechSynthesis.cancel();
+  audioToken++;
+  if (audioEl) { audioEl.pause(); audioEl.removeAttribute("src"); audioEl = null; }
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
   if (speakingBtn) clearBtn(speakingBtn);
+}
+
+/** Split long text at Japanese punctuation so every chunk fits the online TTS limit. */
+function chunkText(text) {
+  const parts = text.match(/[^。、！？!?]+[。、！？!?]*/g) || [text];
+  const out = [];
+  let cur = "";
+  for (const p of parts) {
+    if ((cur + p).length > ONLINE_MAX && cur) { out.push(cur); cur = ""; }
+    cur += p;
+    while (cur.length > ONLINE_MAX) { out.push(cur.slice(0, ONLINE_MAX)); cur = cur.slice(ONLINE_MAX); }
+  }
+  if (cur) out.push(cur);
+  return out;
+}
+
+function speakOnline(text, rate, btn) {
+  const token = audioToken;
+  const chunks = chunkText(text);
+  let i = 0;
+  const playNext = () => {
+    if (token !== audioToken) return;
+    if (i >= chunks.length) { clearBtn(btn); audioEl = null; return; }
+    const a = new Audio();
+    a.referrerPolicy = "no-referrer"; // the endpoint refuses requests with a foreign Referer
+    a.src = "https://translate.google.com/translate_tts?ie=UTF-8&tl=ja&client=tw-ob&q=" + encodeURIComponent(chunks[i++]);
+    a.playbackRate = rate < 0.8 ? 0.75 : 1;
+    a.onended = playNext;
+    a.onerror = () => { clearBtn(btn); if (token === audioToken) alert("Không phát được giọng online. Kiểm tra kết nối mạng."); };
+    audioEl = a;
+    a.play().then(() => setBtnState(btn)).catch(() => clearBtn(btn));
+  };
+  playNext();
+}
+
+function speak(text, rate = 0.9, btn = null) {
+  const wasBusy = "speechSynthesis" in window && (speechSynthesis.speaking || speechSynthesis.pending);
+  stopSpeaking();
+  if (useOnline || !("speechSynthesis" in window)) return speakOnline(text, rate, btn);
   const u = new SpeechSynthesisUtterance(text);
   u.lang = jaVoice ? jaVoice.lang : "ja-JP";
   u.rate = rate;
@@ -307,7 +358,7 @@ $("#decks").addEventListener("click", (e) => {
   if (!tile || tile.dataset.deck === currentDeck) return;
   currentDeck = tile.dataset.deck;
   try { localStorage.setItem(DECK_KEY, currentDeck); } catch (err) {}
-  if ("speechSynthesis" in window) speechSynthesis.cancel();
+  stopSpeaking();
   renderDecks();
   renderList();
   showEmpty(`Bộ <b>${esc(deckLabel())}</b>: ${deckCards().length} thẻ. Nhấn <b>Bắt đầu</b> để học.`);
@@ -494,7 +545,7 @@ $("#card").addEventListener("click", (e) => {
 function animateOut(dir, then) {
   if (session.busy) return;
   session.busy = true;
-  speechSynthesis.cancel();
+  stopSpeaking();
   $("#card").classList.add("out-" + dir);
   setTimeout(() => {
     session.busy = false;
