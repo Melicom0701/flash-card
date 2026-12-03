@@ -124,7 +124,7 @@ function voiceScore(v) {
   if (/Enhanced|拡張/i.test(n)) s += 80; // macOS enhanced voices
   if (/Google/i.test(n)) s += 70; // Chrome: Google 日本語
   if (/Siri/i.test(n)) s += 60;
-  if (/Kyoko|O-?ren|Hattori|Nanami|Keita|Ayumi|Haruka/i.test(n)) s += 20;
+  if (/Kyoko|Otoya|O-?ren|Hattori|Nanami|Keita|Ayumi|Haruka/i.test(n)) s += 20;
   if (/Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley/i.test(n)) s -= 50; // novelty voices
   return s;
 }
@@ -177,14 +177,19 @@ function clearBtn(btn) {
 }
 
 let speakTimer = null;
-let audioEl = null;
+// One shared <audio>: iOS Safari only lets an element play without a tap once a tap has started it,
+// so reusing it keeps chunked sentences and auto-speak on card change working after the first tap.
+const player = new Audio();
+player.referrerPolicy = "no-referrer"; // the endpoint refuses requests with a foreign Referer
+player.preload = "auto";
 let audioToken = 0;
 
 /** Stop whatever is playing (speech synthesis or online audio). */
 function stopSpeaking() {
   clearTimeout(speakTimer);
   audioToken++;
-  if (audioEl) { audioEl.pause(); audioEl.removeAttribute("src"); audioEl = null; }
+  player.onended = player.onerror = null;
+  player.pause();
   if ("speechSynthesis" in window) speechSynthesis.cancel();
   if (speakingBtn) clearBtn(speakingBtn);
 }
@@ -209,14 +214,13 @@ function speakOnline(text, rate, btn) {
   let i = 0;
   const playNext = () => {
     if (token !== audioToken) return;
-    if (i >= chunks.length) { clearBtn(btn); audioEl = null; return; }
-    const a = new Audio();
-    a.referrerPolicy = "no-referrer"; // the endpoint refuses requests with a foreign Referer
+    if (i >= chunks.length) { clearBtn(btn); return; }
+    const a = player;
     a.src = "https://translate.google.com/translate_tts?ie=UTF-8&tl=ja&client=tw-ob&q=" + encodeURIComponent(chunks[i++]);
-    a.playbackRate = rate < 0.8 ? 0.75 : 1;
+    // a new src resets playbackRate to defaultPlaybackRate, so set both
+    a.defaultPlaybackRate = a.playbackRate = rate < 0.8 ? 0.75 : 1;
     a.onended = playNext;
     a.onerror = () => { clearBtn(btn); if (token === audioToken) alert("Không phát được giọng online. Kiểm tra kết nối mạng."); };
-    audioEl = a;
     a.play().then(() => setBtnState(btn)).catch(() => clearBtn(btn));
   };
   playNext();
