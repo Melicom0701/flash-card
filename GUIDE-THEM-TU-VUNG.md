@@ -2,7 +2,7 @@
 
 Cách này **không gọi Gemini**. Nội dung thẻ do bạn (hoặc Claude Code) tự soạn thành JSON, sau đó script `add_cards.py` kiểm tra, tạo furigana và ghi vào `static/cards.json`, file mà trang web đọc trực tiếp.
 
-Mỗi thẻ thuộc **một bộ từ vựng** (`deck`). Bộ hiện có: **EMS**, **PPS**. Một từ có thể nằm trong nhiều bộ, mỗi bộ là một thẻ riêng với tiến độ ôn riêng. Trên web, chọn bộ ở đầu trang. Từ 2 bộ trở lên sẽ có thêm ô "Tất cả bộ".
+Mỗi thẻ thuộc **một bộ từ vựng** (`deck`). Bộ hiện có: **EMS**, **PPS**, **OM Thuật ngữ**, **OM Từ vựng**, **OM Ngữ pháp**, **OM Mẫu câu**. Một từ có thể nằm trong nhiều bộ, mỗi bộ là một thẻ riêng với tiến độ ôn riêng. Trên web, chọn bộ ở đầu trang. Từ 2 bộ trở lên sẽ có thêm ô "Tất cả bộ".
 
 ---
 
