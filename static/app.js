@@ -134,6 +134,10 @@ function voiceScore(v) {
 const ONLINE_VOICE = "__google_online__";
 const ONLINE_MAX = 190; // the endpoint rejects long text, so long sentences are split into chunks
 let useOnline = false;
+// iPhone/iPad always ship a Japanese voice (Kyoko), even when the voice list is empty or late to load,
+// so there the device voice is the default and the online one is only used when picked explicitly.
+const IS_IOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+const HAS_TTS = "speechSynthesis" in window;
 
 function loadVoices() {
   jaVoices = "speechSynthesis" in window
@@ -145,21 +149,25 @@ function loadVoices() {
   let saved = null;
   try { saved = localStorage.getItem(VOICE_KEY); } catch (e) {}
   jaVoice = saved === ONLINE_VOICE ? null : jaVoices.find((v) => v.voiceURI === saved) || jaVoices[0] || null;
-  useOnline = saved === ONLINE_VOICE || !jaVoice;
+  useOnline = saved === ONLINE_VOICE || (!jaVoice && !(IS_IOS && HAS_TTS));
   const sel = $("#voice");
   sel.innerHTML =
     jaVoices
       .map((v) => `<option value="${esc(v.voiceURI)}">${esc(v.name)}${v.localService ? "" : " · online"}</option>`)
-      .join("") + `<option value="${ONLINE_VOICE}">Google 日本語 · online (cần mạng)</option>`;
-  sel.value = useOnline ? ONLINE_VOICE : jaVoice.voiceURI;
+      .join("") +
+    (!jaVoices.length && IS_IOS && HAS_TTS ? `<option value="">Giọng của máy (日本語)</option>` : "") +
+    `<option value="${ONLINE_VOICE}">Google 日本語 · online (cần mạng)</option>`;
+  sel.value = useOnline ? ONLINE_VOICE : jaVoice ? jaVoice.voiceURI : "";
 }
 
 loadVoices();
+// iOS Safari often returns an empty list at first and does not always fire voiceschanged
+[250, 1000, 3000].forEach((ms) => setTimeout(() => { if (!jaVoices.length) loadVoices(); }, ms));
 if ("speechSynthesis" in window) speechSynthesis.onvoiceschanged = loadVoices;
 $("#voice").addEventListener("change", (e) => {
   useOnline = e.target.value === ONLINE_VOICE;
   jaVoice = useOnline ? null : jaVoices.find((v) => v.voiceURI === e.target.value) || null;
-  if (!jaVoice) useOnline = true;
+  if (!jaVoice && !(IS_IOS && HAS_TTS)) useOnline = true;
   try { localStorage.setItem(VOICE_KEY, e.target.value); } catch (err) {}
   speak("こんにちは。よろしくお願いします。"); // preview
 });
@@ -180,7 +188,8 @@ let speakTimer = null;
 // One shared <audio>: iOS Safari only lets an element play without a tap once a tap has started it,
 // so reusing it keeps chunked sentences and auto-speak on card change working after the first tap.
 const player = new Audio();
-player.referrerPolicy = "no-referrer"; // the endpoint refuses requests with a foreign Referer
+// The endpoint refuses requests with a foreign Referer. <audio> has no referrerPolicy of its own,
+// so this relies on <meta name="referrer"> in index.html and the Referrer-Policy header in _headers.
 player.preload = "auto";
 let audioToken = 0;
 
@@ -220,7 +229,20 @@ function speakOnline(text, rate, btn) {
     // a new src resets playbackRate to defaultPlaybackRate, so set both
     a.defaultPlaybackRate = a.playbackRate = rate < 0.8 ? 0.75 : 1;
     a.onended = playNext;
-    a.onerror = () => { clearBtn(btn); if (token === audioToken) alert("Không phát được giọng online. Kiểm tra kết nối mạng."); };
+    a.onerror = () => {
+      clearBtn(btn);
+      if (token !== audioToken) return;
+      // The online voice is unreliable: switch to the device voice for good when there is one.
+      if (HAS_TTS && (jaVoices.length || IS_IOS)) {
+        useOnline = false;
+        jaVoice = jaVoices[0] || null;
+        try { localStorage.removeItem(VOICE_KEY); } catch (e) {}
+        loadVoices();
+        speak(text, rate, btn);
+        return;
+      }
+      alert("Không phát được giọng online và máy này không có giọng tiếng Nhật. Hãy cài giọng tiếng Nhật trong phần cài đặt của máy.");
+    };
     a.play().then(() => setBtnState(btn)).catch(() => clearBtn(btn));
   };
   playNext();
@@ -229,7 +251,8 @@ function speakOnline(text, rate, btn) {
 function speak(text, rate = 0.9, btn = null) {
   const wasBusy = "speechSynthesis" in window && (speechSynthesis.speaking || speechSynthesis.pending);
   stopSpeaking();
-  if (useOnline || !("speechSynthesis" in window)) return speakOnline(text, rate, btn);
+  if (useOnline || !HAS_TTS) return speakOnline(text, rate, btn);
+  if (!jaVoices.length) loadVoices(); // the list may have arrived since page load
   const u = new SpeechSynthesisUtterance(text);
   u.lang = jaVoice ? jaVoice.lang : "ja-JP";
   u.rate = rate;
